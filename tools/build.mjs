@@ -89,7 +89,7 @@ function helpers(r) {
 <p class="form-note">This goes to TechSavvy Consulting through Formspree, the service that delivers our website forms. We use it only to reply to you.</p>
 </form>`;
   // The sign-up form. It records which version of the terms the person agreed to.
-  const signupForm = () => `<form class="contact-form signup-form" action="${esc(formAction)}" method="post" data-send-form data-thanks="Thank you. Your sign-up is on its way. We will email you to confirm your order and schedule your setup.">
+  const signupForm = () => `<form class="contact-form signup-form" action="${esc(formAction)}" method="post" data-send-form data-thanks="Thank you. Your sign-up is on its way. We will email you to confirm your order, and again with your billing start date once your portal is created.">
 <input type="hidden" name="_subject" value="SOP Portal sign-up">
 <input type="hidden" name="source" value="sopportal.app/signup">
 <input type="hidden" name="termsVersion" value="${esc(termsVersion)}">

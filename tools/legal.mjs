@@ -2,8 +2,8 @@
 //
 // These are built only when "signup" is true in tools/site.json. The wording of
 // the terms follows TechSavvy's own agreements (plain numbered sections,
-// Oklahoma law) and was drafted on 2026-12-21 for review by Kyle and his
-// attorney. While "termsVersion" in tools/site.json starts with "Draft", each
+// Oklahoma law). Drafted on 2026-12-21 and put into effect that day on Kyle's
+// decisions. While "termsVersion" in tools/site.json starts with "Draft", each
 // of these pages says so at the top.
 //
 // When the terms change: change the words here, change "termsVersion" in
@@ -24,18 +24,20 @@ ${draftFlag(termsVersion)}
 <h2>What happens next</h2>
 <ol class="steps">
 <li><h3>Send this form</h3><p>It tells us your plan and who to talk to.</p></li>
-<li><h3>We confirm by email</h3><p>We email you a copy of your order and the terms, and schedule your setup.</p></li>
-<li><h3>We set up your portal</h3><p>Your own private portal, with its web address and your first Admin sign-in.</p></li>
-<li><h3>Your subscription starts</h3><p>It starts the day we tell you your portal is ready, and your first invoice follows.</p></li>
+<li><h3>We confirm by email</h3><p>We email you a copy of your order and the terms.</p></li>
+<li><h3>We create your portal</h3><p>Your own private portal, with its web address and your first Admin sign-in.</p></li>
+<li><h3>We give you your billing start date</h3><p>Once your portal is created, we email you the date your billing starts. Nothing is billed before that date.</p></li>
 </ol>
 <div class="deal"><h2>The deal, in plain words</h2>
 <ul class="ticks">
 <li>$179 a month for up to 10 people, or $249 a month for up to 25</li>
 <li>Six-month minimum, then month to month</li>
-<li>After the minimum, cancel by email with 30 days’ notice</li>
+<li>After the minimum, cancel with 30 days’ notice, by email or through Contact support in your portal</li>
 <li>Support is included. Hands-on help is 30 minutes a month on the 10-person plan and 60 minutes on the 25-person plan; unused minutes do not carry over</li>
 <li>Help customizing your portal or adding your SOPs is quoted separately, before we start</li>
+<li>Hosting, updates and backups are included</li>
 <li>Your SOPs stay yours, and you can download them at any time</li>
+<li>The portal is for procedures and training records. Patient information does not belong in it</li>
 </ul></div>
 <p class="legal-meta">Questions first? <a class="text-link" href="${r}#request-a-call">Request a call</a> or call <a class="text-link" href="tel:+19184002424">(918) 400-2424</a>.</p>
 </div>
@@ -63,11 +65,11 @@ ${draftFlag(termsVersion)}
 <p>Your plan sets how many people can sign in to your portal. Everyone who can sign in counts, including managers and Admins. Each person has their own sign-in and may not share it. When a person leaves, you can switch them off and give their place to someone else. If you need more people than your plan covers, ask us to move you to a larger plan; the new price applies from the date of the change.</p>
 
 <h2>4. Term, renewal and cancellation</h2>
-<p>Your subscription starts on the date we tell you your portal is ready to use (the “Start Date”). It runs for a minimum of six months. After that it continues month to month until either of us cancels.</p>
-<p>After the six-month minimum, you may cancel at any time by emailing us at least 30 days before the date you want the Service to end. We will confirm your cancellation by email. If you cancel during the six-month minimum, the fees for the rest of the minimum remain due. We may end a month-to-month subscription with 30 days’ written notice.</p>
+<p>After you sign up, we create your portal and then tell you in writing the date your billing starts (the “Start Date”). Your subscription starts on that date, and nothing is billed before it. It runs for a minimum of six months. After that it continues month to month until either of us cancels.</p>
+<p>After the six-month minimum, you may cancel at any time by giving us at least 30 days’ notice before the date you want the Service to end. You can give that notice by email or by sending a request through the Contact support option in your portal. We will confirm your cancellation by email. If you cancel during the six-month minimum, the fees for the rest of the minimum remain due. We may end a month-to-month subscription with 30 days’ written notice.</p>
 
 <h2>5. Fees and payment</h2>
-<p>The monthly fee for your plan is shown on your Order. We invoice monthly in advance, and payment is due within 15 days of the invoice. Fees do not include any applicable taxes, which you will pay. Unpaid balances after the due date accrue interest at 1.5% per month or the highest rate allowed by law, whichever is less.</p>
+<p>The monthly fee for your plan is shown on your Order. We invoice monthly in advance, beginning on your Start Date, and payment is due within 15 days of the invoice. Fees do not include any applicable taxes, which you will pay. Unpaid balances after the due date accrue interest at 1.5% per month or the highest rate allowed by law, whichever is less.</p>
 <p>We may change the monthly fee by giving you at least 30 days’ written notice. A change will not take effect during your six-month minimum.</p>
 
 <h2>6. Support and hands-on help</h2>
@@ -84,7 +86,7 @@ ${draftFlag(termsVersion)}
 <p>TechSavvy keeps a support sign-in to your portal so we can maintain it and help you. We open Your Content only to provide the Service, to fix a problem, or when you ask us to.</p>
 
 <h2>9. Information that does not belong in the portal</h2>
-<p>The Service is built for procedures and training records. It is not designed for protected health information, payment card or bank account numbers, Social Security numbers, or passwords, and you agree not to put them in your portal. TechSavvy is not your “business associate” under HIPAA unless we have both signed a separate written agreement that says so. If we find information of this kind, we may ask you to remove it or remove it ourselves.</p>
+<p>The Service is built for procedures and training records. No patient information belongs in it. The Service is not designed for patient or other protected health information, payment card or bank account numbers, Social Security numbers, or passwords, and you agree not to put them in your portal. TechSavvy is not your “business associate” under HIPAA unless we have both signed a separate written agreement that says so. If we find information of this kind, we may ask you to remove it or remove it ourselves.</p>
 
 <h2>10. AI tools</h2>
 <p>The portal itself does not send Your Content to any AI service. Its SOP generator and SOP import write instructions that you may choose to paste into an AI tool of your own. What you give that tool, and what it gives back, are your responsibility under your agreement with its provider. Check every draft before you publish it.</p>
@@ -93,8 +95,8 @@ ${draftFlag(termsVersion)}
 <p>You will use the Service only for your own business and only for lawful purposes. You will not resell it, try to break or get around its security, interfere with other customers, or copy or reverse-engineer the software. You are responsible for what your people do in your portal and for keeping sign-ins private.</p>
 
 <h2>12. Backups and leaving</h2>
-<p>We make regular backups of your portal. No backup system is perfect, so we also recommend that an Admin downloads a copy from time to time. During your subscription, an Admin can download all of your SOPs as one PDF and download a full backup of the portal.</p>
-<p>When your subscription ends, we will keep your portal available to your Admin for download for 30 days. After that we may delete your portal and its backups.</p>
+<p>Backups are included in every plan. We back up your portal automatically on a regular schedule and can restore it from a backup if something goes wrong. No backup system is perfect, so we also recommend that an Admin downloads a copy from time to time. During your subscription, an Admin can download all of your SOPs as one PDF and download a full backup of the portal.</p>
+<p>When your subscription ends, we will keep your portal available to your Admin for 30 days so that you can download your SOPs and a backup. After that we may delete your portal and its backups.</p>
 
 <h2>13. Availability and changes</h2>
 <p>We will use commercially reasonable efforts to keep the Service available and will try to schedule maintenance outside normal business hours. We do not promise that the Service will be uninterrupted or error-free. We may update and improve the Service from time to time; we will not remove a main feature without notice.</p>

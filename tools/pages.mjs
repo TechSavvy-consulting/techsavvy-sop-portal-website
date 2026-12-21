@@ -101,7 +101,7 @@ ${shot('import', 'The SOP import page: describe what you have, copy the instruct
 <ul class="ticks"><li>Every feature</li><li>Your own private portal and web address</li><li>Your company’s name, logo and colors</li><li>Hosting, updates and backups</li></ul></div>
 <p class="quote-line"><b>More than 25 people?</b> <a class="text-link" href="#request-a-call">Request a quote</a></p>
 <div class="facts">
-<div><h3>Six-month minimum</h3><p>After the first six months it is month to month.</p></div>
+<div><h3>Six-month minimum</h3><p>After the first six months it is month to month, and you can cancel with 30 days’ notice.</p></div>
 <div><h3>Setup</h3><p>Your portal comes ready to use. If you want our help customizing it or adding your SOPs, there is a setup fee, quoted before we start.</p></div>
 <div><h3>Hands-on help</h3><p>That is us doing work with you, such as adding SOPs or training your managers. Unused minutes do not carry over. Extra help is $185 an hour, billed in 15-minute increments.</p></div>
 <div><h3>Your SOPs stay yours</h3><p>Download all of your SOPs as one PDF, or a full backup of your portal, whenever you like.</p></div>
@@ -117,7 +117,7 @@ ${shot('import', 'The SOP import page: describe what you have, copy the instruct
 <div class="card qa"><h3>Do we have to use AI?</h3><p>No. AI is only an optional helper for drafting and importing SOPs, and you choose the tool. The portal itself sends nothing to any AI service, and a person approves every SOP before it is published.</p></div>
 <div class="card qa"><h3>Who counts toward the number of people?</h3><p>Everyone who can sign in, managers and Admins included. When someone leaves, switch them off and their place is free for the next person.</p></div>
 <div class="card qa"><h3>What if we grow past our plan?</h3><p>The portal tells the Admin when it is nearly full. When it is full, it stops before adding another person and gives one button to ask us for a bigger plan. Nobody already signed up is locked out.</p></div>
-<div class="card qa"><h3>Is there a contract?</h3><p>There is a six-month minimum. After that it is month to month.${signupOn ? ` The details are in the <a class="text-link" href="${r}terms/">terms of service</a>.` : ''}</p></div>
+<div class="card qa"><h3>Is there a contract?</h3><p>There is a six-month minimum. After that it is month to month, and you can cancel with 30 days’ notice by email or through Contact support in your portal. Billing starts on a date we give you once your portal is created.${signupOn ? ` The details are in the <a class="text-link" href="${r}terms/">terms of service</a>.` : ''}</p></div>
 <div class="card qa"><h3>Is there a setup fee?</h3><p>Not to get your portal running. There is a setup fee only if you want our help customizing it or adding your SOPs, and we quote it before we start.</p></div>
 <div class="card qa"><h3>What if we stop using it?</h3><p>Your SOPs are yours. An Admin can download all of them as one PDF, and a full backup of the portal, at any time.</p></div>
 <div class="card qa"><h3>Who can see and change what?</h3><p>There are five levels. Viewers read. Staff also run checklists, take quizzes and suggest changes. Editors write drafts. Managers approve and publish. Admins manage people, settings and backups.</p></div>
