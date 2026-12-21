@@ -51,11 +51,11 @@ const productData = () => JSON.stringify({
 const home = ({ r, icon, shot, phone, callForm, signupOn }) => `
 <section class="hero"><div class="container hero-grid">
 <div>
-<h1 class="hero-title"><span class="eyebrow">Procedure software for small businesses: SOPs, checklists and training</span><span class="hero-headline">Stop answering the same questions over and over.</span></h1>
+<span class="eyebrow">Standard operating procedure (SOP) software for small businesses</span>
+<h1>Stop answering the same questions over and over.</h1>
 <p class="lead">Give your team one place to find instructions, follow checklists, and learn how your business works. See who has read each procedure and completed each checklist.</p>
 <div class="button-group"><a class="button" href="${r}demo/">Try the live demo</a><a class="button ghost" href="#request-a-call">Request a call</a></div>
 <p class="hero-note">No sign-up. Nothing to install. Explore a sample business right now.</p>
-<p class="hero-note hero-price">Plans from $179 a month, with setup and support from TechSavvy. <a class="text-link" href="#pricing">See pricing</a></p>
 </div>
 <div class="hero-art">
 ${shot('home', 'The SOP Portal home page: sections down the side, what to do next, and the list of SOPs.', { eager: true })}
@@ -70,7 +70,6 @@ ${phone('home-phone', 'The same portal on a phone.', { eager: true })}
 <div class="card"><span class="icon">${icon('clip')}</span><h3>More consistent work</h3><p>Every procedure runs as a step-by-step checklist. Employees check off each step, add a note if something was different, and the run is saved under their name.</p></div>
 <div class="card"><span class="icon">${icon('award')}</span><h3>Clearer training records</h3><p>Employees confirm they read the current version and take a short quiz. One report shows who has read what, their scores, and what is still to do.</p></div>
 </div>
-<div class="button-group center section-actions"><a class="button" href="${r}demo/">Try the live demo</a><a class="button ghost" href="#pricing">See pricing</a></div>
 </div></section>
 
 <section class="section band" id="live-demo"><div class="container band-grid">
@@ -127,7 +126,6 @@ ${shot('import', 'The SOP import page: describe what you have, copy the instruct
 <li><h3>Review and publish</h3><p>A manager approves each SOP. Add your people, set their jobs, print the QR codes.</p></li>
 <li><h3>Use it and improve it</h3><p>Employees run checklists and take quizzes. Their change requests keep the SOPs current.</p></li>
 </ol>
-<div class="button-group center section-actions"><a class="button" href="#request-a-call">Request a call</a><a class="button ghost" href="#pricing">See pricing</a></div>
 </div></section>
 
 <section class="section" id="pricing"><div class="container">
