@@ -14,14 +14,48 @@ const PLANS = [
   { people: 50, price: 319, minutes: 120 },
 ];
 
+// What search engines read about the product: what it is, who makes it, and the three monthly prices. Nothing here is shown on the page.
+const productData = () => JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': 'https://sopportal.app/#techsavvy',
+      name: 'TechSavvy Consulting, LLC',
+      url: 'https://techsavvy.consulting/',
+      logo: 'https://sopportal.app/assets/brand/logo-final.png',
+      telephone: '+1-918-400-2424',
+      address: { '@type': 'PostalAddress', addressLocality: 'Tulsa', addressRegion: 'OK', addressCountry: 'US' },
+    },
+    {
+      '@type': 'SoftwareApplication',
+      name: 'SOP Portal',
+      url: 'https://sopportal.app/',
+      applicationCategory: 'BusinessApplication',
+      operatingSystem: 'Web browser',
+      description: 'Procedure software for small businesses: keep your SOPs in one place, run them as checklists, and track staff training. Hosted and supported by TechSavvy Consulting.',
+      image: 'https://sopportal.app/assets/brand/share.png',
+      publisher: { '@id': 'https://sopportal.app/#techsavvy' },
+      offers: PLANS.map((p) => ({
+        '@type': 'Offer',
+        name: `Up to ${p.people} people`,
+        price: String(p.price),
+        priceCurrency: 'USD',
+        priceSpecification: { '@type': 'UnitPriceSpecification', price: String(p.price), priceCurrency: 'USD', unitCode: 'MON', referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'MON' } },
+        url: 'https://sopportal.app/#pricing',
+      })),
+    },
+  ],
+}).replace(/</g, '\\u003c');
+
 const home = ({ r, icon, shot, phone, callForm, signupOn }) => `
 <section class="hero"><div class="container hero-grid">
 <div>
-<span class="eyebrow">Standard operating procedure (SOP) software for small businesses</span>
-<h1>Stop answering the same questions over and over.</h1>
+<h1 class="hero-title"><span class="eyebrow">Procedure software for small businesses: SOPs, checklists and training</span><span class="hero-headline">Stop answering the same questions over and over.</span></h1>
 <p class="lead">Give your team one place to find instructions, follow checklists, and learn how your business works. See who has read each procedure and completed each checklist.</p>
 <div class="button-group"><a class="button" href="${r}demo/">Try the live demo</a><a class="button ghost" href="#request-a-call">Request a call</a></div>
 <p class="hero-note">No sign-up. Nothing to install. Explore a sample business right now.</p>
+<p class="hero-note hero-price">Plans from $179 a month, with setup and support from TechSavvy. <a class="text-link" href="#pricing">See pricing</a></p>
 </div>
 <div class="hero-art">
 ${shot('home', 'The SOP Portal home page: sections down the side, what to do next, and the list of SOPs.', { eager: true })}
@@ -36,6 +70,7 @@ ${phone('home-phone', 'The same portal on a phone.', { eager: true })}
 <div class="card"><span class="icon">${icon('clip')}</span><h3>More consistent work</h3><p>Every procedure runs as a step-by-step checklist. Employees check off each step, add a note if something was different, and the run is saved under their name.</p></div>
 <div class="card"><span class="icon">${icon('award')}</span><h3>Clearer training records</h3><p>Employees confirm they read the current version and take a short quiz. One report shows who has read what, their scores, and what is still to do.</p></div>
 </div>
+<div class="button-group center section-actions"><a class="button" href="${r}demo/">Try the live demo</a><a class="button ghost" href="#pricing">See pricing</a></div>
 </div></section>
 
 <section class="section band" id="live-demo"><div class="container band-grid">
@@ -74,6 +109,7 @@ ${shot('training', 'The training report: who has read each SOP, quiz scores and 
 <ul class="ticks"><li>Employees suggest a change from the SOP itself</li><li>Review dates, so SOPs do not go stale</li><li>Five permission levels, from Viewer to Admin</li></ul></div>
 ${shot('dashboard', 'The manager’s dashboard: what is waiting for review, requests from employees and reviews that are due.')}
 </div>
+<div class="button-group center section-actions"><a class="button" href="${r}demo/">Try the live demo</a><a class="button ghost" href="#pricing">See pricing</a></div>
 </div></section>
 
 <section class="section section-soft" id="getting-started"><div class="container">
@@ -91,6 +127,7 @@ ${shot('import', 'The SOP import page: describe what you have, copy the instruct
 <li><h3>Review and publish</h3><p>A manager approves each SOP. Add your people, set their jobs, print the QR codes.</p></li>
 <li><h3>Use it and improve it</h3><p>Employees run checklists and take quizzes. Their change requests keep the SOPs current.</p></li>
 </ol>
+<div class="button-group center section-actions"><a class="button" href="#request-a-call">Request a call</a><a class="button ghost" href="#pricing">See pricing</a></div>
 </div></section>
 
 <section class="section" id="pricing"><div class="container">
@@ -128,9 +165,10 @@ ${PLANS.map((p, i) => `<div class="plan plan-${i + 1}">
 <ul class="ticks gap-top"><li>No pressure</li><li>A person at TechSavvy Consulting in Tulsa replies</li><li>Or call <a class="text-link" href="tel:+19184002424">(918) 400-2424</a></li></ul></div>
 ${callForm()}
 </div></section>
+<script type="application/ld+json">${productData()}</script>
 `;
 
-const demo = ({ r, icon }) => `
+const demo = ({ r, icon, signupOn }) => `
 <section class="page-hero"><div class="container">
 <span class="demo-label">Sample company · Nothing you do is saved</span>
 <h1>Try SOP Portal for yourself.</h1>
@@ -150,7 +188,7 @@ const demo = ({ r, icon }) => `
 </div>
 </div></section>
 
-<section class="cta"><div class="container"><h2>Want to see how this could work for your business?</h2><p>Request a short call and we will walk through it with your kind of work in mind.</p><div class="button-group"><a class="button light" href="${r}#request-a-call">Request a call</a></div></div></section>
+<section class="cta"><div class="container"><h2>Want to see how this could work for your business?</h2><p>Request a short call and we will walk through it with your kind of work in mind.</p><div class="button-group"><a class="button light" href="${r}#request-a-call">Request a call</a><a class="button ghost-light" href="${r}#pricing">See pricing</a>${signupOn ? `<a class="button ghost-light" href="${r}signup/">Sign up</a>` : ''}</div></div></section>
 `;
 
 const phonePage = ({ r }) => `
@@ -229,7 +267,7 @@ ${panel(groups[3])}
 </div>
 </div></section>
 
-<section class="cta"><div class="container"><h2>Still have a question?</h2><p>Request a short call and a person at TechSavvy Consulting in Tulsa will answer it.</p><div class="button-group"><a class="button light" href="${r}#request-a-call">Request a call</a><a class="button ghost-light" href="${r}demo/">Try the live demo</a></div></div></section>
+<section class="cta"><div class="container"><h2>Still have a question?</h2><p>Request a short call and a person at TechSavvy Consulting in Tulsa will answer it.</p><div class="button-group"><a class="button light" href="${r}#request-a-call">Request a call</a><a class="button ghost-light" href="${r}demo/">Try the live demo</a><a class="button ghost-light" href="${r}#pricing">See pricing</a></div></div></section>
 <script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
 `;
 };
@@ -260,10 +298,10 @@ const notFound = () => `
 `;
 
 export const pages = [
-  { path: '', title: 'SOP Software for Small Businesses | SOP Portal', description: 'Organize your company’s standard operating procedures (SOPs), turn them into step-by-step checklists, and track employee training. Hosted and supported by TechSavvy Consulting. Try the live demo.', body: home },
+  { path: '', title: 'Procedure Software for Small Business | SOP Portal', description: 'Procedure software for small businesses: keep your SOPs in one place, run them as checklists, and track staff training. Hosted by TechSavvy. Try the demo.', body: home },
   // (Features and Pricing are parts of the home page.)
-  { path: 'demo/', title: 'Live demo | SOP Portal', description: 'Try SOP Portal now with a sample company. Explore as staff, as a manager, or on a phone. No sign-up, and nothing is saved.', body: demo },
-  { path: 'faq/', title: 'FAQ | SOP Portal', description: 'Answers to common questions about SOP Portal: getting started, plans and billing, how the portal works, and how your information is kept.', body: faq },
+  { path: 'demo/', title: 'Live Demo of Procedure and SOP Software | SOP Portal', description: 'Try SOP Portal now with a sample company. Explore as staff, as a manager, or on a phone. No sign-up, and nothing is saved.', body: demo },
+  { path: 'faq/', title: 'FAQ: Pricing, Setup and Support | SOP Portal', description: 'Answers to common questions about SOP Portal, the procedure software for small businesses: getting started, plans and billing, and how your information is kept.', body: faq },
   { path: 'support/', title: 'Customer support | SOP Portal', description: 'For SOP Portal customers who cannot reach their portal: cancel, ask about billing, or request your files.', body: support },
   { path: 'demo/phone/', title: 'Phone demo | SOP Portal', description: 'SOP Portal in a phone frame: the staff view at the size of a phone.', body: phonePage, hidden: true },
   { path: 'signup/', title: 'Sign up | SOP Portal', description: 'Sign up for SOP Portal: choose a plan, tell us about your business, and agree to the terms. We set up, host and support your private portal.', body: signup, legal: true },

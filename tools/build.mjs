@@ -166,7 +166,10 @@ function layout(page, body, r) {
 <meta property="og:title" content="${esc(page.title)}">
 <meta property="og:description" content="${esc(page.description)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE}/assets/shots/home.webp">
+<meta property="og:image" content="${SITE}/assets/brand/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SOP Portal: procedure software for small businesses, by TechSavvy Consulting">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${r}assets/brand/icon.png">
 <link rel="stylesheet" href="${r}assets/site.css">
@@ -176,6 +179,7 @@ function layout(page, body, r) {
 <div class="utility-bar"><div class="container utility-inner"><span class="utility-note">SOP Portal is made and supported by TechSavvy Consulting in Tulsa.</span><span><a href="tel:+19184002424">(918) 400-2424</a> &nbsp;·&nbsp; <a href="https://techsavvy.consulting/" target="_blank" rel="noopener">techsavvy.consulting</a></span></div></div>
 <header class="site-header"><div class="container header-inner">
 <div class="brand"><a class="brand-logo" href="https://techsavvy.consulting/" target="_blank" rel="noopener"><img src="${r}assets/brand/logo-final.png" width="132" height="44" alt="TechSavvy Consulting: go to techsavvy.consulting"></a><a class="brand-name" href="${r}">SOP Portal</a></div>
+<a class="header-call" href="${r}#request-a-call">Request a call</a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site_nav">Menu</button>
 <nav class="site-nav" id="site_nav" aria-label="Main">
 <a href="${page.path === '' && !page.file ? '#top' : r}">Home</a>
@@ -226,5 +230,6 @@ for (const name of readdirSync(join(ROOT, 'assets', 'shots'))) if (name.endsWith
 
 const listed = live.filter((p) => !p.hidden);
 writeFileSync(join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${listed.map((p) => `<url><loc>${SITE}/${p.path}</loc></url>`).join('\n')}\n</urlset>\n`);
-writeFileSync(join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /demo/staff/\nDisallow: /demo/manager/\nSitemap: ${SITE}/sitemap.xml\n`);
+// The demo's own pages carry a "do not list" tag. Search engines may look at them so they can read that tag.
+writeFileSync(join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`${written} pages written`);

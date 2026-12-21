@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /demo/staff/
-Disallow: /demo/manager/
 Sitemap: https://sopportal.app/sitemap.xml

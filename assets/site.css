@@ -1997,3 +1997,65 @@ a.brand-name:hover {
     font-size: min(1.14rem, 2.05vw);
   }
 }
+
+/* ---- Search words in the main heading, calls to action (Dec 21, 2026) ---- */
+/* The small line above the headline is part of the main heading, so search engines read it, and it looks as it did. */
+.hero h1.hero-title {
+  margin-top: 0;
+}
+
+.hero-title .eyebrow {
+  font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: 0.16em;
+  text-wrap: balance;
+}
+
+.hero-title .hero-headline {
+  display: block;
+  margin-top: 16px;
+}
+
+.hero-note.hero-price {
+  margin-top: 6px;
+}
+
+.section-actions {
+  margin-top: 44px;
+}
+
+/* On tablets and phones the menu is folded away, so "Request a call" stays in sight next to it. */
+.header-call {
+  display: none;
+}
+
+@media (max-width: 980px) {
+  .header-inner {
+    gap: 10px;
+  }
+
+  .header-call {
+    display: inline-flex;
+    align-items: center;
+    margin-left: auto;
+    min-height: 44px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: var(--blue);
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 650;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .header-call:hover {
+    background: var(--blue-dark);
+  }
+}
+
+/* Narrow phones have no room beside the name and Menu; the phone number at the very top is their call button. */
+@media (max-width: 479px) {
+  .header-call {
+    display: none;
+  }
+}
