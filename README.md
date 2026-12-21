@@ -1,63 +1,47 @@
-# TechSavvy SOP Portal Website v2
+# sopportal.app
 
-Static marketing website for the TechSavvy SOP Portal.
+The website for SOP Portal by TechSavvy Consulting, and the live demo at `/demo/`.
 
-## What changed
+It is plain files served by GitHub Pages from the `main` branch. Nothing is loaded from anywhere else: no outside fonts, scripts or trackers. The "Book a call" form is delivered by Formspree.
 
-- Rebuilt the top hero around a clearer small-business pain point.
-- Kept the existing TechSavvy colors, logo, background, video, and product screenshots.
-- Added stronger positioning around AI-assisted SOP creation, QR-code mobile access, training, checklists, manager control, and change requests.
-- Added a clickable screenshot gallery with larger-image modal views and feature details.
-- Added mobile-responsive layout, accessible labels, keyboard-friendly modal close behavior, SEO metadata, and structured data.
-- Preserved the simple static hosting model and port number.
+## What is here
 
-## Run locally
+| Folder or file | What it is |
+|---|---|
+| `index.html`, `features/`, `pricing/`, `guide/`, `404.html` | The pages. **Written by `tools/build.mjs`; do not edit them by hand.** |
+| `tools/pages.mjs` | The words on every page. Change the words here. |
+| `tools/build.mjs` | Writes the pages with the shared header and footer. |
+| `assets/site.css`, `assets/site.js` | The look (it follows techsavvy.consulting) and the small script (menu button, call form). |
+| `assets/shots/` | Pictures of the portal, taken from the demo by the portal project's `dev/site-pictures.ts`. |
+| `demo/index.html`, `demo/phone/` | The demo's front door and the phone frame. Pages of this site. |
+| `demo/staff/`, `demo/manager/`, `demo/assets/`, `demo/demo*.js`, `demo/demo.css` | The demo itself: a frozen copy of the real portal with a made-up company, made by the portal project's `dev/demo-copy.ts`. **Never edit these by hand.** |
 
-```powershell
-cd C:\Codex\license-admin\sop-portal-website-v2
-python -m http.server 8023
-```
+## Changing the words
 
-Then open:
+1. Edit `tools/pages.mjs`.
+2. Run `node tools/build.mjs`.
+3. Look at it: serve this folder on your own computer and open it in a browser.
+4. Commit, and push to `main` when it should go live.
 
-```text
-http://localhost:8023
-```
+Every claim on the site was checked against what the portal really does. Keep it that way: if the portal changes, change the words.
 
-On macOS/Linux:
+## Refreshing the demo and the pictures
 
-```bash
-cd sop-portal-website-v2
-python3 -m http.server 8023
-```
+When the portal changes, in the portal project:
 
-## Files
+    node dev/demo-copy.ts <a folder for the copy>
+    node dev/site-pictures.ts <that folder> <a folder for the pictures>
 
-```text
-index.html
-styles.css
-script.js
-assets/
-  brand/       logos and favicon
-  screens/     full-size software screenshots
-  screens/thumbs/ optimized thumbnail previews
-  video/       commercial video, captions, and poster image
-```
+The first must end with "Checked: nothing of this computer is in them". Then here:
 
-## Contact form
+    node tools/build.mjs --demo <the copy folder> --shots <the pictures folder>
 
-The form is static and opens a prefilled email to:
+## The old site
 
-```text
-sales@techsavvy.consulting
-```
+The site as it was before the December 2026 rebuild is kept under the tag `old-site-2026-12-21`. To see it: `git checkout old-site-2026-12-21`. To put it back, make `main` point at that tag again.
 
-For production, replace the JavaScript mailto behavior with Formspree, HubSpot, Wix, or your preferred form handler.
+## Rules
 
-## Suggested production edits
-
-1. Confirm final CTA wording: “Book a demo,” “Request a call back,” or “Schedule SOP Portal walkthrough.”
-2. Confirm whether “Included for qualifying managed clients” should be more specific.
-3. Replace or add any real customer proof, testimonials, implementation examples, or screenshots from current releases.
-4. Set the final production URL in Open Graph/canonical tags if desired.
-5. Compress the MP4 further for public web hosting if bandwidth is a concern.
+- Everything in the demo is made up. No real company, person or SOP ever goes into it.
+- No prices are published unless Kyle gives them.
+- Publishing is Kyle's call each time.
