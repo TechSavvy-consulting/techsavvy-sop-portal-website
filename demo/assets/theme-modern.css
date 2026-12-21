@@ -1,0 +1,1155 @@
+/*
+  SOP Portal, Modern template. The portal's default look.
+
+  A dark blue bar across the top, a white menu strip under it, white panels on
+  a light gray page, compact text and buttons. The page pieces are the same
+  ones Classic has; this file only lays them out and colors them differently.
+
+  Every rule starts with html[data-theme="modern"], so nothing here touches a
+  page shown in another template.
+*/
+
+@font-face { font-family: 'Fira Sans'; font-weight: 400; font-style: normal; font-display: swap; src: url('/assets/fonts/fira-sans-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Fira Sans'; font-weight: 500; font-style: normal; font-display: swap; src: url('/assets/fonts/fira-sans-latin-500-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Fira Sans'; font-weight: 600; font-style: normal; font-display: swap; src: url('/assets/fonts/fira-sans-latin-600-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Fira Sans'; font-weight: 700; font-style: normal; font-display: swap; src: url('/assets/fonts/fira-sans-latin-700-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Archivo Black'; font-weight: 400; font-style: normal; font-display: swap; src: url('/assets/fonts/archivo-black-latin-400-normal.woff2') format('woff2'); }
+
+html[data-theme='modern'] {
+  /* Brand */
+  --main: #1b2a41;
+  --main-ink: #ffffff;
+  --main-dim: #c9d3e0;
+  --hi: #f4b81c;
+  --hi-ink: #1b2a41;
+  --hi-edge: #d79f0e;
+  --hi-tint: #fff8e0;
+  --hi-mark: #f2b705;
+
+  /* The names the pages already use, set to this template's values */
+  --primary: #1b2a41;
+  --accent: #f4b81c;
+  --dark: #1b2a41;
+  --light: #eef1f5;
+  --text: #18212f;
+  --ink2: #44536a;
+  --muted: #5c6b7e;
+  --line: #d8dee6;
+  --line2: #e6eaf0;
+  --edge: #c5cdd8;
+  --surface: #ffffff;
+  --surface-soft: #fafbfc;
+  --on-dark: #ffffff;
+  --on-dark-soft: #c9d3e0;
+  --on-primary: #ffffff;
+  --primary-ink: #1d47a3;
+  --primary-fill: #1b2a41;
+  --primary-fill-2: #1b2a41;
+  --primary-soft: #eff4fc;
+  --accent-soft: #fff8e0;
+  --focus: #2457c5;
+
+  --ok-bg: #e9f7ef;
+  --ok-ink: #1c5b36;
+  --ok-line: #bfe3cd;
+  --warn-bg: #fff8e0;
+  --warn-ink: #5a4500;
+  --warn-line: #f1dc96;
+  --err-bg: #fbeae8;
+  --err-ink: #8a241c;
+  --err-line: #edbdb8;
+  --off-bg: #eef1f5;
+  --off-ink: #44536a;
+  --off-line: #c5cdd8;
+
+  --radius-card: 10px;
+  --radius-ctl: 8px;
+  --shadow: none;
+  --font: 'Fira Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --heavy: 700;
+}
+
+html[data-theme='modern'] body {
+  font-size: 14px;
+  line-height: 1.4;
+  background: var(--light);
+  -webkit-font-smoothing: antialiased;
+}
+
+html[data-theme='modern'] h1 {
+  font-size: 22px;
+  letter-spacing: -0.2px;
+  margin: 0 0 8px;
+}
+
+html[data-theme='modern'] h2 {
+  font-size: 16px;
+  letter-spacing: 0;
+  margin: 0 0 8px;
+}
+
+html[data-theme='modern'] .small {
+  font-size: 12.5px;
+}
+
+html[data-theme='modern'] :where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+
+/* ---------- buttons and pills ---------- */
+
+html[data-theme='modern'] .btn {
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: 8px;
+  border: 1px solid var(--edge);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+
+html[data-theme='modern'] .btn.primary {
+  background: var(--hi);
+  border-color: var(--hi-edge);
+  color: var(--hi-ink);
+}
+
+html[data-theme='modern'] .btn.secondary {
+  color: var(--text);
+}
+
+html[data-theme='modern'] .btn.warn {
+  background: var(--main);
+  border-color: var(--main);
+  color: var(--main-ink);
+}
+
+html[data-theme='modern'] .btn.warn:hover {
+  filter: brightness(1.15);
+}
+
+html[data-theme='modern'] .btn.danger {
+  background: var(--surface);
+  border-color: #e3b1ac;
+  color: #b03127;
+}
+
+html[data-theme='modern'] .btn.link {
+  border: 0;
+  background: none;
+  min-height: 0;
+  padding: 4px 0;
+  color: var(--primary-ink);
+  font-weight: 500;
+  white-space: normal;
+}
+
+html[data-theme='modern'] .btn.muted-action {
+  color: var(--muted);
+  background: var(--surface-soft);
+  border-style: dashed;
+}
+
+html[data-theme='modern'] .pill {
+  padding: 2px 9px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* ---------- layout: a bar and a menu strip across the top ---------- */
+
+html[data-theme='modern'] .app {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr auto;
+  grid-template-areas: 'top' 'menu' 'main' 'foot';
+}
+
+html[data-theme='modern'] .app.in-library {
+  grid-template-columns: 250px minmax(0, 1fr);
+  grid-template-areas: 'top top' 'menu menu' 'lib main' 'foot foot';
+}
+
+/* The side column is not a box in this template: its pieces take their own places on the page. */
+html[data-theme='modern'] .side {
+  display: contents;
+}
+
+html[data-theme='modern'] .top {
+  grid-area: top;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  min-height: 56px;
+  padding: 8px 22px;
+  background: var(--main);
+  color: var(--main-ink);
+}
+
+html[data-theme='modern'] .brand {
+  gap: 10px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+html[data-theme='modern'] .brand-logo {
+  width: auto;
+  height: 36px;
+  max-width: 120px;
+  border-radius: 7px;
+  padding: 3px 5px;
+}
+
+html[data-theme='modern'] .brand-title {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.1px;
+}
+
+html[data-theme='modern'] .brand-sub {
+  display: none;
+}
+
+html[data-theme='modern'] .side-search {
+  order: 0;
+  flex: 1;
+  max-width: 470px;
+  margin: 0 0 0 14px;
+  gap: 6px;
+}
+
+html[data-theme='modern'] .search {
+  min-height: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 8px;
+  background: color-mix(in srgb, #fff 11%, transparent);
+  color: var(--main-ink);
+  font-size: 13.5px;
+  padding: 0 12px;
+}
+
+html[data-theme='modern'] .search::placeholder {
+  color: var(--main-dim);
+  opacity: 1;
+}
+
+html[data-theme='modern'] .search:focus {
+  background: color-mix(in srgb, #fff 18%, transparent);
+  outline: 0;
+  box-shadow: 0 0 0 2px var(--hi);
+}
+
+/* Buttons on the dark bar: an outline, so they sit quietly beside the brand. */
+html[data-theme='modern'] .top .btn {
+  background: transparent;
+  border-color: color-mix(in srgb, var(--main-ink) 33%, transparent);
+  color: var(--main-ink);
+}
+
+html[data-theme='modern'] .top .btn:hover {
+  background: color-mix(in srgb, var(--main-ink) 11%, transparent);
+  filter: none;
+}
+
+html[data-theme='modern'] .top :where(a, button, input):focus-visible {
+  outline-color: var(--hi);
+}
+
+html[data-theme='modern'] .user-box {
+  order: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 0 auto;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-radius: 0;
+}
+
+html[data-theme='modern'] .user-name {
+  text-align: right;
+  line-height: 1.2;
+}
+
+html[data-theme='modern'] .user-box b {
+  font-weight: 600;
+  font-size: 13px;
+}
+
+html[data-theme='modern'] .user-role {
+  font-size: 12px;
+  color: var(--main-dim);
+  margin: 0;
+}
+
+html[data-theme='modern'] .user-box .toolbar {
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+html[data-theme='modern'] .nav-toggle {
+  order: 0;
+  width: auto;
+  margin: 0;
+}
+
+html[data-theme='modern'] .menu {
+  grid-area: menu;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 2px;
+  margin: 0;
+  padding: 0 22px;
+  min-height: 44px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+html[data-theme='modern'] .menu .menu-library {
+  display: flex;
+}
+
+html[data-theme='modern'] .menu a {
+  min-height: 44px;
+  padding: 0 13px;
+  background: none;
+  border-radius: 0;
+  border-bottom: 3px solid transparent;
+  box-shadow: none;
+  color: var(--ink2);
+  font-weight: 500;
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+
+html[data-theme='modern'] .menu a:hover {
+  background: none;
+  color: var(--text);
+}
+
+html[data-theme='modern'] .menu a.active {
+  background: none;
+  box-shadow: none;
+  color: var(--text);
+  font-weight: 600;
+  border-bottom-color: var(--hi);
+}
+
+/* "Admin" sits at the right end of the strip, with the admin pages after it. */
+html[data-theme='modern'] .menu .nav-head {
+  align-self: center;
+  margin: 0 4px 0 auto;
+  padding-left: 16px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+/* The SOP sections: a quiet list down the left of the library, and nowhere else. */
+html[data-theme='modern'] .libnav {
+  display: none;
+}
+
+html[data-theme='modern'] .in-library .libnav {
+  grid-area: lib;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 18px 0 40px 22px;
+}
+
+html[data-theme='modern'] .libnav a {
+  min-height: 36px;
+  padding: 6px 10px;
+  background: none;
+  border-radius: 7px;
+  box-shadow: none;
+  color: var(--ink2);
+  font-weight: 500;
+  font-size: 13.5px;
+}
+
+html[data-theme='modern'] .libnav a:hover {
+  background: var(--line2);
+  color: var(--text);
+}
+
+html[data-theme='modern'] .libnav a.active {
+  background: var(--main);
+  color: var(--main-ink);
+  font-weight: 600;
+}
+
+html[data-theme='modern'] .badge {
+  background: var(--line2);
+  color: var(--ink2);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 1px 7px;
+}
+
+html[data-theme='modern'] .libnav a.active .badge {
+  background: color-mix(in srgb, #fff 20%, transparent);
+  color: var(--main-ink);
+}
+
+html[data-theme='modern'] .main {
+  grid-area: main;
+  width: 100%;
+  max-width: 1560px;
+  margin: 0 auto;
+  padding: 18px 22px 40px;
+  gap: 14px;
+}
+
+html[data-theme='modern'] .support-footer {
+  grid-area: foot;
+  margin: 0;
+  padding: 0 22px 14px;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  color: #6b7686;
+  font-size: 11.5px;
+  text-align: right;
+}
+
+html[data-theme='modern'] .support-footer b,
+html[data-theme='modern'] .support-footer span {
+  display: inline;
+  font-weight: 400;
+}
+
+html[data-theme='modern'] .support-footer b {
+  margin-right: 4px;
+}
+
+/* ---------- panels ---------- */
+
+html[data-theme='modern'] .hero,
+html[data-theme='modern'] .card,
+html[data-theme='modern'] .login-card,
+html[data-theme='modern'] .list,
+html[data-theme='modern'] .article {
+  background: var(--surface);
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+html[data-theme='modern'] .hero {
+  padding: 16px 18px;
+}
+
+html[data-theme='modern'] .hero h1 {
+  font-size: 22px;
+  line-height: 1.2;
+  letter-spacing: -0.2px;
+  margin: 4px 0 0;
+}
+
+html[data-theme='modern'] .eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+html[data-theme='modern'] .lead {
+  font-size: 14px;
+}
+
+html[data-theme='modern'] .card {
+  padding: 16px 18px;
+}
+
+html[data-theme='modern'] .metrics {
+  gap: 10px;
+  margin-top: 14px;
+}
+
+html[data-theme='modern'] .metric {
+  border-radius: 8px;
+  padding: 11px 14px;
+  background: var(--surface-soft);
+}
+
+html[data-theme='modern'] .metric strong {
+  font-family: 'Archivo Black', var(--font);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 1.1;
+  color: var(--text);
+}
+
+html[data-theme='modern'] .metric span {
+  font-size: 12.5px;
+  margin-top: 3px;
+}
+
+html[data-theme='modern'] .metric.link-card:hover {
+  border-color: var(--hi-mark);
+  background: var(--hi-tint);
+  box-shadow: none;
+}
+
+html[data-theme='modern'] .callout,
+html[data-theme='modern'] .flash {
+  border-radius: 8px;
+  padding: 10px 13px;
+}
+
+html[data-theme='modern'] .flash {
+  font-weight: 500;
+}
+
+html[data-theme='modern'] .flash.info,
+html[data-theme='modern'] .callout {
+  background: var(--primary-soft);
+  border-color: #c6d6f2;
+  color: #1b3a78;
+}
+
+html[data-theme='modern'] .callout.warning {
+  background: var(--warn-bg);
+  border-color: var(--warn-line);
+  color: var(--warn-ink);
+}
+
+/* ---------- forms ---------- */
+
+html[data-theme='modern'] .stack {
+  gap: 12px;
+}
+
+html[data-theme='modern'] .field label,
+html[data-theme='modern'] .choices legend {
+  font-weight: 600;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+html[data-theme='modern'] .field input,
+html[data-theme='modern'] .field select,
+html[data-theme='modern'] .field textarea {
+  min-height: 38px;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  padding: 7px 10px;
+}
+
+html[data-theme='modern'] .field textarea {
+  min-height: 90px;
+}
+
+html[data-theme='modern'] .choice,
+html[data-theme='modern'] .check-row {
+  border-radius: 8px;
+  padding: 10px 12px;
+  gap: 10px;
+}
+
+html[data-theme='modern'] .choice:has(input:checked),
+html[data-theme='modern'] .check-row:has(input:checked) {
+  border-color: var(--hi-mark);
+  background: var(--hi-tint);
+  box-shadow: none;
+}
+
+html[data-theme='modern'] .choice input,
+html[data-theme='modern'] .check-row input {
+  width: 17px;
+  height: 17px;
+  margin-top: 1px;
+  accent-color: var(--main);
+}
+
+html[data-theme='modern'] .quiz-question {
+  border-radius: 8px;
+}
+
+html[data-theme='modern'] .quiz-question legend {
+  font-weight: 600;
+}
+
+html[data-theme='modern'] .setup-key {
+  border-radius: 8px;
+  font-size: 16px;
+  border-color: var(--warn-line);
+}
+
+/* ---------- facts and tables ---------- */
+
+html[data-theme='modern'] .facts div,
+html[data-theme='modern'] .action-list > div,
+html[data-theme='modern'] .meta-card {
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+html[data-theme='modern'] .facts dt {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+html[data-theme='modern'] .facts dd {
+  font-weight: 600;
+}
+
+html[data-theme='modern'] .table-wrap {
+  border-radius: 8px;
+}
+
+html[data-theme='modern'] .table {
+  font-size: 13.5px;
+}
+
+html[data-theme='modern'] .table th {
+  background: var(--surface-soft);
+  color: var(--muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line2);
+}
+
+html[data-theme='modern'] .table td {
+  padding: 9px 12px;
+  border-top-color: var(--line2);
+}
+
+html[data-theme='modern'] .table a {
+  color: var(--primary-ink);
+}
+
+/* ---------- sign-in and the one-job pages ---------- */
+
+html[data-theme='modern'] body.bare {
+  background: var(--main);
+}
+
+html[data-theme='modern'] .login-card {
+  width: min(460px, 100%);
+  padding: 26px 28px;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
+}
+
+html[data-theme='modern'] .login-card h1 {
+  font-size: 22px;
+}
+
+html[data-theme='modern'] .login-logo {
+  width: 130px;
+  border-radius: 8px;
+}
+
+/* ---------- the SOP library ---------- */
+
+html[data-theme='modern'] .library {
+  grid-template-columns: minmax(240px, 330px) minmax(0, 1fr);
+  gap: 14px;
+}
+
+html[data-theme='modern'] .list {
+  padding: 12px;
+  top: 14px;
+  max-height: calc(100vh - 28px);
+}
+
+html[data-theme='modern'] .item {
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  border-color: var(--line2);
+}
+
+html[data-theme='modern'] .item:hover {
+  border-color: var(--edge);
+  background: var(--surface-soft);
+}
+
+html[data-theme='modern'] .item.active {
+  border-color: var(--hi-mark);
+  background: var(--hi-tint);
+  box-shadow: none;
+}
+
+html[data-theme='modern'] .item .id,
+html[data-theme='modern'] .idline {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+html[data-theme='modern'] .item .title {
+  font-weight: 600;
+  margin: 3px 0;
+}
+
+html[data-theme='modern'] .article {
+  padding: 20px 24px;
+  font-size: 14.5px;
+}
+
+html[data-theme='modern'] .article-header {
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom-color: var(--line2);
+}
+
+html[data-theme='modern'] .article h2 {
+  font-size: 24px;
+  letter-spacing: -0.3px;
+  margin: 4px 0 8px;
+}
+
+html[data-theme='modern'] .access {
+  background: var(--line2);
+  border: 0;
+  color: var(--ink2);
+  font-weight: 600;
+  padding: 4px 10px;
+}
+
+html[data-theme='modern'] .chip {
+  background: var(--light);
+  border-color: var(--line2);
+  color: var(--ink2);
+  padding: 2px 9px;
+}
+
+html[data-theme='modern'] .block h3 {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+html[data-theme='modern'] .tools {
+  background: var(--surface-soft);
+  border: 1px solid var(--line2);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+html[data-theme='modern'] .qr summary {
+  font-weight: 500;
+  font-size: 13.5px;
+}
+
+html[data-theme='modern'] .qr-box img {
+  border-radius: 8px;
+}
+
+html[data-theme='modern'] .meta-card {
+  background: var(--surface-soft);
+  border-color: var(--line2);
+}
+
+html[data-theme='modern'] .meta-card b {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+html[data-theme='modern'] .article .steps li {
+  margin: 8px 0;
+  padding-left: 4px;
+}
+
+html[data-theme='modern'] .article .steps li::marker {
+  font-weight: 700;
+  color: var(--main);
+}
+
+html[data-theme='modern'] .validation {
+  background: var(--ok-bg);
+  border-color: var(--ok-line);
+  color: var(--ok-ink);
+  border-radius: 8px;
+  padding: 10px 13px;
+}
+
+html[data-theme='modern'] .note {
+  border-radius: 8px;
+  padding: 10px 13px;
+}
+
+html[data-theme='modern'] .related a {
+  border-color: var(--edge);
+  padding: 5px 11px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+html[data-theme='modern'] .related a:hover {
+  background: var(--surface-soft);
+  border-color: var(--edge);
+}
+
+html[data-theme='modern'] .footer-meta {
+  border-top-color: var(--line2);
+}
+
+html[data-theme='modern'] .footer-meta div {
+  background: var(--surface-soft);
+  border: 1px solid var(--line2);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+/* ---------- smaller screens ---------- */
+
+@media (max-width: 1120px) {
+  html[data-theme='modern'] .app.in-library {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto 1fr auto;
+    grid-template-areas: 'top' 'menu' 'lib' 'main' 'foot';
+  }
+
+  html[data-theme='modern'] .in-library .libnav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 12px 22px 0;
+  }
+
+  html[data-theme='modern'] .libnav a {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    gap: 8px;
+  }
+
+  html[data-theme='modern'] .list {
+    max-height: 420px;
+  }
+}
+
+@media (max-width: 900px) {
+  html[data-theme='modern'] .library {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html[data-theme='modern'] .list {
+    max-height: none;
+  }
+
+  html[data-theme='modern'] .top {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 14px;
+  }
+
+  html[data-theme='modern'] .side-search {
+    order: 5;
+    flex: 1 0 100%;
+    max-width: none;
+    margin: 0;
+  }
+
+  html[data-theme='modern'] .menu {
+    padding: 0 8px;
+  }
+
+  html[data-theme='modern'] .menu .nav-head {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  html[data-theme='modern'] .btn {
+    min-height: 42px;
+  }
+
+  html[data-theme='modern'] .main {
+    padding: 14px;
+  }
+
+  html[data-theme='modern'] .user-name {
+    display: none;
+  }
+
+  html[data-theme='modern'] .nav-toggle {
+    margin-left: auto;
+  }
+
+  html[data-theme='modern'] .user-box {
+    order: 6;
+    margin: 0;
+    flex: 1 0 100%;
+  }
+
+  html[data-theme='modern'].js .app:not(.open) .user-box {
+    display: none;
+  }
+
+  html[data-theme='modern'] .menu {
+    flex-direction: column;
+    padding: 4px 8px 8px;
+  }
+
+  html[data-theme='modern'] .menu a {
+    border-bottom: 0;
+    border-left: 3px solid transparent;
+    border-radius: 0;
+  }
+
+  html[data-theme='modern'] .menu a.active {
+    border-left-color: var(--hi);
+    background: var(--hi-tint);
+  }
+
+  html[data-theme='modern'] .menu .nav-head {
+    align-self: flex-start;
+    margin: 8px 0 2px 13px;
+    padding: 0;
+  }
+
+  html[data-theme='modern'] .in-library .libnav {
+    padding: 10px 14px 0;
+  }
+
+  html[data-theme='modern'] .article {
+    padding: 16px;
+  }
+
+  html[data-theme='modern'] .article h2 {
+    font-size: 21px;
+  }
+
+  html[data-theme='modern'] .metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media print {
+  html[data-theme='modern'] body {
+    background: #fff;
+  }
+
+  html[data-theme='modern'] .app,
+  html[data-theme='modern'] .app.in-library {
+    display: block;
+  }
+
+  html[data-theme='modern'] .top,
+  html[data-theme='modern'] .menu,
+  html[data-theme='modern'] .libnav,
+  html[data-theme='modern'] .support-footer {
+    display: none;
+  }
+}
+
+/* ---------- the admin side ---------- */
+
+html[data-theme='modern'] .subnav {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  padding: 0;
+  gap: 2px;
+  margin-bottom: 18px;
+}
+
+html[data-theme='modern'] .subnav a {
+  border-radius: 0;
+  padding: 9px 12px;
+  font-weight: 600;
+  color: var(--ink2);
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+}
+
+html[data-theme='modern'] .subnav a:hover {
+  background: var(--line2);
+  color: var(--text);
+}
+
+html[data-theme='modern'] .subnav a.active {
+  background: transparent;
+  color: var(--text);
+  border-bottom-color: var(--hi-mark);
+}
+
+html[data-theme='modern'] .callout.ok {
+  background: var(--ok-bg);
+  border-color: var(--ok-line);
+  color: var(--ok-ink);
+}
+
+html[data-theme='modern'] .file-row,
+html[data-theme='modern'] .preview-item {
+  background: var(--surface);
+  border-color: var(--line);
+}
+
+html[data-theme='modern'] .choice-row input[type='text'],
+html[data-theme='modern'] .inline-form input[type='text'] {
+  border-color: var(--edge);
+}
+
+html[data-theme='modern'] .choice-row input[type='radio'] {
+  accent-color: var(--main);
+}
+
+html[data-theme='modern'] .rules {
+  border-left: 4px solid var(--hi-mark);
+}
+
+/* ---------- the guided pieces: Modern's colours ---------- */
+
+html[data-theme='modern'] {
+  --info-bg: #eff4fc;
+  --info-ink: #1d47a3;
+  --info-line: #c7d7f3;
+  --info-solid: #3b6fd4;
+  --ok-solid: #1f7a44;
+  --err-solid: #c0392b;
+  --warn-solid: #f2b705;
+  --off-solid: #a9b4c3;
+  --on-solid: #ffffff;
+  --now-fill: var(--hi);
+  --now-ink: var(--hi-ink);
+  --now-ring: color-mix(in srgb, var(--hi) 30%, white);
+  --track-line: var(--edge);
+}
+
+html[data-theme='modern'] .hello h1 {
+  font-family: 'Archivo Black', var(--font);
+  font-weight: 400;
+  font-size: 26px;
+}
+
+html[data-theme='modern'] .stat-num {
+  font-family: 'Archivo Black', var(--font);
+  font-weight: 400;
+}
+
+html[data-theme='modern'] .stat-num.clear {
+  font-family: var(--font);
+  font-weight: 700;
+}
+
+html[data-theme='modern'] .stat,
+html[data-theme='modern'] .track-box,
+html[data-theme='modern'] .nextstep,
+html[data-theme='modern'] .runstep label,
+html[data-theme='modern'] .readsteps li {
+  border-radius: 12px;
+}
+
+@media (max-width: 700px) {
+  html[data-theme='modern'] .js .run-progress,
+  html[data-theme='modern'].js .run-progress {
+    margin: -14px -14px 0;
+  }
+}
+
+html[data-theme='modern'] .pagehead-txt h1 {
+  font-size: 24px;
+}
+
+html[data-theme='modern'] .formstep,
+html[data-theme='modern'] .tip,
+html[data-theme='modern'] .empty,
+html[data-theme='modern'] .doit,
+html[data-theme='modern'] .pick,
+html[data-theme='modern'] .table.cards.labelled tr {
+  border-radius: 12px;
+}
+
+html[data-theme='modern'] .subnav {
+  gap: 4px 16px;
+}
+
+html[data-theme='modern'] .subnav-label {
+  padding: 0 12px;
+}
+
+html[data-theme='modern'] .subnav a {
+  display: inline-flex;
+}
+
+/* The one green button: it publishes, or finishes a job. */
+html[data-theme='modern'] .btn.go {
+  background: var(--ok-solid);
+  border-color: var(--ok-solid);
+  color: var(--on-solid);
+}
+
+html[data-theme='modern'] .btn.go:hover {
+  filter: brightness(0.94);
+}
+
+html[data-theme='modern'] .field .hint {
+  font-size: 14px;
+}
+
+/* The section row on a phone: flush with the edges of the page area, whose padding is 14px here. */
+@media (max-width: 700px) {
+  html[data-theme='modern'] .secrow {
+    margin: -14px -14px 0;
+    padding: 10px 14px;
+  }
+}
+
+html[data-theme='modern'] .sectile {
+  border-radius: var(--radius-card);
+  background: var(--surface-soft);
+}
+
+html[data-theme='modern'] .secrow a.active .badge {
+  background: var(--hi);
+  color: var(--hi-ink);
+}
+
+/* ---------- Contact support ---------- */
+
+/* The foot of the page: the logo and the same words, as a button. */
+html[data-theme='modern'] a.support-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 4px 22px 16px;
+  font-size: 13px;
+  color: var(--ink2);
+}
+
+html[data-theme='modern'] .support-footer .support-logo {
+  width: 120px;
+  margin: 0;
+  border: 1px solid var(--off-line);
+}
+
+html[data-theme='modern'] .support-footer b {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 13.5px;
+  margin: 0;
+}
+
+html[data-theme='modern'] a.support-footer {
+  position: static;
+  box-shadow: none;
+  background: none;
+}
+
+html[data-theme='modern'] a.support-footer b,
+html[data-theme='modern'] a.support-footer span {
+  display: inline;
+}

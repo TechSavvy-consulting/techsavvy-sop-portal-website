@@ -1,0 +1,943 @@
+/*
+  SOP Portal - the TNG template. Internal use.
+
+  Black screens, peach and orange writing, tall capitals, a left rail of
+  coloured blocks and pill-shaped buttons. It sits on top of app.css (the
+  structure, with the menu down the left side) and changes only the look.
+  Every rule starts with html[data-theme='tng'], and the file is loaded for
+  screens only: a printout keeps the plain look.
+
+  It keeps its own colours. A portal's brand colours do not change it, because
+  every pair here was chosen to stay readable on black (4.5 to 1 or better).
+
+  The same status code as the other templates, always with an icon and a word:
+  blue = being written, gold = waiting, green = done, red = overdue or sent
+  back, grey = archived.
+*/
+
+@font-face {
+  font-family: 'Antonio';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/antonio-latin-400-normal.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Antonio';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/assets/fonts/antonio-latin-700-normal.woff2') format('woff2');
+}
+
+html[data-theme='tng'] {
+  --t-orange: #ff9c00;
+  --t-peach: #ffcc99;
+  --t-gold: #ffcc66;
+  --t-lav: #cc99cc;
+  --t-violet: #9999ff;
+  --t-blue: #6699cc;
+  --t-sky: #99ccff;
+  --t-rose: #cc6666;
+  --t-tan: #cc9966;
+  --t-green: #66cc99;
+  --t-red: #ff8a80;
+  --t-panel: #14141f;
+  --t-field: #0d0d16;
+  --t-edge: #3a3a55;
+
+  --primary: #ff9c00;
+  --accent: #cc99cc;
+  --dark: #000000;
+  --light: #000000;
+  --text: #ffcc99;
+  --muted: #b4b4cc;
+  --line: #2a2a40;
+  --surface: #14141f;
+  --surface-soft: #0f0f18;
+  --on-dark: #ffcc99;
+  --on-dark-soft: #b4b4cc;
+  --on-primary: #000000;
+  --primary-ink: #99ccff;
+  --primary-fill: #ff9c00;
+  --primary-fill-2: #ff9c00;
+  --primary-soft: #241c08;
+  --accent-soft: #1f1626;
+  --focus: #ffcc66;
+
+  --ok-bg: #0c1f17;
+  --ok-ink: #66cc99;
+  --ok-line: #2f6f55;
+  --warn-bg: #241c08;
+  --warn-ink: #ffcc66;
+  --warn-line: #7a6426;
+  --err-bg: #260e0e;
+  --err-ink: #ff8a80;
+  --err-line: #8a3c3c;
+  --off-bg: #1b1b2a;
+  --off-ink: #b4b4cc;
+  --off-line: #3a3a55;
+  --info-bg: #0e1828;
+  --info-ink: #99ccff;
+  --info-line: #3d5f85;
+
+  --info-solid: #6699cc;
+  --ok-solid: #66cc99;
+  --err-solid: #cc6666;
+  --warn-solid: #ffcc66;
+  --off-solid: #8a8aa0;
+  --on-solid: #000000;
+  --now-fill: #ffcc66;
+  --now-ink: #000000;
+  --now-ring: #5c4a1c;
+  --track-line: #3a3a55;
+
+  --radius-card: 22px;
+  --radius-ctl: 12px;
+  --radius-pill: 99px;
+  --shadow: none;
+  --font: 'Antonio', 'Oswald', 'Bahnschrift Condensed', 'Arial Narrow', 'Roboto Condensed', sans-serif;
+  --heavy: 700;
+  color-scheme: dark;
+}
+
+html[data-theme='tng'] body {
+  background: #000;
+  color: var(--text);
+  font-size: 17px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* What people type, and what they read closely, stays in ordinary letters. */
+html[data-theme='tng'] :is(input, textarea, select, option),
+html[data-theme='tng'] :is(.words, .pre, .note, .validation, .watch, .quote, .diff span, .setup-key, .link-text, .startbox > div, .proofbox > div, .meta-card span, .pick > span, .todo-txt span, .tip p, .lead, .steps li, .rules li, .preview-item p) {
+  text-transform: none;
+  letter-spacing: 0.02em;
+}
+
+html[data-theme='tng'] h1 {
+  color: var(--t-orange);
+  font-size: 34px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+}
+
+html[data-theme='tng'] h2 {
+  color: var(--t-gold);
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+}
+
+html[data-theme='tng'] h3,
+html[data-theme='tng'] .eyebrow,
+html[data-theme='tng'] .mini-head {
+  color: var(--t-lav);
+  letter-spacing: 0.1em;
+}
+
+html[data-theme='tng'] a {
+  color: var(--t-sky);
+}
+
+html[data-theme='tng'] b,
+html[data-theme='tng'] strong {
+  font-weight: 700;
+}
+
+html[data-theme='tng'] .small {
+  color: var(--muted);
+  font-size: 14.5px;
+}
+
+html[data-theme='tng'] :where(a, button, input, select, textarea, summary):focus-visible {
+  outline: 3px solid var(--t-gold);
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
+/* ---------- the rail: coloured blocks down the left ---------- */
+
+html[data-theme='tng'] .app {
+  grid-template-columns: 236px minmax(0, 1fr);
+}
+
+html[data-theme='tng'] .side {
+  background: #000;
+  padding: 10px 0 10px 10px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--t-edge) #000;
+}
+
+html[data-theme='tng'] .top {
+  gap: 4px;
+}
+
+html[data-theme='tng'] .brand {
+  background: var(--t-lav);
+  color: #000;
+  border-radius: 44px 0 0 0;
+  min-height: 96px;
+  padding: 14px 12px 10px 22px;
+  margin: 0 0 4px;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  text-align: right;
+  gap: 6px;
+}
+
+html[data-theme='tng'] .brand-logo {
+  width: 84px;
+  height: 44px;
+  border-radius: 10px;
+}
+
+html[data-theme='tng'] .brand-title {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+html[data-theme='tng'] .brand-sub {
+  color: #000;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+}
+
+html[data-theme='tng'] .user-box {
+  background: var(--t-panel);
+  border: 0;
+  border-left: 9px solid var(--t-tan);
+  border-radius: 0;
+  margin: 0 0 4px;
+  padding: 10px 12px;
+}
+
+html[data-theme='tng'] .user-role {
+  color: var(--muted);
+}
+
+html[data-theme='tng'] .side-search {
+  margin: 0 0 4px;
+  gap: 4px;
+}
+
+html[data-theme='tng'] .search {
+  background: var(--t-field);
+  border: 1px solid var(--t-edge);
+  border-radius: 99px 0 0 99px;
+  color: var(--t-peach);
+}
+
+html[data-theme='tng'] .side-search .btn {
+  border-radius: 0 99px 99px 0;
+}
+
+html[data-theme='tng'] .libnav,
+html[data-theme='tng'] .menu {
+  gap: 4px;
+}
+
+html[data-theme='tng'] .menu {
+  margin-top: 4px;
+}
+
+html[data-theme='tng'] .libnav a,
+html[data-theme='tng'] .menu a {
+  background: var(--t-orange);
+  color: #000;
+  border-radius: 0;
+  min-height: 46px;
+  padding: 6px 12px 6px 14px;
+  font-weight: 700;
+  align-items: flex-end;
+  justify-content: flex-end;
+  text-align: right;
+  gap: 8px;
+}
+
+html[data-theme='tng'] .menu a > span {
+  flex: none;
+}
+
+html[data-theme='tng'] .libnav a:nth-child(6n + 1) {
+  background: var(--t-orange);
+}
+
+html[data-theme='tng'] .libnav a:nth-child(6n + 2) {
+  background: var(--t-peach);
+}
+
+html[data-theme='tng'] .libnav a:nth-child(6n + 3) {
+  background: var(--t-violet);
+}
+
+html[data-theme='tng'] .libnav a:nth-child(6n + 4) {
+  background: var(--t-tan);
+}
+
+html[data-theme='tng'] .libnav a:nth-child(6n + 5) {
+  background: var(--t-blue);
+}
+
+html[data-theme='tng'] .libnav a:nth-child(6n + 6) {
+  background: var(--t-gold);
+}
+
+html[data-theme='tng'] .menu a:nth-of-type(4n + 1) {
+  background: var(--t-lav);
+}
+
+html[data-theme='tng'] .menu a:nth-of-type(4n + 2) {
+  background: var(--t-sky);
+}
+
+html[data-theme='tng'] .menu a:nth-of-type(4n + 3) {
+  background: var(--t-peach);
+}
+
+html[data-theme='tng'] .menu a:nth-of-type(4n + 4) {
+  background: var(--t-rose);
+}
+
+html[data-theme='tng'] .libnav a:hover,
+html[data-theme='tng'] .menu a:hover {
+  filter: brightness(1.12);
+}
+
+/* The page you are on: a white bar on the block's left edge. */
+html[data-theme='tng'] .libnav a.active,
+html[data-theme='tng'] .menu a.active {
+  box-shadow: inset 9px 0 0 #fff;
+}
+
+html[data-theme='tng'] .section-icon {
+  display: none;
+}
+
+html[data-theme='tng'] .section-label {
+  justify-content: flex-end;
+}
+
+html[data-theme='tng'] .badge {
+  background: #000;
+  color: var(--t-peach);
+  border-radius: 99px;
+  font-weight: 400;
+}
+
+html[data-theme='tng'] .support-footer {
+  background: var(--t-violet);
+  border: 0;
+  border-radius: 0 0 0 44px;
+  color: #000;
+  text-align: right;
+  margin-top: 4px;
+  padding: 12px 12px 18px;
+}
+
+html[data-theme='tng'] .nav-toggle {
+  border-radius: 99px;
+}
+
+/* ---------- the main area ---------- */
+
+html[data-theme='tng'] .main {
+  padding: 18px 22px 44px;
+  gap: 14px;
+}
+
+html[data-theme='tng'] .hero,
+html[data-theme='tng'] .card,
+html[data-theme='tng'] .login-card,
+html[data-theme='tng'] .list,
+html[data-theme='tng'] .article {
+  background: var(--t-panel);
+  border: 0;
+  border-left: 12px solid var(--t-violet);
+  border-radius: 22px 6px 6px 22px;
+  box-shadow: none;
+}
+
+html[data-theme='tng'] .main > .card:nth-of-type(4n + 1) {
+  border-left-color: var(--t-orange);
+}
+
+html[data-theme='tng'] .main > .card:nth-of-type(4n + 2) {
+  border-left-color: var(--t-lav);
+}
+
+html[data-theme='tng'] .main > .card:nth-of-type(4n + 3) {
+  border-left-color: var(--t-blue);
+}
+
+html[data-theme='tng'] .main > .card:nth-of-type(4n + 4) {
+  border-left-color: var(--t-tan);
+}
+
+html[data-theme='tng'] .hero {
+  background: var(--t-panel);
+  border-left-color: var(--t-orange);
+  padding: 18px 22px;
+}
+
+html[data-theme='tng'] .hero h1 {
+  font-size: 38px;
+}
+
+html[data-theme='tng'] .list {
+  border-left-color: var(--t-tan);
+}
+
+html[data-theme='tng'] .article {
+  border-left-color: var(--t-blue);
+}
+
+html[data-theme='tng'] .lead {
+  color: var(--t-peach);
+}
+
+html[data-theme='tng'] .lead b {
+  color: var(--t-gold);
+}
+
+/* ---------- buttons: pills, black writing on colour ---------- */
+
+html[data-theme='tng'] .btn {
+  border-radius: 99px;
+  border: 0;
+  padding: 9px 18px;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #000;
+}
+
+html[data-theme='tng'] .btn.primary {
+  background: var(--t-orange);
+  color: #000;
+}
+
+html[data-theme='tng'] .btn.secondary {
+  background: var(--t-violet);
+  border: 0;
+  color: #000;
+}
+
+html[data-theme='tng'] .btn.danger {
+  background: var(--t-rose);
+  border: 0;
+  color: #000;
+}
+
+html[data-theme='tng'] .btn.warn {
+  background: var(--t-gold);
+  border: 0;
+  color: #000;
+}
+
+html[data-theme='tng'] .btn.go {
+  background: var(--t-green);
+  border: 0;
+  color: #000;
+}
+
+html[data-theme='tng'] .btn.link {
+  background: none;
+  color: var(--t-sky);
+  padding: 6px 2px;
+}
+
+html[data-theme='tng'] .btn:hover {
+  filter: brightness(1.12);
+}
+
+html[data-theme='tng'] .btn.muted-action {
+  background: var(--off-bg);
+  color: var(--muted);
+}
+
+/* ---------- forms ---------- */
+
+html[data-theme='tng'] .field label,
+html[data-theme='tng'] legend {
+  color: var(--t-gold);
+  letter-spacing: 0.08em;
+}
+
+html[data-theme='tng'] :is(.field input, .field select, textarea, .choice-row input[type='text'], .inline-form input) {
+  background: var(--t-field);
+  color: var(--t-peach);
+  border: 1px solid var(--t-edge);
+  border-radius: 10px;
+}
+
+html[data-theme='tng'] :is(.field input, .field select, textarea):focus {
+  border-color: var(--t-gold);
+}
+
+html[data-theme='tng'] ::placeholder {
+  color: var(--muted);
+  opacity: 0.8;
+}
+
+html[data-theme='tng'] input[type='checkbox'],
+html[data-theme='tng'] input[type='radio'] {
+  accent-color: var(--t-orange);
+}
+
+html[data-theme='tng'] :is(.choice, .check-row, .choices, .quiz-question, .formstep, .meta-card, .file-row, .preview-item, .tip, .pick, .track-box, .decide, .stat, .empty, .runstep label, .readsteps li, .facts div) {
+  background: var(--surface-soft);
+  border-color: var(--line);
+}
+
+html[data-theme='tng'] .facts dt,
+html[data-theme='tng'] .meta-card b {
+  color: var(--t-lav);
+}
+
+html[data-theme='tng'] .formstep-n {
+  background: var(--t-violet);
+  color: #000;
+}
+
+html[data-theme='tng'] .callout {
+  background: var(--info-bg);
+  border-color: var(--info-line);
+  color: var(--info-ink);
+}
+
+html[data-theme='tng'] .callout.warning,
+html[data-theme='tng'] .note {
+  background: var(--warn-bg);
+  border-color: var(--warn-line);
+  color: var(--warn-ink);
+}
+
+html[data-theme='tng'] .validation {
+  background: var(--ok-bg);
+  border-color: var(--ok-line);
+  color: var(--ok-ink);
+}
+
+html[data-theme='tng'] .flash {
+  background: var(--t-panel);
+  border-radius: 99px;
+  padding: 10px 18px;
+}
+
+html[data-theme='tng'] .flash.ok {
+  background: var(--ok-bg);
+  border-color: var(--ok-line);
+  color: var(--ok-ink);
+}
+
+html[data-theme='tng'] .flash.err {
+  background: var(--err-bg);
+  border-color: var(--err-line);
+  color: var(--err-ink);
+}
+
+html[data-theme='tng'] .flash.info {
+  background: var(--info-bg);
+  border-color: var(--info-line);
+  color: var(--info-ink);
+}
+
+/* ---------- lists and tables ---------- */
+
+html[data-theme='tng'] .table-wrap {
+  border-color: var(--line);
+  background: transparent;
+}
+
+html[data-theme='tng'] .table {
+  background: transparent;
+}
+
+html[data-theme='tng'] .table th {
+  background: #000;
+  color: var(--t-gold);
+  border-bottom: 2px solid var(--t-gold);
+  letter-spacing: 0.1em;
+}
+
+html[data-theme='tng'] .table td {
+  border-color: var(--line);
+}
+
+html[data-theme='tng'] .pill,
+html[data-theme='tng'] .chip,
+html[data-theme='tng'] .access {
+  background: var(--off-bg);
+  color: var(--off-ink);
+  border: 1px solid var(--off-line);
+}
+
+html[data-theme='tng'] .item {
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 0 12px 12px 0;
+  border-left: 6px solid var(--t-tan);
+  color: var(--text);
+}
+
+html[data-theme='tng'] .item .id,
+html[data-theme='tng'] .idline {
+  color: var(--t-lav);
+}
+
+html[data-theme='tng'] .item .meta {
+  color: var(--muted);
+}
+
+html[data-theme='tng'] .item:hover {
+  background: #1b1b2a;
+}
+
+html[data-theme='tng'] .item.active {
+  background: #241c08;
+  border-color: var(--t-gold);
+  border-left-color: var(--t-gold);
+}
+
+html[data-theme='tng'] .related a {
+  background: var(--surface-soft);
+  border-color: var(--line);
+  color: var(--t-sky);
+}
+
+html[data-theme='tng'] .footer-meta div {
+  background: var(--surface-soft);
+  border-color: var(--line);
+}
+
+html[data-theme='tng'] .footer-meta b {
+  color: var(--t-lav);
+}
+
+html[data-theme='tng'] .rules {
+  border-left-color: var(--t-gold);
+}
+
+/* The admin pages: a row of coloured pills. */
+html[data-theme='tng'] .subnav {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  gap: 8px 18px;
+}
+
+html[data-theme='tng'] .subnav-label {
+  color: var(--t-lav);
+  padding: 0 4px;
+}
+
+html[data-theme='tng'] .subnav-links {
+  gap: 4px;
+}
+
+html[data-theme='tng'] .subnav a {
+  background: var(--t-panel);
+  color: var(--t-peach);
+  border-radius: 99px;
+  padding: 6px 14px;
+  font-weight: 400;
+}
+
+html[data-theme='tng'] .subnav a:hover {
+  background: #23233a;
+}
+
+html[data-theme='tng'] .subnav a.active {
+  background: var(--t-orange);
+  color: #000;
+  font-weight: 700;
+}
+
+html[data-theme='tng'] .filterchips a {
+  background: var(--t-panel);
+  color: var(--t-peach);
+  border-color: var(--t-edge);
+}
+
+/* ---------- the guided pieces ---------- */
+
+html[data-theme='tng'] .stat {
+  background: var(--t-panel);
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 0;
+  border-top-width: 8px;
+  border-radius: 0 0 16px 16px;
+  color: var(--text);
+}
+
+html[data-theme='tng'] .stat-num {
+  color: var(--t-orange);
+  font-weight: 400;
+  font-size: 40px;
+}
+
+html[data-theme='tng'] .stat-hint b {
+  color: var(--t-sky);
+}
+
+html[data-theme='tng'] .todo-row,
+html[data-theme='tng'] .todo-txt span {
+  color: var(--text);
+}
+
+html[data-theme='tng'] .todo-txt span {
+  color: var(--muted);
+}
+
+html[data-theme='tng'] .nextstep {
+  border-radius: 0 16px 16px 0;
+  border-left-width: 12px;
+}
+
+html[data-theme='tng'] .nextstep-head .bubble,
+html[data-theme='tng'] .nextstep .quote {
+  background: #000;
+}
+
+html[data-theme='tng'] .decide {
+  background: var(--t-panel);
+  color: var(--text);
+}
+
+html[data-theme='tng'] .track .dot {
+  background: #000;
+}
+
+html[data-theme='tng'] .track .done .dot,
+html[data-theme='tng'] .track .now .dot,
+html[data-theme='tng'] .track .bad .dot {
+  color: #000;
+}
+
+html[data-theme='tng'] .track .done .dot {
+  background: var(--ok-solid);
+}
+
+html[data-theme='tng'] .track .now .dot {
+  background: var(--now-fill);
+}
+
+html[data-theme='tng'] .track .bad .dot {
+  background: var(--err-solid);
+}
+
+html[data-theme='tng'] .runstep .box {
+  background: #000;
+  border-radius: 99px;
+}
+
+html[data-theme='tng'] .runstep:has(input:checked) .box {
+  background: var(--ok-solid);
+  color: #000;
+}
+
+html[data-theme='tng'] .readsteps .num {
+  background: var(--t-violet);
+  color: #000;
+}
+
+html[data-theme='tng'] .js .run-progress,
+html[data-theme='tng'].js .run-progress {
+  background: var(--t-panel);
+  border-color: var(--line);
+}
+
+html[data-theme='tng'] .doit {
+  border-radius: 0 16px 16px 0;
+}
+
+html[data-theme='tng'] .hbar {
+  border-radius: 99px;
+}
+
+html[data-theme='tng'] .diff .was,
+html[data-theme='tng'] .diff .is {
+  border-radius: 8px;
+}
+
+html[data-theme='tng'] .qr-box img,
+html[data-theme='tng'] .brand-logo,
+html[data-theme='tng'] .login-logo,
+html[data-theme='tng'] .logo-preview {
+  background: #fff;
+}
+
+html[data-theme='tng'] details > summary {
+  color: var(--t-sky);
+}
+
+/* ---------- sign-in and the other one-job pages ---------- */
+
+html[data-theme='tng'] body.bare {
+  background: #000;
+}
+
+html[data-theme='tng'] .login-card {
+  border-left-color: var(--t-orange);
+  border-radius: 44px 6px 6px 44px;
+}
+
+/* ---------- phone ---------- */
+
+@media (max-width: 900px) {
+  html[data-theme='tng'] .app {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  html[data-theme='tng'] .side {
+    padding: 8px;
+  }
+
+  html[data-theme='tng'] .brand {
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: left;
+    min-height: 64px;
+    border-radius: 32px 0 0 32px;
+    padding: 8px 14px 8px 22px;
+  }
+}
+
+@media (max-width: 700px) {
+  html[data-theme='tng'] .main {
+    padding: 12px;
+  }
+
+  html[data-theme='tng'] h1 {
+    font-size: 28px;
+  }
+
+  html[data-theme='tng'] .hero,
+  html[data-theme='tng'] .card,
+  html[data-theme='tng'] .list,
+  html[data-theme='tng'] .article {
+    border-left-width: 8px;
+    border-radius: 16px 4px 4px 16px;
+  }
+
+  /* The bar at the bottom takes the rail's colours. */
+  html[data-theme='tng'] .tabbar {
+    background: #000;
+    border-top: 0;
+    gap: 4px;
+    padding: 6px 6px max(8px, env(safe-area-inset-bottom));
+  }
+
+  html[data-theme='tng'] .tabbar a {
+    color: #000;
+    border-radius: 0;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+
+  html[data-theme='tng'] .tabbar a:nth-child(1) {
+    background: var(--t-orange);
+    border-radius: 18px 0 0 18px;
+  }
+
+  html[data-theme='tng'] .tabbar a:nth-child(2) {
+    background: var(--t-lav);
+  }
+
+  html[data-theme='tng'] .tabbar a:nth-child(3) {
+    background: var(--t-blue);
+  }
+
+  html[data-theme='tng'] .tabbar a:nth-child(4) {
+    background: var(--t-peach);
+    border-radius: 0 18px 18px 0;
+  }
+
+  html[data-theme='tng'] .tabbar a.active {
+    color: #000;
+    box-shadow: inset 0 6px 0 #fff;
+  }
+
+  html[data-theme='tng'] .actionbar {
+    background: #000;
+    border-top: 2px solid var(--t-orange);
+    box-shadow: none;
+  }
+
+  html[data-theme='tng'] .table.cards.labelled tr {
+    background: var(--surface-soft);
+    border-color: var(--line);
+  }
+
+  html[data-theme='tng'] .table.cards.labelled td[data-label]::before {
+    color: var(--t-lav);
+  }
+}
+
+@media (max-width: 700px) {
+  /* The progress strip reaches the edges of the screen, no further. */
+  html[data-theme='tng'] .js .run-progress,
+  html[data-theme='tng'].js .run-progress {
+    margin: -12px -12px 0;
+  }
+
+  /* Who is signed in folds away with the menu, so the page starts sooner. */
+  html[data-theme='tng'].js .app:not(.open) .user-box {
+    display: none;
+  }
+}
+
+html[data-theme='tng'] .field .hint {
+  text-transform: none;
+  font-size: 1.02rem;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+
+html[data-theme='tng'] .field :is(input, textarea)::placeholder {
+  font-style: normal;
+}
+
+/* The section row on a phone: flush with the edges of the page area, whose padding is 12px here. */
+@media (max-width: 700px) {
+  html[data-theme='tng'] .secrow {
+    margin: -12px -12px 0;
+    padding: 10px 12px;
+  }
+}
+
+html[data-theme='tng'] .secrow a.active .badge {
+  background: var(--dark);
+  color: var(--primary-fill);
+}
+
+/* TNG shows no pictures beside section names, so the All SOPs tile has none either. */
+html[data-theme='tng'] .sectile .ico {
+  display: none;
+}
+
+/* ---------- Contact support ---------- */
+
+html[data-theme='tng'] a.support-footer {
+  justify-content: flex-end;
+  box-shadow: 0 -10px 0 #000;
+}
+
+html[data-theme='tng'] a.support-footer b {
+  color: #000;
+  text-align: right;
+}
+
+html[data-theme='tng'] a.support-footer:hover {
+  background: var(--t-orange);
+}

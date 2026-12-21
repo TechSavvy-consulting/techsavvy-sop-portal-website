@@ -1,0 +1,804 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R] /Count 19 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2147 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F2 22 Tf 0 g 54.00 695.22 Td (Cedar Ridge SOP manual) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 678.80 Td (18 SOPs. Printed by Dana Reyes, Dec 15, 2026, 9:42 AM.) Tj ET
+0.75 G 0.5 w 54 672.80 m 558 672.80 l S
+BT /F2 12 Tf 0 g 54.00 640.24 Td (Front Desk) Tj ET
+BT /F1 10 Tf 0 g 66.00 625.44 Td (FD-01 Open the office) Tj ET
+BT /F1 10 Tf 0 g 66.00 611.64 Td (FD-02 Close the office) Tj ET
+BT /F2 12 Tf 0 g 54.00 589.08 Td (Client Service) Tj ET
+BT /F1 10 Tf 0 g 66.00 574.28 Td (CS-01 Answer and route a phone call) Tj ET
+BT /F1 10 Tf 0 g 66.00 560.48 Td (CS-02 Handle a client complaint) Tj ET
+BT /F2 12 Tf 0 g 54.00 537.92 Td (Technology) Tj ET
+BT /F1 10 Tf 0 g 66.00 523.12 Td (IT-01 Set up a computer for a new employee) Tj ET
+BT /F1 10 Tf 0 g 66.00 509.32 Td (IT-02 Reset a forgotten password) Tj ET
+BT /F2 12 Tf 0 g 54.00 486.76 Td (Safety and Privacy) Tj ET
+BT /F1 10 Tf 0 g 66.00 471.96 Td (SF-01 Report a lost or stolen device) Tj ET
+BT /F1 10 Tf 0 g 66.00 458.16 Td (SF-02 Send sensitive information safely) Tj ET
+BT /F1 10 Tf 0 g 66.00 444.36 Td (SF-03 Clean up a small spill) Tj ET
+BT /F2 12 Tf 0 g 54.00 421.80 Td (Office Management) Tj ET
+BT /F1 10 Tf 0 g 66.00 407.00 Td (OM-01 Order office supplies) Tj ET
+BT /F1 10 Tf 0 g 66.00 393.20 Td (OM-02 Welcome a new employee on day one) Tj ET
+BT /F2 12 Tf 0 g 54.00 370.64 Td (Warehouse) Tj ET
+BT /F1 10 Tf 0 g 66.00 355.84 Td (WH-01 Receive a delivery) Tj ET
+BT /F1 10 Tf 0 g 66.00 342.04 Td (WH-02 Pick and stage an order) Tj ET
+BT /F1 10 Tf 0 g 66.00 328.24 Td (WH-03 Check the forklift before first use) Tj ET
+BT /F1 10 Tf 0 g 66.00 314.44 Td (WH-04 Count a shelf location) Tj ET
+BT /F2 12 Tf 0 g 54.00 291.88 Td (Shipping and Receiving) Tj ET
+BT /F1 10 Tf 0 g 66.00 277.08 Td (SR-01 Pack and ship an order) Tj ET
+BT /F1 10 Tf 0 g 66.00 263.28 Td (SR-02 Hand over a will-call pickup) Tj ET
+BT /F1 10 Tf 0 g 66.00 249.48 Td (SR-03 Process a customer return) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 1 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2661 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (FD-01 / Front Desk) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Open the office) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.1 Updated Oct 25, 2026 Owner: Office Manager Next review: May 16, 2027 For: Front Desk) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (Have the office safe, lit and ready for the first visitor.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Every working day, by whoever is first at the front desk.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (Your door key and your own alarm code.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Unlock the front door and turn off the alarm with your own code.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Turn on the lobby lights and the front desk computer.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Check the voicemail and write down any messages for the team.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Check the thermostat is set to the working-hours setting.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Walk through the lobby and meeting room. Clear anything left out overnight.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (Turn the door sign to Open at opening time, not before.) Tj ET
+BT /F2 11 Tf 0 g 54.00 384.10 Td (7.) Tj ET
+BT /F1 11 Tf 0 g 78.00 384.10 Td (Tell the Office Manager about anything broken, missing or out of place.) Tj ET
+BT /F2 12 Tf 0 g 54.00 356.54 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 340.36 Td (The door sign says Open, the phones ring at the front desk, and messages are passed on by 9:00.) Tj ET
+BT /F2 12 Tf 0 g 54.00 315.80 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 299.62 Td (If the alarm is already off or a door is unlocked when you arrive, do not go in. Call the Office Manager) Tj ET
+BT /F1 11 Tf 0 g 54.00 284.44 Td (from outside.) Tj ET
+BT /F2 12 Tf 0 g 54.00 259.88 Td (Pictures and files \(open them in the portal\)) Tj ET
+BT /F1 11 Tf 0 g 54.00 243.70 Td (alarm-panel.png) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 2 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2522 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (FD-02 / Front Desk) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Close the office) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Nov 15, 2026 Owner: Office Manager Next review: May 16, 2027 For: Front Desk) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (Leave the office locked, alarmed and tidy for the next morning.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Every working day, by whoever is last at the front desk.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (Your door key and your own alarm code.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Turn the door sign to Closed and lock the front door.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Check the meeting room and restrooms are empty.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Put away any papers left on desks or at the printer.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Lock the filing cabinets and the supply closet.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Sign out of the front desk computer. Do not just turn off the screen.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (Set the thermostat to the after-hours setting and turn off the lights.) Tj ET
+BT /F2 11 Tf 0 g 54.00 384.10 Td (7.) Tj ET
+BT /F1 11 Tf 0 g 78.00 384.10 Td (Set the alarm, leave by the front door and pull it to check it is locked. Caution: once the alarm is) Tj ET
+BT /F1 11 Tf 0 g 78.00 368.92 Td (set you have 30 seconds to leave.) Tj ET
+BT /F2 12 Tf 0 g 54.00 341.36 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 325.18 Td (The alarm panel shows it is set, and the front door does not open when pulled.) Tj ET
+BT /F2 12 Tf 0 g 54.00 300.62 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 284.44 Td (If someone is still working, tell them you are leaving and agree who will lock up and set the alarm.) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 3 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2657 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (CS-01 / Client Service) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Answer and route a phone call) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Nov 15, 2026 Owner: Office Manager Next review: May 16, 2027) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (Every caller reaches the right person, or leaves a message that gets a call back.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Anyone who answers the main line.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (The staff phone list.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Answer within three rings: "Thank you for calling. This is [your name]. How can I help?") Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Listen for the callerís name and what they need. Write both down.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (If you can answer the question, answer it.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (If not, tell the caller who you are transferring them to and why, then transfer.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (If that person is not available, offer to take a message. Take the name, number, and what it is) Tj ET
+BT /F1 11 Tf 0 g 78.00 405.28 Td (about.) Tj ET
+BT /F2 11 Tf 0 g 54.00 387.10 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 387.10 Td (Read the number back to the caller before you hang up.) Tj ET
+BT /F2 11 Tf 0 g 54.00 368.92 Td (7.) Tj ET
+BT /F1 11 Tf 0 g 78.00 368.92 Td (Pass the message on straight away, in the teamís usual place for messages.) Tj ET
+BT /F2 12 Tf 0 g 54.00 341.36 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 325.18 Td (No caller is transferred without being told to whom. Every message has a name, a number and a) Tj ET
+BT /F1 11 Tf 0 g 54.00 310.00 Td (reason.) Tj ET
+BT /F2 12 Tf 0 g 54.00 285.44 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 269.26 Td (If a caller is upset or threatening, stay calm, do not argue, and bring in a manager. See "Handle a client) Tj ET
+BT /F1 11 Tf 0 g 54.00 254.08 Td (complaint".) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 4 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2513 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (CS-02 / Client Service) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Handle a client complaint) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Nov 15, 2026 Owner: Office Manager Next review: May 16, 2027) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (The client feels heard, the problem is written down, and someone owns the fix.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Anyone a client complains to, in person, by phone or in writing.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (None.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Let the client finish. Do not interrupt or defend.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Say back what you heard, in your own words, and ask if you have it right.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Apologize for the trouble. You do not need to agree about whose fault it is.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (If you can fix it now, fix it.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (If you cannot, say what will happen next and when they will hear from us.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (Write the complaint down the same day: who, when, what happened, what was promised.) Tj ET
+BT /F2 11 Tf 0 g 54.00 384.10 Td (7.) Tj ET
+BT /F1 11 Tf 0 g 78.00 384.10 Td (Give the write-up to a manager before you go home.) Tj ET
+BT /F2 12 Tf 0 g 54.00 356.54 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 340.36 Td (A manager has the write-up the same day, and the client was told when they will hear back.) Tj ET
+BT /F2 12 Tf 0 g 54.00 315.80 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 299.62 Td (If the complaint is about safety, privacy or money, bring in a manager straight away. Do not promise) Tj ET
+BT /F1 11 Tf 0 g 54.00 284.44 Td (refunds or credits yourself.) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 5 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 2899 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (IT-01 / Technology) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Set up a computer for a new employee) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Nov 15, 2026 Owner: Technology Lead Next review: May 16, 2027 For: Technician) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (A new employee can sign in and work on their first morning.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Every new employee who gets a company computer.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (The new-employee form from the Office Manager, at least three working days before the start date.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Check the form: name, start date, job role, and the manager who approved it.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Create the employeeís account with the standard naming pattern.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Add the account to the groups for their job role. Add nothing extra.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Set up the computer from the standard image and install the updates.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Sign in once as the employee to check email, files and the printer.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (Turn on two-step sign-in for the account.) Tj ET
+BT /F2 11 Tf 0 g 54.00 384.10 Td (7.) Tj ET
+BT /F1 11 Tf 0 g 78.00 384.10 Td (Label the computer and record its serial number against the employee.) Tj ET
+BT /F2 11 Tf 0 g 54.00 365.92 Td (8.) Tj ET
+BT /F1 11 Tf 0 g 78.00 365.92 Td (Hand the computer over in person on day one and watch the first sign-in.) Tj ET
+BT /F2 12 Tf 0 g 54.00 338.36 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 322.18 Td (The employee signs in, sends a test email and prints a test page while you are there.) Tj ET
+BT /F2 12 Tf 0 g 54.00 297.62 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 281.44 Td (No form, no account. If access beyond the job role is asked for, it needs the managerís approval in) Tj ET
+BT /F1 11 Tf 0 g 54.00 266.26 Td (writing first.) Tj ET
+BT /F2 12 Tf 0 g 54.00 241.70 Td (Pictures and files \(open them in the portal\)) Tj ET
+BT /F1 11 Tf 0 g 54.00 225.52 Td (new-employee-form.pdf) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 6 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 2639 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (IT-02 / Technology) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Reset a forgotten password) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Nov 15, 2026 Owner: Technology Lead Next review: May 16, 2027 For: Technician) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (The right person gets back into their account, and nobody else does.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Any employee who cannot sign in.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (Access to the account admin tool.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Check who is asking. In person, you know them. By phone, call them back on the number on file.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Never reset a password from an email or a text message alone.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Set a temporary password that must be changed at the next sign-in.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Tell them the temporary password by voice. Do not write it in email or chat.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Stay with them until they have signed in and chosen their own password.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (Write the reset in the ticket: who, when, and how you checked who they were.) Tj ET
+BT /F2 12 Tf 0 g 54.00 374.72 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 358.54 Td (The employee has signed in with their own new password, and the ticket says how their identity was) Tj ET
+BT /F1 11 Tf 0 g 54.00 343.36 Td (checked.) Tj ET
+BT /F2 12 Tf 0 g 54.00 318.80 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 302.62 Td (If the request feels wrong \(rushed, unusual hour, unusual number\), stop and ask the Technology Lead) Tj ET
+BT /F1 11 Tf 0 g 54.00 287.44 Td (before doing anything.) Tj ET
+BT /F2 12 Tf 0 g 54.00 262.88 Td (Pictures and files \(open them in the portal\)) Tj ET
+BT /F1 11 Tf 0 g 54.00 246.70 Td (call-back-script.txt) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 7 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R >>
+endobj
+20 0 obj
+<< /Length 2343 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (SF-01 / Safety and Privacy) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Report a lost or stolen device) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Nov 15, 2026 Owner: Technology Lead Next review: Nov 26, 2026) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (A missing device is locked before anyone else can use what is on it.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Everyone with a company laptop or phone, or a personal phone with work email.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (None.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Report it the moment you notice, even if you think it may turn up. Call the Technology Lead.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Say what is missing, where and when you last had it, and whether it was locked.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Change your work password from another device straight away.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (The technician locks or erases the device and signs it out of your accounts.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (If it was stolen, report it to the police and pass on the report number.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (If it turns up later, tell the technician before you use it again.) Tj ET
+BT /F2 12 Tf 0 g 54.00 374.72 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 358.54 Td (The device shows as locked or erased, and your password was changed the same day.) Tj ET
+BT /F2 12 Tf 0 g 54.00 333.98 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 317.80 Td (Nobody is in trouble for reporting quickly. Waiting is what causes harm.) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 8 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R >>
+endobj
+22 0 obj
+<< /Length 2305 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (SF-02 / Safety and Privacy) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Send sensitive information safely) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Nov 15, 2026 Owner: Office Manager Next review: Dec 27, 2026) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (Private information reaches only the person it is meant for.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Anyone sending client details, financial details or employee records.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (The companyís secure sharing tool.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Ask whether it needs to be sent at all. Send the least that does the job.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Check the address against the one on file, letter by letter.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Use the secure sharing tool. Do not attach private files to ordinary email.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Set the link to expire and to open only for the named person.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Tell the person by phone or a separate message that it is on its way.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (If it went to the wrong person, tell a manager straight away.) Tj ET
+BT /F2 12 Tf 0 g 54.00 374.72 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 358.54 Td (The link is limited to the named person and has an end date.) Tj ET
+BT /F2 12 Tf 0 g 54.00 333.98 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 317.80 Td (Never send passwords, card numbers or ID numbers by email or text, whatever the hurry.) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 9 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 24 0 R >>
+endobj
+24 0 obj
+<< /Length 2396 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (SF-03 / Safety and Privacy) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Clean up a small spill) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Dec 3, 2026 Owner: Warehouse Lead Next review: Jun 3, 2027) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (Nobody slips, and nothing harmful is left on the floor.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Everyone. A small spill is one you can cover with a single absorbent pad.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (The spill kit by the dock door: gloves, pads, a wet-floor sign and bags.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Put the wet-floor sign down first, before you fetch anything else.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Read the label of what was spilled. If you do not know what it is, treat it as harmful.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Put on gloves from the spill kit.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Cover the spill with pads, from the outside in.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Bag the used pads and gloves and tie the bag.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (Leave the sign until the floor is dry, then tell the Warehouse Lead what was spilled and where.) Tj ET
+BT /F2 12 Tf 0 g 54.00 374.72 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 358.54 Td (The floor is dry, the sign is back in the kit, and the Warehouse Lead knows.) Tj ET
+BT /F2 12 Tf 0 g 54.00 333.98 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 317.80 Td (A spill bigger than one pad, or anything with a hazard symbol on the label: keep people away and call) Tj ET
+BT /F1 11 Tf 0 g 54.00 302.62 Td (the Warehouse Lead.) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 10 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 26 0 R >>
+endobj
+26 0 obj
+<< /Length 2494 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (OM-01 / Office Management) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Order office supplies) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Nov 15, 2026 Owner: Office Manager Next review: May 16, 2027 For: Office Manager) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (The office does not run out, and spending stays inside the budget.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (The monthly supply order and any urgent order between.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (The supply list and this monthís budget figure.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (On the first Monday of the month, check the supply closet against the supply list.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Ask the team for requests by the end of that day.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Build the order with the usual supplier. Compare the total with the budget.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (If the total is over budget, get approval before placing the order.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Place the order and save the confirmation.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (When it arrives, check it against the confirmation and put it away.) Tj ET
+BT /F2 12 Tf 0 g 54.00 374.72 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 358.54 Td (The confirmation is saved, the delivery matches it, and the total is within budget or approved.) Tj ET
+BT /F2 12 Tf 0 g 54.00 333.98 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 317.80 Td (An urgent order under the small-purchase limit can be placed the same day. Tell the owner afterward.) Tj ET
+BT /F2 12 Tf 0 g 54.00 293.24 Td (Pictures and files \(open them in the portal\)) Tj ET
+BT /F1 11 Tf 0 g 54.00 277.06 Td (supply-list.csv) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 11 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 28 0 R >>
+endobj
+28 0 obj
+<< /Length 2482 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (OM-02 / Office Management) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Welcome a new employee on day one) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Nov 15, 2026 Owner: Office Manager Next review: May 16, 2027 For: Office Manager) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (A new employee knows where things are, who to ask, and what the first week holds.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Every new employee, on their first morning.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (Their desk, computer and door key are ready. See "Set up a computer for a new employee".) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Meet them at the door at their start time.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Show them their desk, the restrooms, the kitchen and the exits.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Introduce them to the team and to the person they can ask anything.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Hand over the door key and have them sign for it.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Sit with them while they sign in to their computer and to this portal.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (Walk through the first weekís schedule together.) Tj ET
+BT /F2 11 Tf 0 g 54.00 384.10 Td (7.) Tj ET
+BT /F1 11 Tf 0 g 78.00 384.10 Td (Check in again before they go home.) Tj ET
+BT /F2 12 Tf 0 g 54.00 356.54 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 340.36 Td (By the end of day one they have signed in, met the team and know their first weekís schedule.) Tj ET
+BT /F2 12 Tf 0 g 54.00 315.80 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 299.62 Td (If the computer is not ready, give them the reading for the first week and tell the Technology Lead.) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 12 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+29 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 30 0 R >>
+endobj
+30 0 obj
+<< /Length 2672 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (WH-01 / Warehouse) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Receive a delivery) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Dec 3, 2026 Owner: Warehouse Lead Next review: Jun 3, 2027 For: Warehouse) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (Everything that arrives is counted, checked and on the shelf the same day.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Anyone who signs for a delivery at the dock.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (The purchase order list, a pallet jack and a marker.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Check the delivery is for Cedar Ridge and matches a purchase order on the list.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Count the pallets or boxes before you sign. Write the count on the driverís paper.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Look for damage: crushed corners, torn wrap, wet boxes. Note any damage on the driverís paper) Tj ET
+BT /F1 11 Tf 0 g 78.00 441.64 Td (before you sign. Warning: never sign "received in good order" for a damaged pallet.) Tj ET
+BT /F2 11 Tf 0 g 54.00 423.46 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 423.46 Td (Move the delivery to the receiving area, clear of the dock door.) Tj ET
+BT /F2 11 Tf 0 g 54.00 405.28 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 405.28 Td (Open the packing slip and check each line against what is in the boxes.) Tj ET
+BT /F2 11 Tf 0 g 54.00 387.10 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 387.10 Td (Write the date on each box and put the stock in its shelf location, older stock in front.) Tj ET
+BT /F2 11 Tf 0 g 54.00 368.92 Td (7.) Tj ET
+BT /F1 11 Tf 0 g 78.00 368.92 Td (Hand the signed packing slip to the office the same day.) Tj ET
+BT /F2 12 Tf 0 g 54.00 341.36 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 325.18 Td (The count on the packing slip matches the shelf, and the office has the slip.) Tj ET
+BT /F2 12 Tf 0 g 54.00 300.62 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 284.44 Td (If the delivery is not on the purchase order list, do not unload it. Call the Warehouse Lead.) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 13 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+31 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 32 0 R >>
+endobj
+32 0 obj
+<< /Length 2202 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (WH-02 / Warehouse) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Pick and stage an order) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Dec 3, 2026 Owner: Warehouse Lead Next review: Jun 3, 2027 For: Warehouse) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (The customer gets exactly what was ordered, the first time.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Anyone who picks orders.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (A printed pick ticket and a cart.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Take the oldest pick ticket from the tray.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Walk the ticket in shelf order. Check the item number, not just the name.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Pick the amount on the ticket and tick the line.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (If a shelf is short, write the amount you picked and circle the line.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Take the cart to staging and put the ticket on top of the order.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (Tell the office about any circled lines before the order is packed.) Tj ET
+BT /F2 12 Tf 0 g 54.00 374.72 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 358.54 Td (Every line is ticked or circled, and the ticket is with the order in staging.) Tj ET
+BT /F2 12 Tf 0 g 54.00 333.98 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 317.80 Td (A rush order with a red ticket goes ahead of the tray.) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 14 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+33 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 34 0 R >>
+endobj
+34 0 obj
+<< /Length 2405 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (WH-03 / Warehouse) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Check the forklift before first use) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Dec 3, 2026 Owner: Warehouse Lead Next review: Jun 3, 2027 For: Warehouse) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (A fault is found in the yard, not with a load in the air.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (The first trained driver of each shift. Only trained drivers use the forklift.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (The forklift key and the check sheet on the clipboard.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Walk round the forklift. Look for leaks, loose parts and flat or cut tyres.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Check the forks and chains for cracks or bends.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Sit down and fasten the seat belt. Check the horn, lights and reversing beeper.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Raise, lower and tilt the forks with no load.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Drive forward a short way and test the brakes and the parking brake.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (Sign the check sheet. Warning: if anything fails, take the key out, hang the "Do not use" tag and) Tj ET
+BT /F1 11 Tf 0 g 78.00 387.10 Td (tell the Warehouse Lead.) Tj ET
+BT /F2 12 Tf 0 g 54.00 359.54 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 343.36 Td (Todayís line on the check sheet is signed before the forklift carries a load.) Tj ET
+BT /F2 12 Tf 0 g 54.00 318.80 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 302.62 Td (There are none. A forklift that fails a check is not used.) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 15 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+35 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 36 0 R >>
+endobj
+36 0 obj
+<< /Length 2011 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (WH-04 / Warehouse) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Count a shelf location) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Dec 3, 2026 Owner: Warehouse Lead Next review: Jun 3, 2027 For: Warehouse) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (The numbers in the system match what is on the shelf.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Whoever is given the weekly count list.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (The count list for the week and a pen.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Go to the first location on the list.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Count every unit, including boxes pushed to the back.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Write the count on the list. Do not look up the system number first.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Count a second time if the box sizes are mixed.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Hand the finished list to the office by the end of the day.) Tj ET
+BT /F2 12 Tf 0 g 54.00 392.90 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 376.72 Td (Every location on the list has a count and your initials.) Tj ET
+BT /F2 12 Tf 0 g 54.00 352.16 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 335.98 Td (If a location is empty, write 0. Do not leave it blank.) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 16 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+37 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 38 0 R >>
+endobj
+38 0 obj
+<< /Length 2462 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (SR-01 / Shipping and Receiving) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Pack and ship an order) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Dec 3, 2026 Owner: Shipping Lead Next review: Jun 3, 2027 For: Warehouse) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (Orders arrive whole, at the right address, with the paperwork inside.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Anyone who packs at the shipping bench.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (The staged order with its pick ticket, boxes, tape and the label printer.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Check each item against the pick ticket one more time.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Choose the smallest box that leaves room for padding on every side.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Wrap anything breakable on its own. Heavy items go at the bottom.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Put the packing slip inside, on top.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Tape the box in an H shape: along the seam and across both ends.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (Print the label and check the name and postcode against the order before you stick it on.) Tj ET
+BT /F2 11 Tf 0 g 54.00 384.10 Td (7.) Tj ET
+BT /F1 11 Tf 0 g 78.00 384.10 Td (Put the box on the shelf for its carrier and mark the order as shipped.) Tj ET
+BT /F2 12 Tf 0 g 54.00 356.54 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 340.36 Td (The box does not rattle when shaken, and the label matches the order.) Tj ET
+BT /F2 12 Tf 0 g 54.00 315.80 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 299.62 Td (Anything marked hazardous goes to the Shipping Lead. Do not pack it yourself.) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 17 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+39 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 40 0 R >>
+endobj
+40 0 obj
+<< /Length 2255 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (SR-02 / Shipping and Receiving) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Hand over a will-call pickup) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Dec 3, 2026 Owner: Shipping Lead Next review: Jun 3, 2027 For: Front Desk, Warehouse) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (The right order goes to the right person, with a signature to show it.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Front desk and warehouse staff who hand over orders.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (The will-call shelf and the pickup log.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Ask for the order number or the company name.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Find the order on the will-call shelf and check the name on the ticket.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Ask who is collecting and check the name against the order.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Open the box with the customer if they want to check it.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Have them sign and print their name in the pickup log.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (Mark the order as picked up.) Tj ET
+BT /F2 12 Tf 0 g 54.00 374.72 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 358.54 Td (The pickup log has a signature and a printed name for every order that left.) Tj ET
+BT /F2 12 Tf 0 g 54.00 333.98 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 317.80 Td (If the name is not on the order, call the customerís contact before handing it over.) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 18 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+41 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 42 0 R >>
+endobj
+42 0 obj
+<< /Length 2273 >>
+stream
+BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
+BT /F1 9 Tf 0.4 g 54.00 713.16 Td (SR-03 / Shipping and Receiving) Tj ET
+BT /F2 20 Tf 0 g 54.00 683.56 Td (Process a customer return) Tj ET
+BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Dec 3, 2026 Owner: Shipping Lead Next review: Jun 3, 2027) Tj ET
+0.75 G 0.5 w 54 661.14 m 558 661.14 l S
+BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (Returned goods are checked, and the customer hears back within two working days.) Tj ET
+BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Anyone who opens a returned parcel.) Tj ET
+BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (The return number from the office and the returns shelf.) Tj ET
+BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
+BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Match the parcel to a return number. No number: put it on the hold shelf and tell the office.) Tj ET
+BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
+BT /F1 11 Tf 0 g 78.00 475.00 Td (Open it and check the item against the return form.) Tj ET
+BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Sort it: as new, opened but fine, or damaged.) Tj ET
+BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Put "as new" items back in their shelf location.) Tj ET
+BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
+BT /F1 11 Tf 0 g 78.00 420.46 Td (Put everything else on the returns shelf with a note saying why.) Tj ET
+BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (Tell the office which of the three it was, the same day.) Tj ET
+BT /F2 12 Tf 0 g 54.00 374.72 Td (How to check it was done right) Tj ET
+BT /F1 11 Tf 0 g 54.00 358.54 Td (Nothing sits in the receiving area overnight without a note.) Tj ET
+BT /F2 12 Tf 0 g 54.00 333.98 Td (Notes and exceptions) Tj ET
+BT /F1 11 Tf 0 g 54.00 317.80 Td (If the parcel is leaking or smells of chemicals, do not open it. See "Clean up a small spill".) Tj ET
+BT /F1 8 Tf 0.4 g 54 36 Td (Page 19 of 19 Cedar Ridge SOP manual. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the) Tj ET
+endstream
+endobj
+xref
+0 43
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000246 00000 n 
+0000000343 00000 n 
+0000000445 00000 n 
+0000000581 00000 n 
+0000002780 00000 n 
+0000002916 00000 n 
+0000005629 00000 n 
+0000005766 00000 n 
+0000008341 00000 n 
+0000008479 00000 n 
+0000011189 00000 n 
+0000011327 00000 n 
+0000013893 00000 n 
+0000014031 00000 n 
+0000016983 00000 n 
+0000017121 00000 n 
+0000019813 00000 n 
+0000019951 00000 n 
+0000022347 00000 n 
+0000022485 00000 n 
+0000024843 00000 n 
+0000024981 00000 n 
+0000027430 00000 n 
+0000027568 00000 n 
+0000030115 00000 n 
+0000030253 00000 n 
+0000032788 00000 n 
+0000032926 00000 n 
+0000035651 00000 n 
+0000035789 00000 n 
+0000038044 00000 n 
+0000038182 00000 n 
+0000040640 00000 n 
+0000040778 00000 n 
+0000042842 00000 n 
+0000042980 00000 n 
+0000045495 00000 n 
+0000045633 00000 n 
+0000047941 00000 n 
+0000048079 00000 n 
+trailer
+<< /Size 43 /Root 1 0 R >>
+startxref
+50405
+%%EOF

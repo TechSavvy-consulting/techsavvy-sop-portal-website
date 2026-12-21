@@ -1,0 +1,756 @@
+{
+  "made_by": "SOP Portal",
+  "exported": "2026-12-15T15:42:00.000Z",
+  "portal": "Cedar Ridge Supply Co.",
+  "sections": [
+    {
+      "name": "Front Desk",
+      "description": "Opening, closing and greeting visitors.",
+      "icon": "📋"
+    },
+    {
+      "name": "Client Service",
+      "description": "Calls, questions and complaints.",
+      "icon": "👥"
+    },
+    {
+      "name": "Technology",
+      "description": "Computers, accounts and passwords.",
+      "icon": "🔧"
+    },
+    {
+      "name": "Safety and Privacy",
+      "description": "Keeping people and information safe.",
+      "icon": "🛡️"
+    },
+    {
+      "name": "Office Management",
+      "description": "Supplies, new employees and the building.",
+      "icon": "📁"
+    },
+    {
+      "name": "Warehouse",
+      "description": "Stock, counting and the forklift.",
+      "icon": "📦"
+    },
+    {
+      "name": "Shipping and Receiving",
+      "description": "Deliveries in, orders out, and returns.",
+      "icon": "🚚"
+    }
+  ],
+  "sops": [
+    {
+      "id": "FD-01",
+      "status": "Approved",
+      "version": "1.1",
+      "title": "Open the office",
+      "section": "Front Desk",
+      "purpose": "Have the office safe, lit and ready for the first visitor.",
+      "scope": "Every working day, by whoever is first at the front desk.",
+      "prerequisites": "Your door key and your own alarm code.",
+      "steps": [
+        "Unlock the front door and turn off the alarm with your own code.",
+        "Turn on the lobby lights and the front desk computer.",
+        "Check the voicemail and write down any messages for the team.",
+        "Check the thermostat is set to the working-hours setting.",
+        "Walk through the lobby and meeting room. Clear anything left out overnight.",
+        "Turn the door sign to Open at opening time, not before.",
+        "Tell the Office Manager about anything broken, missing or out of place."
+      ],
+      "validation": "The door sign says Open, the phones ring at the front desk, and messages are passed on by 9:00.",
+      "exceptions": "If the alarm is already off or a door is unlocked when you arrive, do not go in. Call the Office Manager from outside.",
+      "tags": "opening, morning, alarm, front desk",
+      "owner": "Office Manager",
+      "next_review": "2027-05-16",
+      "job_roles": [
+        "Front Desk"
+      ],
+      "quiz": [
+        {
+          "question": "The alarm is already off when you arrive. What do you do?",
+          "choices": [
+            "Go in and start the day",
+            "Stay outside and call the Office Manager",
+            "Turn the alarm back on and leave"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "When does the door sign turn to Open?",
+          "choices": [
+            "At opening time",
+            "As soon as you arrive",
+            "When the first visitor knocks"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Whose alarm code do you use?",
+          "choices": [
+            "The code on the note by the panel",
+            "The Office Manager’s code",
+            "Your own code"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "FD-02",
+      "status": "Rejected",
+      "version": "1.0",
+      "title": "Close the office for the night",
+      "section": "Front Desk",
+      "purpose": "Leave the office locked, alarmed and tidy for the next morning.",
+      "scope": "Every working day, by whoever is last at the front desk.",
+      "prerequisites": "Your door key and your own alarm code.",
+      "steps": [
+        "Turn the door sign to Closed and lock the front door.",
+        "Check the meeting room and restrooms are empty.",
+        "Put away any papers left on desks or at the printer.",
+        "Lock the filing cabinets and the supply closet.",
+        "Sign out of the front desk computer. Do not just turn off the screen.",
+        "Set the thermostat to the after-hours setting and turn off the lights.",
+        "Set the alarm, leave by the front door and pull it to check it is locked. Caution: once the alarm is set you have 30 seconds to leave."
+      ],
+      "validation": "The alarm panel shows it is set, and the front door does not open when pulled.",
+      "exceptions": "If someone is still working, tell them you are leaving and agree who will lock up and set the alarm.",
+      "tags": "closing, evening, alarm, lock up, front desk",
+      "owner": "Office Manager",
+      "next_review": "2027-05-16",
+      "job_roles": [
+        "Front Desk"
+      ],
+      "quiz": []
+    },
+    {
+      "id": "CS-01",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Answer and route a phone call",
+      "section": "Client Service",
+      "purpose": "Every caller reaches the right person, or leaves a message that gets a call back.",
+      "scope": "Anyone who answers the main line.",
+      "prerequisites": "The staff phone list.",
+      "steps": [
+        "Answer within three rings: \"Thank you for calling. This is [your name]. How can I help?\"",
+        "Listen for the caller’s name and what they need. Write both down.",
+        "If you can answer the question, answer it.",
+        "If not, tell the caller who you are transferring them to and why, then transfer.",
+        "If that person is not available, offer to take a message. Take the name, number, and what it is about.",
+        "Read the number back to the caller before you hang up.",
+        "Pass the message on straight away, in the team’s usual place for messages."
+      ],
+      "validation": "No caller is transferred without being told to whom. Every message has a name, a number and a reason.",
+      "exceptions": "If a caller is upset or threatening, stay calm, do not argue, and bring in a manager. See \"Handle a client complaint\".",
+      "tags": "phone, call, greeting, transfer, message",
+      "owner": "Office Manager",
+      "next_review": "2027-05-16",
+      "job_roles": [],
+      "quiz": [
+        {
+          "question": "What do you do before transferring a call?",
+          "choices": [
+            "Tell the caller who they are going to and why",
+            "Put them on hold without a word",
+            "Ask them to call back later"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "Which three things does every message need?",
+          "choices": [
+            "Name, address, email",
+            "Name, number, what it is about",
+            "Number, time, your initials"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "CS-02",
+      "status": "Draft",
+      "version": "1.0",
+      "title": "Handle a client complaint",
+      "section": "Client Service",
+      "purpose": "The client feels heard, the problem is written down, and someone owns the fix.",
+      "scope": "Anyone a client complains to, in person, by phone or in writing.",
+      "prerequisites": "None.",
+      "steps": [
+        "Let the client finish. Do not interrupt or defend.",
+        "Say back what you heard, in your own words, and ask if you have it right.",
+        "Apologize for the trouble. You do not need to agree about whose fault it is.",
+        "If you can fix it now, fix it.",
+        "If you cannot, say what will happen next and when they will hear from us.",
+        "Write the complaint down the same day: who, when, what happened, what was promised.",
+        "Give the write-up to a manager before you go home.",
+        "Write the complaint in the service log."
+      ],
+      "validation": "A manager has the write-up the same day, and the client was told when they will hear back.",
+      "exceptions": "If the complaint is about safety, privacy or money, bring in a manager straight away. Do not promise refunds or credits yourself.",
+      "tags": "complaint, upset, client, apology, follow up",
+      "owner": "Office Manager",
+      "next_review": "2027-05-16",
+      "job_roles": [],
+      "quiz": []
+    },
+    {
+      "id": "GN-01",
+      "status": "Pending Review",
+      "version": "",
+      "title": "Lock up the server room",
+      "section": "Technology",
+      "purpose": "Keep the equipment safe overnight.",
+      "scope": "Whoever is last to leave the server room each day.",
+      "prerequisites": "Your server room key.",
+      "steps": [
+        "Check that nobody is inside.",
+        "Check the cooling unit shows a green light.",
+        "Switch off the lights.",
+        "Lock the door. Caution: the door sticks, so pull it until it clicks.",
+        "Sign the log sheet by the door."
+      ],
+      "validation": "The door does not open when pulled, and the log sheet has today’s line.",
+      "exceptions": "",
+      "tags": "server room, lock, evening, security",
+      "owner": "Technology Lead",
+      "next_review": "",
+      "job_roles": [],
+      "quiz": []
+    },
+    {
+      "id": "IT-01",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Set up a computer for a new employee",
+      "section": "Technology",
+      "purpose": "A new employee can sign in and work on their first morning.",
+      "scope": "Every new employee who gets a company computer.",
+      "prerequisites": "The new-employee form from the Office Manager, at least three working days before the start date.",
+      "steps": [
+        "Check the form: name, start date, job role, and the manager who approved it.",
+        "Create the employee’s account with the standard naming pattern.",
+        "Add the account to the groups for their job role. Add nothing extra.",
+        "Set up the computer from the standard image and install the updates.",
+        "Sign in once as the employee to check email, files and the printer.",
+        "Turn on two-step sign-in for the account.",
+        "Label the computer and record its serial number against the employee.",
+        "Hand the computer over in person on day one and watch the first sign-in."
+      ],
+      "validation": "The employee signs in, sends a test email and prints a test page while you are there.",
+      "exceptions": "No form, no account. If access beyond the job role is asked for, it needs the manager’s approval in writing first.",
+      "tags": "new hire, computer, laptop, account, onboarding, setup",
+      "owner": "Technology Lead",
+      "next_review": "2027-05-16",
+      "job_roles": [
+        "Technician"
+      ],
+      "quiz": [
+        {
+          "question": "A manager asks by phone for extra access for a new employee. What is needed first?",
+          "choices": [
+            "Nothing, a phone call is enough",
+            "The manager’s approval in writing",
+            "The employee’s own request"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Which groups does a new account get?",
+          "choices": [
+            "The groups for their job role only",
+            "The same groups as their manager",
+            "Every group, to be safe"
+          ],
+          "answer": 0
+        },
+        {
+          "question": "How is the computer handed over?",
+          "choices": [
+            "Left on the desk the night before",
+            "Mailed to their home",
+            "In person, watching the first sign-in"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "IT-02",
+      "status": "Pending Review",
+      "version": "1.0",
+      "title": "Reset a forgotten password",
+      "section": "Technology",
+      "purpose": "The right person gets back into their account, and nobody else does.",
+      "scope": "Any employee who cannot sign in.",
+      "prerequisites": "Access to the account admin tool.",
+      "steps": [
+        "Check who is asking. In person, you know them. By phone, call them back on the number on file.",
+        "Never reset a password from an email or a text message alone.",
+        "Set a temporary password that must be changed at the next sign-in. Warning: never send a password by email or text.",
+        "Tell them the temporary password by phone.",
+        "Tell them the temporary password by voice. Do not write it in email or chat.",
+        "Stay with them until they have signed in and chosen their own password.",
+        "Write the reset in the ticket: who, when, and how you checked who they were."
+      ],
+      "validation": "The employee has signed in with their own new password, and the ticket says how their identity was checked.",
+      "exceptions": "If the request feels wrong (rushed, unusual hour, unusual number), stop and ask the Technology Lead before doing anything.",
+      "tags": "password, reset, locked out, account, identity",
+      "owner": "Technology Lead",
+      "next_review": "2027-05-16",
+      "job_roles": [
+        "Technician"
+      ],
+      "quiz": []
+    },
+    {
+      "id": "GN-02",
+      "status": "Draft",
+      "version": "",
+      "title": "Run the monthly fire drill",
+      "section": "Safety and Privacy",
+      "purpose": "Everyone knows the way out and where to meet.",
+      "scope": "The whole office, on the first Tuesday of the month.",
+      "prerequisites": "",
+      "steps": [
+        "Tell the alarm company a drill is about to start.",
+        "Sound the alarm."
+      ],
+      "validation": "",
+      "exceptions": "",
+      "tags": "",
+      "owner": "Office Manager",
+      "next_review": "",
+      "job_roles": [],
+      "quiz": []
+    },
+    {
+      "id": "SF-01",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Report a lost or stolen device",
+      "section": "Safety and Privacy",
+      "purpose": "A missing device is locked before anyone else can use what is on it.",
+      "scope": "Everyone with a company laptop or phone, or a personal phone with work email.",
+      "prerequisites": "None.",
+      "steps": [
+        "Report it the moment you notice, even if you think it may turn up. Call the Technology Lead.",
+        "Say what is missing, where and when you last had it, and whether it was locked.",
+        "Change your work password from another device straight away.",
+        "The technician locks or erases the device and signs it out of your accounts.",
+        "If it was stolen, report it to the police and pass on the report number.",
+        "If it turns up later, tell the technician before you use it again."
+      ],
+      "validation": "The device shows as locked or erased, and your password was changed the same day.",
+      "exceptions": "Nobody is in trouble for reporting quickly. Waiting is what causes harm.",
+      "tags": "lost, stolen, laptop, phone, device, security, report",
+      "owner": "Technology Lead",
+      "next_review": "2026-11-26",
+      "job_roles": [],
+      "quiz": [
+        {
+          "question": "Your work phone is missing but may be at home. When do you report it?",
+          "choices": [
+            "After checking at home tonight",
+            "Now",
+            "At the end of the week"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "A lost laptop turns up. What do you do first?",
+          "choices": [
+            "Tell the technician before using it",
+            "Sign in and carry on",
+            "Change the label"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "SF-02",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Send sensitive information safely",
+      "section": "Safety and Privacy",
+      "purpose": "Private information reaches only the person it is meant for.",
+      "scope": "Anyone sending client details, financial details or employee records.",
+      "prerequisites": "The company’s secure sharing tool.",
+      "steps": [
+        "Ask whether it needs to be sent at all. Send the least that does the job.",
+        "Check the address against the one on file, letter by letter.",
+        "Use the secure sharing tool. Do not attach private files to ordinary email.",
+        "Set the link to expire and to open only for the named person.",
+        "Tell the person by phone or a separate message that it is on its way.",
+        "If it went to the wrong person, tell a manager straight away."
+      ],
+      "validation": "The link is limited to the named person and has an end date.",
+      "exceptions": "Never send passwords, card numbers or ID numbers by email or text, whatever the hurry.",
+      "tags": "privacy, sensitive, email, secure, client information",
+      "owner": "Office Manager",
+      "next_review": "2026-12-27",
+      "job_roles": [],
+      "quiz": []
+    },
+    {
+      "id": "SF-03",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Clean up a small spill",
+      "section": "Safety and Privacy",
+      "purpose": "Nobody slips, and nothing harmful is left on the floor.",
+      "scope": "Everyone. A small spill is one you can cover with a single absorbent pad.",
+      "prerequisites": "The spill kit by the dock door: gloves, pads, a wet-floor sign and bags.",
+      "steps": [
+        "Put the wet-floor sign down first, before you fetch anything else.",
+        "Read the label of what was spilled. If you do not know what it is, treat it as harmful.",
+        "Put on gloves from the spill kit.",
+        "Cover the spill with pads, from the outside in.",
+        "Bag the used pads and gloves and tie the bag.",
+        "Leave the sign until the floor is dry, then tell the Warehouse Lead what was spilled and where."
+      ],
+      "validation": "The floor is dry, the sign is back in the kit, and the Warehouse Lead knows.",
+      "exceptions": "A spill bigger than one pad, or anything with a hazard symbol on the label: keep people away and call the Warehouse Lead.",
+      "tags": "spill, cleanup, safety, wet floor",
+      "owner": "Warehouse Lead",
+      "next_review": "2027-06-03",
+      "job_roles": [],
+      "quiz": []
+    },
+    {
+      "id": "OM-01",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Order office supplies",
+      "section": "Office Management",
+      "purpose": "The office does not run out, and spending stays inside the budget.",
+      "scope": "The monthly supply order and any urgent order between.",
+      "prerequisites": "The supply list and this month’s budget figure.",
+      "steps": [
+        "On the first Monday of the month, check the supply closet against the supply list.",
+        "Ask the team for requests by the end of that day.",
+        "Build the order with the usual supplier. Compare the total with the budget.",
+        "If the total is over budget, get approval before placing the order.",
+        "Place the order and save the confirmation.",
+        "When it arrives, check it against the confirmation and put it away."
+      ],
+      "validation": "The confirmation is saved, the delivery matches it, and the total is within budget or approved.",
+      "exceptions": "An urgent order under the small-purchase limit can be placed the same day. Tell the owner afterward.",
+      "tags": "supplies, order, purchase, budget, stock",
+      "owner": "Office Manager",
+      "next_review": "2027-05-16",
+      "job_roles": [
+        "Office Manager"
+      ],
+      "quiz": []
+    },
+    {
+      "id": "OM-02",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Welcome a new employee on day one",
+      "section": "Office Management",
+      "purpose": "A new employee knows where things are, who to ask, and what the first week holds.",
+      "scope": "Every new employee, on their first morning.",
+      "prerequisites": "Their desk, computer and door key are ready. See \"Set up a computer for a new employee\".",
+      "steps": [
+        "Meet them at the door at their start time.",
+        "Show them their desk, the restrooms, the kitchen and the exits.",
+        "Introduce them to the team and to the person they can ask anything.",
+        "Hand over the door key and have them sign for it.",
+        "Sit with them while they sign in to their computer and to this portal.",
+        "Walk through the first week’s schedule together.",
+        "Check in again before they go home."
+      ],
+      "validation": "By the end of day one they have signed in, met the team and know their first week’s schedule.",
+      "exceptions": "If the computer is not ready, give them the reading for the first week and tell the Technology Lead.",
+      "tags": "new hire, onboarding, first day, welcome, orientation",
+      "owner": "Office Manager",
+      "next_review": "2027-05-16",
+      "job_roles": [
+        "Office Manager"
+      ],
+      "quiz": []
+    },
+    {
+      "id": "OM-03",
+      "status": "Archived",
+      "version": "1.2",
+      "title": "Send a fax",
+      "section": "Office Management",
+      "purpose": "Kept for the record. The fax machine was removed.",
+      "scope": "Nobody. This SOP is retired.",
+      "prerequisites": "",
+      "steps": [
+        "Put the pages face down in the tray.",
+        "Dial the number and press Send.",
+        "Keep the confirmation page with the original."
+      ],
+      "validation": "",
+      "exceptions": "",
+      "tags": "fax, retired",
+      "owner": "Office Manager",
+      "next_review": "2026-04-29",
+      "job_roles": [],
+      "quiz": []
+    },
+    {
+      "id": "WH-01",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Receive a delivery",
+      "section": "Warehouse",
+      "purpose": "Everything that arrives is counted, checked and on the shelf the same day.",
+      "scope": "Anyone who signs for a delivery at the dock.",
+      "prerequisites": "The purchase order list, a pallet jack and a marker.",
+      "steps": [
+        "Check the delivery is for Cedar Ridge and matches a purchase order on the list.",
+        "Count the pallets or boxes before you sign. Write the count on the driver’s paper.",
+        "Look for damage: crushed corners, torn wrap, wet boxes. Note any damage on the driver’s paper before you sign. Warning: never sign \"received in good order\" for a damaged pallet.",
+        "Move the delivery to the receiving area, clear of the dock door.",
+        "Open the packing slip and check each line against what is in the boxes.",
+        "Write the date on each box and put the stock in its shelf location, older stock in front.",
+        "Hand the signed packing slip to the office the same day."
+      ],
+      "validation": "The count on the packing slip matches the shelf, and the office has the slip.",
+      "exceptions": "If the delivery is not on the purchase order list, do not unload it. Call the Warehouse Lead.",
+      "tags": "receiving, delivery, pallet, packing slip, damage",
+      "owner": "Warehouse Lead",
+      "next_review": "2027-06-03",
+      "job_roles": [
+        "Warehouse"
+      ],
+      "quiz": [
+        {
+          "question": "A pallet arrives with torn wrap and a crushed corner. What do you do first?",
+          "choices": [
+            "Sign and sort it out later",
+            "Note the damage on the driver’s paper before signing",
+            "Send the whole truck away"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "Where does newer stock go on the shelf?",
+          "choices": [
+            "In front of the older stock",
+            "Behind the older stock",
+            "On the floor until counted"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "WH-02",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Pick and stage an order",
+      "section": "Warehouse",
+      "purpose": "The customer gets exactly what was ordered, the first time.",
+      "scope": "Anyone who picks orders.",
+      "prerequisites": "A printed pick ticket and a cart.",
+      "steps": [
+        "Take the oldest pick ticket from the tray.",
+        "Walk the ticket in shelf order. Check the item number, not just the name.",
+        "Pick the amount on the ticket and tick the line.",
+        "If a shelf is short, write the amount you picked and circle the line.",
+        "Take the cart to staging and put the ticket on top of the order.",
+        "Tell the office about any circled lines before the order is packed."
+      ],
+      "validation": "Every line is ticked or circled, and the ticket is with the order in staging.",
+      "exceptions": "A rush order with a red ticket goes ahead of the tray.",
+      "tags": "picking, pick ticket, staging, order",
+      "owner": "Warehouse Lead",
+      "next_review": "2027-06-03",
+      "job_roles": [
+        "Warehouse"
+      ],
+      "quiz": []
+    },
+    {
+      "id": "WH-03",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Check the forklift before first use",
+      "section": "Warehouse",
+      "purpose": "A fault is found in the yard, not with a load in the air.",
+      "scope": "The first trained driver of each shift. Only trained drivers use the forklift.",
+      "prerequisites": "The forklift key and the check sheet on the clipboard.",
+      "steps": [
+        "Walk round the forklift. Look for leaks, loose parts and flat or cut tyres.",
+        "Check the forks and chains for cracks or bends.",
+        "Sit down and fasten the seat belt. Check the horn, lights and reversing beeper.",
+        "Raise, lower and tilt the forks with no load.",
+        "Drive forward a short way and test the brakes and the parking brake.",
+        "Sign the check sheet. Warning: if anything fails, take the key out, hang the \"Do not use\" tag and tell the Warehouse Lead."
+      ],
+      "validation": "Today’s line on the check sheet is signed before the forklift carries a load.",
+      "exceptions": "There are none. A forklift that fails a check is not used.",
+      "tags": "forklift, safety, daily check, inspection",
+      "owner": "Warehouse Lead",
+      "next_review": "2027-06-03",
+      "job_roles": [
+        "Warehouse"
+      ],
+      "quiz": [
+        {
+          "question": "Who may drive the forklift?",
+          "choices": [
+            "Anyone in a hurry",
+            "Only trained drivers",
+            "Anyone over 21"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "The horn does not work. What do you do?",
+          "choices": [
+            "Drive slowly and shout",
+            "Tag it \"Do not use\" and tell the Warehouse Lead",
+            "Use it for small loads only"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "When is the check done?",
+          "choices": [
+            "Before first use on each shift",
+            "Once a week",
+            "After the last load"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "WH-04",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Count a shelf location",
+      "section": "Warehouse",
+      "purpose": "The numbers in the system match what is on the shelf.",
+      "scope": "Whoever is given the weekly count list.",
+      "prerequisites": "The count list for the week and a pen.",
+      "steps": [
+        "Go to the first location on the list.",
+        "Count every unit, including boxes pushed to the back.",
+        "Write the count on the list. Do not look up the system number first.",
+        "Count a second time if the box sizes are mixed.",
+        "Hand the finished list to the office by the end of the day."
+      ],
+      "validation": "Every location on the list has a count and your initials.",
+      "exceptions": "If a location is empty, write 0. Do not leave it blank.",
+      "tags": "cycle count, stock count, inventory",
+      "owner": "Warehouse Lead",
+      "next_review": "2027-06-03",
+      "job_roles": [
+        "Warehouse"
+      ],
+      "quiz": []
+    },
+    {
+      "id": "SR-01",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Pack and ship an order",
+      "section": "Shipping and Receiving",
+      "purpose": "Orders arrive whole, at the right address, with the paperwork inside.",
+      "scope": "Anyone who packs at the shipping bench.",
+      "prerequisites": "The staged order with its pick ticket, boxes, tape and the label printer.",
+      "steps": [
+        "Check each item against the pick ticket one more time.",
+        "Choose the smallest box that leaves room for padding on every side.",
+        "Wrap anything breakable on its own. Heavy items go at the bottom.",
+        "Put the packing slip inside, on top.",
+        "Tape the box in an H shape: along the seam and across both ends.",
+        "Print the label and check the name and postcode against the order before you stick it on.",
+        "Put the box on the shelf for its carrier and mark the order as shipped."
+      ],
+      "validation": "The box does not rattle when shaken, and the label matches the order.",
+      "exceptions": "Anything marked hazardous goes to the Shipping Lead. Do not pack it yourself.",
+      "tags": "packing, shipping, label, carrier, box",
+      "owner": "Shipping Lead",
+      "next_review": "2027-06-03",
+      "job_roles": [
+        "Warehouse"
+      ],
+      "quiz": [
+        {
+          "question": "Where does the packing slip go?",
+          "choices": [
+            "Taped to the outside",
+            "Inside the box, on top",
+            "In the office tray"
+          ],
+          "answer": 1
+        },
+        {
+          "question": "What do you check before sticking on the label?",
+          "choices": [
+            "The name and postcode against the order",
+            "The weight of the tape",
+            "Nothing, the printer is always right"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "SR-02",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Hand over a will-call pickup",
+      "section": "Shipping and Receiving",
+      "purpose": "The right order goes to the right person, with a signature to show it.",
+      "scope": "Front desk and warehouse staff who hand over orders.",
+      "prerequisites": "The will-call shelf and the pickup log.",
+      "steps": [
+        "Ask for the order number or the company name.",
+        "Find the order on the will-call shelf and check the name on the ticket.",
+        "Ask who is collecting and check the name against the order.",
+        "Open the box with the customer if they want to check it.",
+        "Have them sign and print their name in the pickup log.",
+        "Mark the order as picked up."
+      ],
+      "validation": "The pickup log has a signature and a printed name for every order that left.",
+      "exceptions": "If the name is not on the order, call the customer’s contact before handing it over.",
+      "tags": "pickup, will call, customer, signature",
+      "owner": "Shipping Lead",
+      "next_review": "2027-06-03",
+      "job_roles": [
+        "Front Desk",
+        "Warehouse"
+      ],
+      "quiz": []
+    },
+    {
+      "id": "SR-03",
+      "status": "Approved",
+      "version": "1.0",
+      "title": "Process a customer return",
+      "section": "Shipping and Receiving",
+      "purpose": "Returned goods are checked, and the customer hears back within two working days.",
+      "scope": "Anyone who opens a returned parcel.",
+      "prerequisites": "The return number from the office and the returns shelf.",
+      "steps": [
+        "Match the parcel to a return number. No number: put it on the hold shelf and tell the office.",
+        "Open it and check the item against the return form.",
+        "Sort it: as new, opened but fine, or damaged.",
+        "Put \"as new\" items back in their shelf location.",
+        "Put everything else on the returns shelf with a note saying why.",
+        "Tell the office which of the three it was, the same day."
+      ],
+      "validation": "Nothing sits in the receiving area overnight without a note.",
+      "exceptions": "If the parcel is leaking or smells of chemicals, do not open it. See \"Clean up a small spill\".",
+      "tags": "return, refund, restock, damaged",
+      "owner": "Shipping Lead",
+      "next_review": "2027-06-03",
+      "job_roles": [],
+      "quiz": []
+    }
+  ]
+}

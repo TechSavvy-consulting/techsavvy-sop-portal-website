@@ -1,0 +1,170 @@
+[
+ {
+  "title": "Every day",
+  "lead": "Finding SOPs and using them.",
+  "guides": [
+   {
+    "slug": "find-an-sop",
+    "title": "Find an SOP",
+    "lead": "Search, or browse by section.",
+    "staff": true
+   },
+   {
+    "slug": "keep-sops-close",
+    "title": "Keep the SOPs you use close",
+    "lead": "Pin your favourites, and see the ones for your job.",
+    "staff": true
+   },
+   {
+    "slug": "run-a-checklist",
+    "title": "Run a checklist",
+    "lead": "Tick the steps as you do the job, and keep a record.",
+    "staff": true
+   },
+   {
+    "slug": "confirm-read",
+    "title": "Confirm you read an SOP",
+    "lead": "Record that you have read the current version.",
+    "staff": true
+   },
+   {
+    "slug": "take-a-quiz",
+    "title": "Take a training quiz",
+    "lead": "A few questions on an SOP, marked straight away.",
+    "staff": true
+   },
+   {
+    "slug": "suggest-a-change",
+    "title": "Suggest a change to an SOP",
+    "lead": "Tell the people who manage SOPs that something is wrong or out of date.",
+    "staff": true
+   },
+   {
+    "slug": "print-or-share",
+    "title": "Print an SOP or share its link",
+    "lead": "A PDF to print, a link to send, or a QR code for the wall.",
+    "staff": true
+   },
+   {
+    "slug": "on-your-phone",
+    "title": "Use it on your phone",
+    "lead": "The same portal and the same sign-in, shaped for a small screen.",
+    "staff": true
+   },
+   {
+    "slug": "your-sign-in",
+    "title": "Your password and sign-in",
+    "lead": "Change your password, add a second step, and see where you are signed in.",
+    "staff": true
+   }
+  ]
+ },
+ {
+  "title": "Writing SOPs",
+  "lead": "Adding, changing, reviewing and publishing.",
+  "guides": [
+   {
+    "slug": "write-an-sop",
+    "title": "Write a new SOP",
+    "lead": "From a blank page to a draft ready for review.",
+    "staff": false
+   },
+   {
+    "slug": "change-an-sop",
+    "title": "Change a published SOP",
+    "lead": "Staff keep the current version until your change is approved.",
+    "staff": false
+   },
+   {
+    "slug": "review-and-publish",
+    "title": "Review and publish",
+    "lead": "Read what changed, then approve it or send it back.",
+    "staff": false
+   },
+   {
+    "slug": "build-a-quiz",
+    "title": "Build a training quiz",
+    "lead": "A few multiple-choice questions on an SOP.",
+    "staff": false
+   },
+   {
+    "slug": "sections",
+    "title": "Organise the sections",
+    "lead": "Add, rename and reorder the groups SOPs sit in.",
+    "staff": false
+   },
+   {
+    "slug": "answer-change-requests",
+    "title": "Answer change requests",
+    "lead": "What staff said is wrong or out of date.",
+    "staff": false
+   },
+   {
+    "slug": "draft-with-ai",
+    "title": "Draft SOPs with an AI tool",
+    "lead": "The portal writes the question; you paste the answer back.",
+    "staff": false
+   }
+  ]
+ },
+ {
+  "title": "People and training",
+  "lead": "Who can sign in, and what they have done.",
+  "guides": [
+   {
+    "slug": "add-a-person",
+    "title": "Add a person",
+    "lead": "Give someone their own sign-in.",
+    "staff": false
+   },
+   {
+    "slug": "forgot-password",
+    "title": "Someone forgot their password, or has left",
+    "lead": "A temporary password, or switching a sign-in off.",
+    "staff": false
+   },
+   {
+    "slug": "job-roles",
+    "title": "Job roles: the right SOPs for each person",
+    "lead": "Mark SOPs and people with the jobs they belong to.",
+    "staff": false
+   },
+   {
+    "slug": "check-training",
+    "title": "Check training",
+    "lead": "Who has read what, quiz scores and checklist runs.",
+    "staff": false
+   }
+  ]
+ },
+ {
+  "title": "Running the portal",
+  "lead": "How it looks, and keeping it safe.",
+  "guides": [
+   {
+    "slug": "make-it-yours",
+    "title": "Make the portal look like yours",
+    "lead": "Your name, logo, colours and style.",
+    "staff": false
+   },
+   {
+    "slug": "backups",
+    "title": "Backups and the backup key",
+    "lead": "A locked copy of everything, made every night.",
+    "staff": false
+   },
+   {
+    "slug": "sign-in-security",
+    "title": "Sign-in security",
+    "lead": "Two-step sign-in, idle time and wrong tries.",
+    "staff": false
+   },
+   {
+    "slug": "health-check",
+    "title": "Check the portal is well",
+    "lead": "The health check, and who did what.",
+    "staff": false
+   }
+  ]
+ }
+]

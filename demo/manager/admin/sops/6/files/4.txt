@@ -1,0 +1,6 @@
+Call-back script for a password reset by phone
+
+1. "Thanks for calling. I will call you back on the number we have on file."
+2. Hang up. Look the number up yourself. Do not use a number the caller gives you.
+3. Call that number. Ask for the person by name.
+4. Only then reset the password.

@@ -1,0 +1,39 @@
+﻿When,Person,SOP ID,SOP title,Version,What,Score %,Right,Questions,Steps ticked,Steps,Notes
+"Dec 14, 2026, 9:42 AM",Jo Park,FD-01,Open the office,1.1,Read confirmation,,,,,,
+"Nov 12, 2026, 9:42 AM",Alex Kim,OM-02,Welcome a new employee on day one,1.0,Read confirmation,,,,,,
+"Nov 11, 2026, 9:42 AM",Maria Santos,SF-02,Send sensitive information safely,1.0,Read confirmation,,,,,,
+"Nov 8, 2026, 9:42 AM",Chris Doyle,SF-01,Report a lost or stolen device,1.0,Read confirmation,,,,,,
+"Nov 7, 2026, 9:42 AM",Chris Doyle,CS-01,Answer and route a phone call,1.0,Quiz,50,1,2,,,
+"Nov 7, 2026, 9:42 AM",Chris Doyle,CS-01,Answer and route a phone call,1.0,Read confirmation,,,,,,
+"Nov 6, 2026, 11:42 AM",Maria Santos,SF-01,Report a lost or stolen device,1.0,Quiz,100,2,2,,,
+"Nov 6, 2026, 9:42 AM",Maria Santos,SF-01,Report a lost or stolen device,1.0,Quiz,50,1,2,,,
+"Nov 6, 2026, 9:42 AM",Maria Santos,SF-01,Report a lost or stolen device,1.0,Read confirmation,,,,,,
+"Nov 5, 2026, 9:42 AM",Jo Park,SF-01,Report a lost or stolen device,1.0,Quiz,100,2,2,,,
+"Nov 5, 2026, 9:42 AM",Alex Kim,SF-01,Report a lost or stolen device,1.0,Read confirmation,,,,,,
+"Nov 5, 2026, 9:42 AM",Jo Park,SF-01,Report a lost or stolen device,1.0,Read confirmation,,,,,,
+"Nov 3, 2026, 9:42 AM",Chris Doyle,IT-01,Set up a computer for a new employee,1.0,Quiz,100,3,3,,,
+"Nov 2, 2026, 9:42 AM",Chris Doyle,IT-02,Reset a forgotten password,1.0,Read confirmation,,,,,,
+"Oct 31, 2026, 10:42 AM",Maria Santos,FD-02,Close the office,1.0,Read confirmation,,,,,,
+"Oct 30, 2026, 10:42 AM",Alex Kim,CS-01,Answer and route a phone call,1.0,Read confirmation,,,,,,
+"Oct 29, 2026, 10:42 AM",Jo Park,CS-01,Answer and route a phone call,1.0,Quiz,100,2,2,,,
+"Oct 29, 2026, 10:42 AM",Jo Park,CS-01,Answer and route a phone call,1.0,Read confirmation,,,,,,
+"Oct 28, 2026, 10:42 AM",Maria Santos,FD-01,Open the office,1.1,Quiz,100,3,3,,,
+"Oct 28, 2026, 10:42 AM",Maria Santos,FD-01,Open the office,1.1,Read confirmation,,,,,,
+"Oct 27, 2026, 2:42 PM",Alex Kim,FD-01,Open the office,1.1,Quiz,100,3,3,,,
+"Oct 27, 2026, 10:42 AM",Alex Kim,FD-01,Open the office,1.1,Quiz,67,2,3,,,
+"Oct 27, 2026, 10:42 AM",Alex Kim,FD-01,Open the office,1.1,Read confirmation,,,,,,
+"Oct 26, 2026, 10:42 AM",Jo Park,FD-01,Open the office,1.1,Quiz,100,3,3,,,
+"Oct 26, 2026, 10:42 AM",Jo Park,FD-02,Close the office,1.0,Read confirmation,,,,,,
+"Oct 26, 2026, 10:42 AM",Jo Park,FD-01,Open the office,1.1,Read confirmation,,,,,,
+"Dec 14, 2026, 9:42 AM",Jo Park,FD-01,Open the office,1.1,Checklist run,,,,3,7,Printer was out of paper.
+"Nov 14, 2026, 5:42 PM",Maria Santos,FD-02,Close the office,1.0,Checklist run,,,,7,7,
+"Nov 14, 2026, 9:42 AM",Jo Park,FD-01,Open the office,1.1,Checklist run,,,,7,7,
+"Nov 13, 2026, 5:42 PM",Jo Park,FD-02,Close the office,1.0,Checklist run,,,,5,7,Alex was still working. Alex agreed to lock up and set the alarm.
+"Nov 13, 2026, 9:42 AM",Maria Santos,FD-01,Open the office,1.1,Checklist run,,,,6,7,Meeting room projector left on overnight. Told the Office Manager.
+"Nov 12, 2026, 5:42 PM",Maria Santos,FD-02,Close the office,1.0,Checklist run,,,,7,7,
+"Nov 12, 2026, 9:42 AM",Jo Park,FD-01,Open the office,1.1,Checklist run,,,,7,7,"Two voicemail messages, both passed to Lee."
+"Nov 11, 2026, 9:42 AM",Jo Park,FD-01,Open the office,1.1,Checklist run,,,,7,7,
+"Nov 10, 2026, 9:42 AM",Alex Kim,OM-01,Order office supplies,1.0,Checklist run,,,,4,6,Order is over budget by a little. Waiting for approval.
+"Nov 9, 2026, 9:42 AM",Chris Doyle,IT-02,Reset a forgotten password,1.0,Checklist run,,,,6,6,Reset for Jo. Checked in person.
+"Nov 3, 2026, 9:42 AM",Chris Doyle,IT-01,Set up a computer for a new employee,1.0,Checklist run,,,,8,8,Laptop for the new front desk hire. Serial recorded.
+"Nov 1, 2026, 9:42 AM",Alex Kim,OM-02,Welcome a new employee on day one,1.0,Checklist run,,,,7,7,First day went well.

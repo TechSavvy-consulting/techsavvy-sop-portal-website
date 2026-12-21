@@ -1,0 +1,8 @@
+Item,Keep at least,Order from
+Printer paper (reams),6,Usual supplier
+Black toner,2,Usual supplier
+Pens (boxes),3,Usual supplier
+Sticky notes (packs),4,Usual supplier
+Hand soap (bottles),4,Usual supplier
+Coffee (bags),3,Grocery order
+First aid kit refills,1,Usual supplier

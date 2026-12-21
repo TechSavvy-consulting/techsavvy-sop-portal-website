@@ -1,0 +1,55 @@
+// sopportal.app: the menu button on a small screen, and the call form.
+(function () {
+  'use strict';
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('site_nav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  // The call form is sent without leaving the page. If that cannot be done,
+  // the browser sends it the ordinary way.
+  var form = document.querySelector('form[data-call-form]');
+  if (form && window.fetch && window.FormData) {
+    var status = form.querySelector('[data-form-status]');
+    var button = form.querySelector('button[type="submit"]');
+    var say = function (text, bad) {
+      if (!status) return;
+      status.textContent = text;
+      status.hidden = false;
+      status.classList.toggle('bad', !!bad);
+    };
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (button) button.disabled = true;
+      say('Sending…');
+      fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+        .then(function (res) {
+          if (!res.ok) throw new Error('not sent');
+          form.reset();
+          say('Thank you. Your request is on its way, and we will be in touch soon.');
+        })
+        .catch(function () {
+          say('That did not send. Please try again, or call (918) 400-2424.', true);
+        })
+        .then(function () {
+          if (button) button.disabled = false;
+        });
+    });
+  }
+})();
+
+// The demo's front door: a visitor who came from techsavvy.consulting gets a way back there.
+(function () {
+  'use strict';
+  var from = '';
+  try {
+    if (new URLSearchParams(window.location.search).get('from') === 'techsavvy') window.sessionStorage.setItem('demo-from', 'techsavvy');
+    from = window.sessionStorage.getItem('demo-from') || '';
+  } catch (e) { /* private mode */ }
+  var wrap = document.querySelector('[data-demo-back-wrap]');
+  if (wrap && from === 'techsavvy') wrap.hidden = false;
+})();
