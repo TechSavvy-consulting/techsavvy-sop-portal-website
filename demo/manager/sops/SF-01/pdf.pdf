@@ -16,7 +16,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2342 >>
+<< /Length 2339 >>
 stream
 BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
 BT /F1 9 Tf 0.4 g 54.00 713.16 Td (SF-01 / Safety and Privacy) Tj ET
@@ -31,17 +31,17 @@ BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
 BT /F1 11 Tf 0 g 54.00 534.92 Td (None.) Tj ET
 BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
 BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
-BT /F1 11 Tf 0 g 78.00 493.18 Td (Report it the moment you notice, even if you think it may turn up. Call the Technology Lead.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Report it the moment you notice, even if you think it may show up. Call the Technology Lead.) Tj ET
 BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
 BT /F1 11 Tf 0 g 78.00 475.00 Td (Say what is missing, where and when you last had it, and whether it was locked.) Tj ET
 BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
-BT /F1 11 Tf 0 g 78.00 456.82 Td (Change your work password from another device straight away.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Change your work password from another device right away.) Tj ET
 BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
 BT /F1 11 Tf 0 g 78.00 438.64 Td (The technician locks or erases the device and signs it out of your accounts.) Tj ET
 BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
 BT /F1 11 Tf 0 g 78.00 420.46 Td (If it was stolen, report it to the police and pass on the report number.) Tj ET
 BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
-BT /F1 11 Tf 0 g 78.00 402.28 Td (If it turns up later, tell the technician before you use it again.) Tj ET
+BT /F1 11 Tf 0 g 78.00 402.28 Td (If it shows up later, tell the technician before you use it again.) Tj ET
 BT /F2 12 Tf 0 g 54.00 374.72 Td (How to check it was done right) Tj ET
 BT /F1 11 Tf 0 g 54.00 358.54 Td (The device shows as locked or erased, and your password was changed the same day.) Tj ET
 BT /F2 12 Tf 0 g 54.00 333.98 Td (Notes and exceptions) Tj ET
@@ -61,5 +61,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-2850
+2847
 %%EOF

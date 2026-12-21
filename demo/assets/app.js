@@ -55,7 +55,7 @@
     });
   }
 
-  // "Select all shown" and "Clear selection" for a list of tick boxes that belong to one form.
+  // "Select all shown" and "Clear selection" for a list of checkboxes that belong to one form.
   for (const button of document.querySelectorAll('[data-check]')) {
     button.addEventListener('click', () => {
       const on = button.getAttribute('data-on') === '1';
@@ -88,7 +88,7 @@
     });
   }
 
-  // A checklist run: count the ticks, fill the progress bar, and mark the step the person is on.
+  // A checklist run: count the checked steps, fill the progress bar, and mark the step the person is on.
   const run = document.querySelector('form[data-run]');
   if (run) {
     const boxes = Array.from(run.querySelectorAll('input[type="checkbox"][name="step"]'));

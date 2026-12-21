@@ -1,4 +1,4 @@
-// sopportal.app: the menu button on a small screen, and the call form.
+// sopportal.app: the menu button on a small screen, and the forms.
 (function () {
   'use strict';
   var toggle = document.querySelector('.nav-toggle');
@@ -8,11 +8,26 @@
       var open = nav.classList.toggle('open');
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
+    // Choosing a place closes the menu, so it does not sit over what was asked for.
+    nav.addEventListener('click', function (e) {
+      if (!e.target.closest || !e.target.closest('a')) return;
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    });
   }
 
-  // The call form is sent without leaving the page. If that cannot be done,
+  // On the sign-up page, the plan chosen on the pricing cards is already picked.
+  var plan = document.querySelector('select[data-plan]');
+  if (plan) {
+    var want = '';
+    try { want = new URLSearchParams(window.location.search).get('plan') || ''; } catch (e) { /* old browser */ }
+    if (want === '10') plan.selectedIndex = 1;
+    if (want === '25') plan.selectedIndex = 2;
+  }
+
+  // A form is sent without leaving the page. If that cannot be done,
   // the browser sends it the ordinary way.
-  var form = document.querySelector('form[data-call-form]');
+  var form = document.querySelector('form[data-send-form]');
   if (form && window.fetch && window.FormData) {
     var status = form.querySelector('[data-form-status]');
     var button = form.querySelector('button[type="submit"]');
@@ -30,7 +45,7 @@
         .then(function (res) {
           if (!res.ok) throw new Error('not sent');
           form.reset();
-          say('Thank you. Your request is on its way, and we will be in touch soon.');
+          say(form.getAttribute('data-thanks') || 'Thank you. Your request is on its way.');
         })
         .catch(function () {
           say('That did not send. Please try again, or call (918) 400-2424.', true);

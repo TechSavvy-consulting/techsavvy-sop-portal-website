@@ -16,7 +16,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2197 >>
+<< /Length 2207 >>
 stream
 BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
 BT /F1 9 Tf 0.4 g 54.00 713.16 Td (WH-02 / Warehouse) Tj ET
@@ -35,7 +35,7 @@ BT /F1 11 Tf 0 g 78.00 493.18 Td (Take the oldest pick ticket from the tray.) Tj
 BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
 BT /F1 11 Tf 0 g 78.00 475.00 Td (Walk the ticket in shelf order. Check the item number, not just the name.) Tj ET
 BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
-BT /F1 11 Tf 0 g 78.00 456.82 Td (Pick the amount on the ticket and tick the line.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Pick the amount on the ticket and check off the line.) Tj ET
 BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
 BT /F1 11 Tf 0 g 78.00 438.64 Td (If a shelf is short, write the amount you picked and circle the line.) Tj ET
 BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
@@ -43,7 +43,7 @@ BT /F1 11 Tf 0 g 78.00 420.46 Td (Take the cart to staging and put the ticket on
 BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
 BT /F1 11 Tf 0 g 78.00 402.28 Td (Tell the office about any circled lines before the order is packed.) Tj ET
 BT /F2 12 Tf 0 g 54.00 374.72 Td (How to check it was done right) Tj ET
-BT /F1 11 Tf 0 g 54.00 358.54 Td (Every line is ticked or circled, and the ticket is with the order in staging.) Tj ET
+BT /F1 11 Tf 0 g 54.00 358.54 Td (Every line is checked off or circled, and the ticket is with the order in staging.) Tj ET
 BT /F2 12 Tf 0 g 54.00 333.98 Td (Notes and exceptions) Tj ET
 BT /F1 11 Tf 0 g 54.00 317.80 Td (A rush order with a red ticket goes ahead of the tray.) Tj ET
 BT /F1 8 Tf 0.4 g 54 36 Td (Page 1 of 1 WH-02. Printed from Cedar Ridge Supply Co. by Jo Park, Dec 15, 2026, 9:42 AM. The portal has the current version.) Tj ET
@@ -61,5 +61,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-2705
+2715
 %%EOF

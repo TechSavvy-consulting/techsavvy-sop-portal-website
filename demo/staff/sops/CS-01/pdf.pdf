@@ -16,7 +16,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2653 >>
+<< /Length 2650 >>
 stream
 BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
 BT /F1 9 Tf 0.4 g 54.00 713.16 Td (CS-01 / Client Service) Tj ET
@@ -44,7 +44,7 @@ BT /F1 11 Tf 0 g 78.00 405.28 Td (about.) Tj ET
 BT /F2 11 Tf 0 g 54.00 387.10 Td (6.) Tj ET
 BT /F1 11 Tf 0 g 78.00 387.10 Td (Read the number back to the caller before you hang up.) Tj ET
 BT /F2 11 Tf 0 g 54.00 368.92 Td (7.) Tj ET
-BT /F1 11 Tf 0 g 78.00 368.92 Td (Pass the message on straight away, in the team’s usual place for messages.) Tj ET
+BT /F1 11 Tf 0 g 78.00 368.92 Td (Pass the message on right away, in the team’s usual place for messages.) Tj ET
 BT /F2 12 Tf 0 g 54.00 341.36 Td (How to check it was done right) Tj ET
 BT /F1 11 Tf 0 g 54.00 325.18 Td (No caller is transferred without being told to whom. Every message has a name, a number and a) Tj ET
 BT /F1 11 Tf 0 g 54.00 310.00 Td (reason.) Tj ET
@@ -66,5 +66,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-3161
+3158
 %%EOF

@@ -16,13 +16,13 @@
 </head>
 <body class="has-tabbar">
 <div class="demo-bar" id="demo_bar" role="region" aria-label="About this demo">
-<span class="demo-tag">Read-only demo · Fictional data</span>
+<span class="demo-tag">Sample company · Nothing you do is saved</span>
 <span class="demo-who">You are <b>Dana Reyes, Admin</b></span>
 <a href="../../../staff/">See it as staff</a>
 <a class="demo-phone" href="../../../phone/">See it on a phone</a>
 <label class="demo-look">Look<select id="demo_look"><option value="modern">Modern</option><option value="classic">Classic</option><option value="tng">TNG</option></select></label>
 <span class="demo-grow"></span>
-<a class="demo-call" href="../../../../#book-a-call">Book a call</a>
+<a class="demo-call" href="../../../../#request-a-call">Request a call</a>
 <a id="demo_back" href="../../../">Leave the demo</a>
 </div>
 <a class="skip" href="#main">Skip to the page</a>
@@ -67,7 +67,7 @@
 
 <div class="pagehead-row">
 <span class="bubble draft"><svg class="ico l" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
-<div class="pagehead-txt"><div class="eyebrow">Admin</div><h1>SOP import</h1><p class="lead">Brings procedures you already have (documents, spreadsheets, PDFs, copied text) into the portal as drafts.</p></div>
+<div class="pagehead-txt"><div class="eyebrow">Admin</div><h1>SOP import</h1><p class="lead">Turns a pile of documents you already have into draft SOPs. They can be of any type: pictures, PDFs, text documents, spreadsheets, scanned handwritten notes and copied text.</p></div>
 
 </div>
 </section>
@@ -77,7 +77,7 @@
 <ol class="track" aria-label="The steps"><li class="now" aria-current="step"><span class="dot">1</span><span class="track-txt"><b>Build the prompt</b><small>Here, then copy it</small></span></li><li class="later"><span class="dot">2</span><span class="track-txt"><b>Ask an AI tool</b><small>One your business allows</small></span></li><li class="later"><span class="dot">3</span><span class="track-txt"><b>Paste the answer</b><small>The portal shows a preview</small></span></li><li class="later"><span class="dot">4</span><span class="track-txt"><b>Save as drafts</b><small>Nothing reaches staff yet</small></span></li></ol>
 </div>
 <p class="small">The portal itself sends nothing anywhere: you copy the prompt into an AI tool your business is allowed to use, and paste its answer back. Staff see nothing until a Manager or Admin approves each SOP.</p>
-<p class="small">In step 2, give the AI tool your documents along with the prompt. A file downloaded from another SOP Portal (below) can be pasted straight into step 3.</p>
+<p class="small">In step 2, give the AI tool your documents along with the prompt, as many as it takes and mixed together if you like. The prompt tells it to read pictures and handwriting, and to mark anything it could not read instead of guessing. If your AI tool can read a document, the import can bring it in. A file downloaded from another SOP Portal (below) can be pasted straight into step 3.</p>
 
 <form class="stack" method="get" action="#" data-demo-method="post" data-demo-action="/admin/import">
 
@@ -95,7 +95,7 @@
 <div class="field">
 <label for="f_source">What the source is</label>
 
-<select id="f_source" name="source"><option value="Mixed documents" selected>Mixed documents</option><option value="Word documents">Word documents</option><option value="Excel or CSV export">Excel or CSV export</option><option value="PDF files">PDF files</option><option value="JSON export">JSON export</option><option value="Copied text">Copied text</option></select>
+<select id="f_source" name="source"><option value="Mixed documents" selected>Mixed documents</option><option value="Word or text documents">Word or text documents</option><option value="Excel or CSV export">Excel or CSV export</option><option value="PDF files">PDF files</option><option value="Pictures or photos">Pictures or photos</option><option value="Scanned or handwritten notes">Scanned or handwritten notes</option><option value="JSON export">JSON export</option><option value="Copied text">Copied text</option></select>
 </div>
 </div>
 <p class="toolbar"><button class="btn primary" type="submit">Build the prompt <svg class="ico s" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="9 18 15 12 9 6"/></svg></button><button class="btn secondary" type="submit" name="skip" value="1">I already have the answer to paste</button></p>

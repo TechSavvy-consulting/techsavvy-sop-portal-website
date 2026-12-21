@@ -41,7 +41,7 @@ if (shotsFrom) {
 
 const sizes = JSON.parse(readFileSync(join(ROOT, 'assets', 'shots', 'sizes.json'), 'utf8'));
 const guides = JSON.parse(readFileSync(join(ROOT, 'demo', 'guides.json'), 'utf8'));
-const { formAction } = JSON.parse(readFileSync(join(ROOT, 'tools', 'site.json'), 'utf8'));
+const { formAction, signup: signupOn = false, termsVersion = '' } = JSON.parse(readFileSync(join(ROOT, 'tools', 'site.json'), 'utf8'));
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -71,7 +71,7 @@ function helpers(r) {
     return `<span class="${cls}"><img src="${r}assets/shots/${name}.webp" width="${size.w}" height="${size.h}" alt="${esc(alt)}"${eager ? '' : ' loading="lazy"'} decoding="async"></span>`;
   };
   const phone = (name, alt, opts = {}) => shot(name, alt, { cls: 'phone', ...opts });
-  const callForm = () => `<form class="contact-form" action="${esc(formAction)}" method="post" data-call-form>
+  const callForm = () => `<form class="contact-form" action="${esc(formAction)}" method="post" data-send-form data-thanks="Thank you. Your request is on its way, and we will email you to arrange a call.">
 <input type="hidden" name="_subject" value="SOP Portal call request">
 <input type="hidden" name="source" value="sopportal.app">
 <label class="hp" aria-hidden="true">Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
@@ -83,12 +83,38 @@ function helpers(r) {
 <label>Company<input type="text" name="company" autocomplete="organization" required></label>
 <label>How many people would sign in?<select name="teamSize" required><option value="">Choose one</option><option>Up to 10</option><option>11 to 25</option><option>26 to 50</option><option>51 to 100</option><option>More than 100</option><option>Not sure yet</option></select></label>
 </div>
-<label>What would you like to fix first?<textarea name="message" rows="5" placeholder="For example: training new staff, the opening and closing routine, getting old SOPs out of binders" required></textarea></label>
-<button class="button" type="submit">Book a call</button>
+<label><span>What would you like to improve first? <span class="optional">(optional)</span></span><textarea name="message" rows="5" placeholder="For example: training new employees, the opening and closing routine, getting old SOPs out of binders"></textarea></label>
+<button class="button" type="submit">Request my call</button>
 <p class="form-status" data-form-status aria-live="polite" hidden></p>
 <p class="form-note">This goes to TechSavvy Consulting through Formspree, the service that delivers our website forms. We use it only to reply to you.</p>
 </form>`;
-  return { r, esc, icon, shot, phone, callForm, guides };
+  // The sign-up form. It records which version of the terms the person agreed to.
+  const signupForm = () => `<form class="contact-form signup-form" action="${esc(formAction)}" method="post" data-send-form data-thanks="Thank you. Your sign-up is on its way. We will email you to confirm your order and schedule your setup.">
+<input type="hidden" name="_subject" value="SOP Portal sign-up">
+<input type="hidden" name="source" value="sopportal.app/signup">
+<input type="hidden" name="termsVersion" value="${esc(termsVersion)}">
+<label class="hp" aria-hidden="true">Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+<label>Plan<select name="plan" required data-plan><option value="">Choose one</option><option value="Up to 10 people, $179 a month">Up to 10 people, $179 a month</option><option value="Up to 25 people, $249 a month">Up to 25 people, $249 a month</option></select></label>
+<div class="two">
+<label>Business legal name<input type="text" name="company" autocomplete="organization" required></label>
+<label>Business phone<input type="tel" name="phone" autocomplete="tel" required></label>
+</div>
+<div class="two">
+<label>Your name<input type="text" name="name" autocomplete="name" required></label>
+<label>Your title<input type="text" name="title" autocomplete="organization-title" required></label>
+</div>
+<div class="two">
+<label>Work email<input type="email" name="email" autocomplete="email" required></label>
+<label><span>Billing email <span class="optional">(if different)</span></span><input type="email" name="billingEmail" autocomplete="off"></label>
+</div>
+<label>Do you want our help adding your SOPs?<select name="setupHelp" required><option value="">Choose one</option><option>No, we will add them ourselves</option><option>Yes, send us a quote for setup help</option><option>Not sure yet</option></select></label>
+<label><span>Anything we should know? <span class="optional">(optional)</span></span><textarea name="message" rows="4"></textarea></label>
+<label class="agree"><input type="checkbox" name="agreed" value="I agree to the SOP Portal Terms of Service (${esc(termsVersion)})" required><span>I have read and agree to the <a class="text-link" href="${r}terms/" target="_blank" rel="noopener">SOP Portal Terms of Service</a> and the <a class="text-link" href="${r}privacy/" target="_blank" rel="noopener">Privacy Notice</a>, and I am authorized to sign up for this business.</span></label>
+<button class="button" type="submit">Sign up</button>
+<p class="form-status" data-form-status aria-live="polite" hidden></p>
+<p class="form-note">No card is taken on this page. This goes to TechSavvy Consulting through Formspree, the service that delivers our website forms. We will email you a copy of your order.</p>
+</form>`;
+  return { r, esc, icon, shot, phone, callForm, signupForm, signupOn, termsVersion, guides };
 }
 
 function layout(page, body, r) {
@@ -122,12 +148,12 @@ function layout(page, body, r) {
 <a class="skip" href="#main">Skip to the page</a>
 <div class="utility-bar"><div class="container utility-inner"><span class="utility-note">SOP Portal is made and supported by TechSavvy Consulting, Tulsa.</span><span><a href="tel:+19184002424">(918) 400-2424</a> &nbsp;·&nbsp; <a href="https://techsavvy.consulting/" target="_blank" rel="noopener">techsavvy.consulting</a></span></div></div>
 <header class="site-header"><div class="container header-inner">
-<a class="brand" href="${r}"><img src="${r}assets/brand/logo-final.png" width="132" height="44" alt="TechSavvy Consulting"><span class="brand-name">Standard Operating Procedure Portal</span></a>
+<a class="brand" href="${r}"><img src="${r}assets/brand/logo-final.png" width="132" height="44" alt="TechSavvy Consulting"><span class="brand-name">SOP Portal</span></a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site_nav">Menu</button>
 <nav class="site-nav" id="site_nav" aria-label="Main">
 <a href="${page.path === '' && !page.file ? '#top' : r}">Home</a>
 ${nav.map(([href, label]) => `<a href="${r}${href}"${page.path === href ? ' aria-current="page"' : ''}>${label}</a>`).join('\n')}
-<a class="button" href="${r}#book-a-call">Book a call</a>
+<a class="button" href="${r}#request-a-call">Request a call</a>
 </nav>
 </div></header>
 <main id="main">
@@ -136,11 +162,11 @@ ${body}
 <footer class="site-footer"><div class="container">
 <div class="footer-grid">
 <div class="footer-brand"><img src="${r}assets/brand/logo-final.png" width="170" height="57" alt="TechSavvy Consulting"><p>SOP Portal keeps how your business does things in one place your staff will use. Made, hosted and supported by TechSavvy Consulting.</p></div>
-<div><h2>SOP Portal</h2><ul><li><a href="${r}#features">Features</a></li><li><a href="${r}#pricing">Pricing</a></li><li><a href="${r}#book-a-call">Book a call</a></li></ul></div>
-<div><h2>Try it</h2><ul><li><a href="${r}demo/">Live demo</a></li><li><a href="${r}demo/staff/">See it as staff</a></li><li><a href="${r}demo/manager/">See it as a manager</a></li></ul></div>
-<div><h2>Talk to us</h2><ul><li><a href="${r}#book-a-call">Book a call</a></li><li><a href="tel:+19184002424">(918) 400-2424</a></li><li><a href="https://techsavvy.consulting/" target="_blank" rel="noopener">techsavvy.consulting</a></li></ul></div>
+<div><h2>SOP Portal</h2><ul><li><a href="${r}#features">Features</a></li><li><a href="${r}#pricing">Pricing</a></li><li><a href="${r}#questions">Questions</a></li>${signupOn ? `<li><a href="${r}signup/">Sign up</a></li>` : ''}</ul></div>
+<div><h2>Try it</h2><ul><li><a href="${r}demo/">Live demo</a></li><li><a href="${r}demo/staff/">Explore as staff</a></li><li><a href="${r}demo/manager/">Explore as a manager</a></li></ul></div>
+<div><h2>Talk to us</h2><ul><li><a href="${r}#request-a-call">Request a call</a></li><li><a href="tel:+19184002424">(918) 400-2424</a></li><li><a href="https://techsavvy.consulting/" target="_blank" rel="noopener">techsavvy.consulting</a></li></ul></div>
 </div>
-<div class="footer-base">© 2026 TechSavvy Consulting, LLC. The demo uses a made-up company and made-up people.</div>
+<div class="footer-base">© 2026 TechSavvy Consulting, LLC. The demo uses a sample company and fictional people.${signupOn ? ` &nbsp;·&nbsp; <a href="${r}terms/">Terms of Service</a> &nbsp;·&nbsp; <a href="${r}privacy/">Privacy Notice</a>` : ''}</div>
 </div></footer>
 <script src="${r}assets/site.js" defer></script>
 </body>
@@ -151,8 +177,12 @@ ${body}
 // Pages the site used to have. Their folders are taken away so no old copy stays live.
 for (const old of ['features', 'pricing', 'guide']) rmSync(join(ROOT, old), { recursive: true, force: true });
 
+// The sign-up page, the terms and the privacy notice go out together, and only when tools/site.json says so.
+const live = pages.filter((p) => signupOn || !p.legal);
+if (!signupOn) for (const p of pages) if (p.legal) rmSync(join(ROOT, p.path), { recursive: true, force: true });
+
 let written = 0;
-for (const page of pages) {
+for (const page of live) {
   const depth = page.path.split('/').filter(Boolean).length;
   // The not-found page is shown for an address at any depth, so its links start from the top.
   const r = page.root ? '/' : depth ? '../'.repeat(depth) : './';
@@ -164,10 +194,10 @@ for (const page of pages) {
 
 // Pictures no page shows are taken away, so nothing unused is left on the public site.
 const shown = new Set();
-for (const page of pages) for (const m of readFileSync(join(ROOT, page.path, page.file ?? 'index.html'), 'utf8').matchAll(/assets\/shots\/([a-z0-9-]+\.webp)/g)) shown.add(m[1]);
+for (const page of live) for (const m of readFileSync(join(ROOT, page.path, page.file ?? 'index.html'), 'utf8').matchAll(/assets\/shots\/([a-z0-9-]+\.webp)/g)) shown.add(m[1]);
 for (const name of readdirSync(join(ROOT, 'assets', 'shots'))) if (name.endsWith('.webp') && !shown.has(name)) rmSync(join(ROOT, 'assets', 'shots', name));
 
-const listed = pages.filter((p) => !p.hidden);
+const listed = live.filter((p) => !p.hidden);
 writeFileSync(join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${listed.map((p) => `<url><loc>${SITE}/${p.path}</loc></url>`).join('\n')}\n</urlset>\n`);
 writeFileSync(join(ROOT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /demo/staff/\nDisallow: /demo/manager/\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`${written} pages written`);

@@ -16,7 +16,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2271 >>
+<< /Length 2277 >>
 stream
 BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
 BT /F1 9 Tf 0.4 g 54.00 713.16 Td (SR-03 / Shipping and Receiving) Tj ET
@@ -24,14 +24,14 @@ BT /F2 20 Tf 0 g 54.00 683.56 Td (Process a customer return) Tj ET
 BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Dec 3, 2026 Owner: Shipping Lead Next review: Jun 3, 2027) Tj ET
 0.75 G 0.5 w 54 661.14 m 558 661.14 l S
 BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
-BT /F1 11 Tf 0 g 54.00 616.40 Td (Returned goods are checked, and the customer hears back within two working days.) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (Returned items are checked, and the customer hears back within two business days.) Tj ET
 BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
-BT /F1 11 Tf 0 g 54.00 575.66 Td (Anyone who opens a returned parcel.) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Anyone who opens a returned package.) Tj ET
 BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
 BT /F1 11 Tf 0 g 54.00 534.92 Td (The return number from the office and the returns shelf.) Tj ET
 BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
 BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
-BT /F1 11 Tf 0 g 78.00 493.18 Td (Match the parcel to a return number. No number: put it on the hold shelf and tell the office.) Tj ET
+BT /F1 11 Tf 0 g 78.00 493.18 Td (Match the package to a return number. No number: put it on the hold shelf and tell the office.) Tj ET
 BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
 BT /F1 11 Tf 0 g 78.00 475.00 Td (Open it and check the item against the return form.) Tj ET
 BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
@@ -45,7 +45,7 @@ BT /F1 11 Tf 0 g 78.00 402.28 Td (Tell the office which of the three it was, the
 BT /F2 12 Tf 0 g 54.00 374.72 Td (How to check it was done right) Tj ET
 BT /F1 11 Tf 0 g 54.00 358.54 Td (Nothing sits in the receiving area overnight without a note.) Tj ET
 BT /F2 12 Tf 0 g 54.00 333.98 Td (Notes and exceptions) Tj ET
-BT /F1 11 Tf 0 g 54.00 317.80 Td (If the parcel is leaking or smells of chemicals, do not open it. See "Clean up a small spill".) Tj ET
+BT /F1 11 Tf 0 g 54.00 317.80 Td (If the package is leaking or smells like chemicals, do not open it. See "Clean up a small spill".) Tj ET
 BT /F1 8 Tf 0.4 g 54 36 Td (Page 1 of 1 SR-03. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the current version.) Tj ET
 endstream
 endobj
@@ -61,5 +61,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-2779
+2785
 %%EOF

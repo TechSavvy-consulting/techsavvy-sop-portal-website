@@ -47,13 +47,13 @@
       "title": "Open the office",
       "section": "Front Desk",
       "purpose": "Have the office safe, lit and ready for the first visitor.",
-      "scope": "Every working day, by whoever is first at the front desk.",
+      "scope": "Every business day, by whoever is first at the front desk.",
       "prerequisites": "Your door key and your own alarm code.",
       "steps": [
         "Unlock the front door and turn off the alarm with your own code.",
         "Turn on the lobby lights and the front desk computer.",
         "Check the voicemail and write down any messages for the team.",
-        "Check the thermostat is set to the working-hours setting.",
+        "Check the thermostat is set to the business-hours setting.",
         "Walk through the lobby and meeting room. Clear anything left out overnight.",
         "Turn the door sign to Open at opening time, not before.",
         "Tell the Office Manager about anything broken, missing or out of place."
@@ -102,8 +102,8 @@
       "version": "1.0",
       "title": "Close the office for the night",
       "section": "Front Desk",
-      "purpose": "Leave the office locked, alarmed and tidy for the next morning.",
-      "scope": "Every working day, by whoever is last at the front desk.",
+      "purpose": "Leave the office locked, tidy and with the alarm set for the next morning.",
+      "scope": "Every business day, by whoever is last at the front desk.",
       "prerequisites": "Your door key and your own alarm code.",
       "steps": [
         "Turn the door sign to Closed and lock the front door.",
@@ -115,7 +115,7 @@
         "Set the alarm, leave by the front door and pull it to check it is locked. Caution: once the alarm is set you have 30 seconds to leave."
       ],
       "validation": "The alarm panel shows it is set, and the front door does not open when pulled.",
-      "exceptions": "If someone is still working, tell them you are leaving and agree who will lock up and set the alarm.",
+      "exceptions": "If someone is still working, tell them you are leaving and agree on who will lock up and set the alarm.",
       "tags": "closing, evening, alarm, lock up, front desk",
       "owner": "Office Manager",
       "next_review": "2027-05-16",
@@ -140,7 +140,7 @@
         "If not, tell the caller who you are transferring them to and why, then transfer.",
         "If that person is not available, offer to take a message. Take the name, number, and what it is about.",
         "Read the number back to the caller before you hang up.",
-        "Pass the message on straight away, in the team’s usual place for messages."
+        "Pass the message on right away, in the team’s usual place for messages."
       ],
       "validation": "No caller is transferred without being told to whom. Every message has a name, a number and a reason.",
       "exceptions": "If a caller is upset or threatening, stay calm, do not argue, and bring in a manager. See \"Handle a client complaint\".",
@@ -189,7 +189,7 @@
         "Write the complaint in the service log."
       ],
       "validation": "A manager has the write-up the same day, and the client was told when they will hear back.",
-      "exceptions": "If the complaint is about safety, privacy or money, bring in a manager straight away. Do not promise refunds or credits yourself.",
+      "exceptions": "If the complaint is about safety, privacy or money, bring in a manager right away. Do not promise refunds or credits yourself.",
       "tags": "complaint, upset, client, apology, follow up",
       "owner": "Office Manager",
       "next_review": "2027-05-16",
@@ -228,7 +228,7 @@
       "section": "Technology",
       "purpose": "A new employee can sign in and work on their first morning.",
       "scope": "Every new employee who gets a company computer.",
-      "prerequisites": "The new-employee form from the Office Manager, at least three working days before the start date.",
+      "prerequisites": "The new-employee form from the Office Manager, at least three business days before the start date.",
       "steps": [
         "Check the form: name, start date, job role, and the manager who approved it.",
         "Create the employee’s account with the standard naming pattern.",
@@ -336,12 +336,12 @@
       "scope": "Everyone with a company laptop or phone, or a personal phone with work email.",
       "prerequisites": "None.",
       "steps": [
-        "Report it the moment you notice, even if you think it may turn up. Call the Technology Lead.",
+        "Report it the moment you notice, even if you think it may show up. Call the Technology Lead.",
         "Say what is missing, where and when you last had it, and whether it was locked.",
-        "Change your work password from another device straight away.",
+        "Change your work password from another device right away.",
         "The technician locks or erases the device and signs it out of your accounts.",
         "If it was stolen, report it to the police and pass on the report number.",
-        "If it turns up later, tell the technician before you use it again."
+        "If it shows up later, tell the technician before you use it again."
       ],
       "validation": "The device shows as locked or erased, and your password was changed the same day.",
       "exceptions": "Nobody is in trouble for reporting quickly. Waiting is what causes harm.",
@@ -360,10 +360,10 @@
           "answer": 1
         },
         {
-          "question": "A lost laptop turns up. What do you do first?",
+          "question": "A lost laptop shows up. What do you do first?",
           "choices": [
             "Tell the technician before using it",
-            "Sign in and carry on",
+            "Sign in and keep working",
             "Change the label"
           ],
           "answer": 0
@@ -385,10 +385,10 @@
         "Use the secure sharing tool. Do not attach private files to ordinary email.",
         "Set the link to expire and to open only for the named person.",
         "Tell the person by phone or a separate message that it is on its way.",
-        "If it went to the wrong person, tell a manager straight away."
+        "If it went to the wrong person, tell a manager right away."
       ],
       "validation": "The link is limited to the named person and has an end date.",
-      "exceptions": "Never send passwords, card numbers or ID numbers by email or text, whatever the hurry.",
+      "exceptions": "Never send passwords, card numbers or ID numbers by email or text, no matter how urgent it is.",
       "tags": "privacy, sensitive, email, secure, client information",
       "owner": "Office Manager",
       "next_review": "2026-12-27",
@@ -405,7 +405,7 @@
       "scope": "Everyone. A small spill is one you can cover with a single absorbent pad.",
       "prerequisites": "The spill kit by the dock door: gloves, pads, a wet-floor sign and bags.",
       "steps": [
-        "Put the wet-floor sign down first, before you fetch anything else.",
+        "Put the wet-floor sign down first, before you get anything else.",
         "Read the label of what was spilled. If you do not know what it is, treat it as harmful.",
         "Put on gloves from the spill kit.",
         "Cover the spill with pads, from the outside in.",
@@ -556,12 +556,12 @@
       "steps": [
         "Take the oldest pick ticket from the tray.",
         "Walk the ticket in shelf order. Check the item number, not just the name.",
-        "Pick the amount on the ticket and tick the line.",
+        "Pick the amount on the ticket and check off the line.",
         "If a shelf is short, write the amount you picked and circle the line.",
         "Take the cart to staging and put the ticket on top of the order.",
         "Tell the office about any circled lines before the order is packed."
       ],
-      "validation": "Every line is ticked or circled, and the ticket is with the order in staging.",
+      "validation": "Every line is checked off or circled, and the ticket is with the order in staging.",
       "exceptions": "A rush order with a red ticket goes ahead of the tray.",
       "tags": "picking, pick ticket, staging, order",
       "owner": "Warehouse Lead",
@@ -583,7 +583,7 @@
       "steps": [
         "Walk around the forklift. Look for leaks, loose parts and flat or cut tires.",
         "Check the forks and chains for cracks or bends.",
-        "Sit down and fasten the seat belt. Check the horn, lights and reversing beeper.",
+        "Sit down and fasten the seat belt. Check the horn, lights and backup alarm.",
         "Raise, lower and tilt the forks with no load.",
         "Drive forward a short way and test the brakes and the parking brake.",
         "Sign the check sheet. Warning: if anything fails, take the key out, hang the \"Do not use\" tag and tell the Warehouse Lead."
@@ -711,7 +711,7 @@
       "steps": [
         "Ask for the order number or the company name.",
         "Find the order on the will-call shelf and check the name on the ticket.",
-        "Ask who is collecting and check the name against the order.",
+        "Ask who is picking it up and check the name against the order.",
         "Open the box with the customer if they want to check it.",
         "Have them sign and print their name in the pickup log.",
         "Mark the order as picked up."
@@ -733,11 +733,11 @@
       "version": "1.0",
       "title": "Process a customer return",
       "section": "Shipping and Receiving",
-      "purpose": "Returned goods are checked, and the customer hears back within two working days.",
-      "scope": "Anyone who opens a returned parcel.",
+      "purpose": "Returned items are checked, and the customer hears back within two business days.",
+      "scope": "Anyone who opens a returned package.",
       "prerequisites": "The return number from the office and the returns shelf.",
       "steps": [
-        "Match the parcel to a return number. No number: put it on the hold shelf and tell the office.",
+        "Match the package to a return number. No number: put it on the hold shelf and tell the office.",
         "Open it and check the item against the return form.",
         "Sort it: as new, opened but fine, or damaged.",
         "Put \"as new\" items back in their shelf location.",
@@ -745,7 +745,7 @@
         "Tell the office which of the three it was, the same day."
       ],
       "validation": "Nothing sits in the receiving area overnight without a note.",
-      "exceptions": "If the parcel is leaking or smells of chemicals, do not open it. See \"Clean up a small spill\".",
+      "exceptions": "If the package is leaking or smells like chemicals, do not open it. See \"Clean up a small spill\".",
       "tags": "return, refund, restock, damaged",
       "owner": "Shipping Lead",
       "next_review": "2027-06-03",

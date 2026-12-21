@@ -209,7 +209,7 @@
     if ((m = path.match(/^\/sops\/([^/]+)\/checklist$/))) {
       var total = form.querySelectorAll('input[name="step"]').length;
       var ticked = pairs.filter(function (p) { return p[0] === 'step'; }).length;
-      return leave('/sops/' + m[1], 'ok', 'Checklist run saved: ' + ticked + ' of ' + total + ' steps ticked.' + NOT_SAVED);
+      return leave('/sops/' + m[1], 'ok', 'Checklist run saved: ' + ticked + ' of ' + total + ' steps checked off.' + NOT_SAVED);
     }
     if ((m = path.match(/^\/sops\/([^/]+)\/read$/))) return flash('ok', 'Read confirmation saved for ' + m[1] + '.' + NOT_SAVED);
     if ((m = path.match(/^\/sops\/([^/]+)\/pin$/))) return flash('ok', 'Pinned. Find it under Pinned SOPs.' + NOT_SAVED);
@@ -223,7 +223,7 @@
     if (/\/publish$/.test(path)) return flash('ok', 'Published. Staff would now see the new version.' + NOT_SAVED);
     if (path === '/admin/users') return flash('ok', 'Person added. In your own portal you would now see their temporary password, once.' + NOT_SAVED);
     if (/^\/admin\/backups/.test(path)) return flash('info', 'Backups are switched off in the demo. In your own portal this makes a locked copy of everything.');
-    flash('info', 'This is a read-only demo. In your own portal, that would be saved.');
+    flash('info', 'Nothing is saved in the demo. In your own portal, that would be saved.');
   }
 
   var nativeSubmit = HTMLFormElement.prototype.submit;

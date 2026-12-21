@@ -16,13 +16,13 @@
 </head>
 <body class="has-actions">
 <div class="demo-bar" id="demo_bar" role="region" aria-label="About this demo">
-<span class="demo-tag">Read-only demo · Fictional data</span>
+<span class="demo-tag">Sample company · Nothing you do is saved</span>
 <span class="demo-who">You are <b>Dana Reyes, Admin</b></span>
 <a href="../../../../../staff/">See it as staff</a>
 <a class="demo-phone" href="../../../../../phone/">See it on a phone</a>
 <label class="demo-look">Look<select id="demo_look"><option value="modern">Modern</option><option value="classic">Classic</option><option value="tng">TNG</option></select></label>
 <span class="demo-grow"></span>
-<a class="demo-call" href="../../../../../../#book-a-call">Book a call</a>
+<a class="demo-call" href="../../../../../../#request-a-call">Request a call</a>
 <a id="demo_back" href="../../../../../">Leave the demo</a>
 </div>
 <a class="skip" href="#main">Skip to the page</a>
@@ -93,25 +93,25 @@
 <div class="field">
 <label for="f_purpose">Purpose</label>
 <p class="hint" id="f_purpose_help">Why this SOP exists.</p>
-<textarea id="f_purpose" name="purpose" rows="2" maxlength="4000" placeholder="For example: Leave the office locked, alarmed and tidy for the next morning." aria-describedby="f_purpose_help">Returned goods are checked, and the customer hears back within two working days.</textarea>
+<textarea id="f_purpose" name="purpose" rows="2" maxlength="4000" placeholder="For example: Leave the office locked, tidy and with the alarm set for the next morning." aria-describedby="f_purpose_help">Returned items are checked, and the customer hears back within two business days.</textarea>
 </div>
 <div class="field">
 <label for="f_scope">Scope</label>
 <p class="hint" id="f_scope_help">When it applies and to whom.</p>
-<textarea id="f_scope" name="scope" rows="2" maxlength="4000" placeholder="For example: Every working day, by whoever is last at the front desk." aria-describedby="f_scope_help">Anyone who opens a returned parcel.</textarea>
+<textarea id="f_scope" name="scope" rows="2" maxlength="4000" placeholder="For example: Every business day, by whoever is last at the front desk." aria-describedby="f_scope_help">Anyone who opens a returned package.</textarea>
 </div></fieldset>
-<fieldset class="formstep"><legend><span class="formstep-n">2</span><span><b>The steps</b><small>What a person does, in order. Each line is one tick box in a checklist run.</small></span></legend><div class="field">
+<fieldset class="formstep"><legend><span class="formstep-n">2</span><span><b>The steps</b><small>What a person does, in order. Each line is one checkbox in a checklist run.</small></span></legend><div class="field">
 <label for="f_prerequisites">Prerequisites</label>
 <p class="hint" id="f_prerequisites_help">What a person needs before they start. Staff see it in a blue box named &quot;Before you start&quot;.</p>
 <textarea id="f_prerequisites" name="prerequisites" rows="2" maxlength="4000" placeholder="For example: Your door key and your own alarm code." aria-describedby="f_prerequisites_help">The return number from the office and the returns shelf.</textarea>
 </div>
 <div class="field">
 <label for="f_steps">Steps - one per line</label>
-<p class="hint" id="f_steps_help">Each line becomes one numbered step, and one tick box in a checklist run. Do not type the numbers.</p>
+<p class="hint" id="f_steps_help">Each line becomes one numbered step, and one checkbox in a checklist run. Do not type the numbers.</p>
 <textarea id="f_steps" name="steps" rows="12" maxlength="20000" placeholder="For example:
 Turn the door sign to Closed and lock the front door.
 Check the meeting room and restrooms are empty.
-Set the alarm and leave by the front door. Caution: you have 30 seconds to leave." aria-describedby="f_steps_help">Match the parcel to a return number. No number: put it on the hold shelf and tell the office.
+Set the alarm and leave by the front door. Caution: you have 30 seconds to leave." aria-describedby="f_steps_help">Match the package to a return number. No number: put it on the hold shelf and tell the office.
 Open it and check the item against the return form.
 Sort it: as new, opened but fine, or damaged.
 Put &quot;as new&quot; items back in their shelf location.
@@ -127,7 +127,7 @@ Tell the office which of the three it was, the same day.</textarea>
 <div class="field">
 <label for="f_exceptions">Notes and exceptions</label>
 <p class="hint" id="f_exceptions_help">Anything unusual: when the steps do not apply, and what to do then.</p>
-<textarea id="f_exceptions" name="exceptions" rows="2" maxlength="4000" placeholder="For example: If someone is still working, agree who will lock up and set the alarm." aria-describedby="f_exceptions_help">If the parcel is leaking or smells of chemicals, do not open it. See &quot;Clean up a small spill&quot;.</textarea>
+<textarea id="f_exceptions" name="exceptions" rows="2" maxlength="4000" placeholder="For example: If someone is still working, agree on who will lock up and set the alarm." aria-describedby="f_exceptions_help">If the package is leaking or smells like chemicals, do not open it. See &quot;Clean up a small spill&quot;.</textarea>
 </div></fieldset>
 <fieldset class="formstep"><legend><span class="formstep-n">3</span><span><b>Who and when</b><small>Who keeps it right, who it is for, and when it is checked again.</small></span></legend><div class="form-grid">
 <div class="field">
@@ -148,7 +148,7 @@ Tell the office which of the three it was, the same day.</textarea>
 </div>
 <fieldset class="choices">
 <legend>Job roles this SOP is for</legend>
-<p class="small">Tick none and it is for everyone. Job roles fill each person's My SOPs.</p>
+<p class="small">Check none and it is for everyone. Job roles fill each person's My SOPs.</p>
 <label class="check-row"><input type="checkbox" name="role" value="1"><span>Front Desk</span></label><label class="check-row"><input type="checkbox" name="role" value="3"><span>Office Manager</span></label><label class="check-row"><input type="checkbox" name="role" value="2"><span>Technician</span></label><label class="check-row"><input type="checkbox" name="role" value="4"><span>Warehouse</span></label>
 </fieldset></fieldset>
 <div class="watch"><svg class="ico s" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg><span><b>Keep private details out.</b> Do not put passwords, client names or health information in an SOP.</span></div>

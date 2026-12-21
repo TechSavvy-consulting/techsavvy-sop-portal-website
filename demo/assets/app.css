@@ -2554,7 +2554,7 @@ a.h2-more {
   margin-top: 2px;
 }
 
-/* Ticked: green, with the tick showing. Works without the script. */
+/* Checked: green, with the check mark showing. Works without the script. */
 .runstep:has(input:checked) label {
   background: var(--ok-bg);
   border-color: var(--ok-line);

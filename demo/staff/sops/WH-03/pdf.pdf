@@ -16,7 +16,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2401 >>
+<< /Length 2397 >>
 stream
 BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
 BT /F1 9 Tf 0.4 g 54.00 713.16 Td (WH-03 / Warehouse) Tj ET
@@ -35,7 +35,7 @@ BT /F1 11 Tf 0 g 78.00 493.18 Td (Walk around the forklift. Look for leaks, loos
 BT /F2 11 Tf 0 g 54.00 475.00 Td (2.) Tj ET
 BT /F1 11 Tf 0 g 78.00 475.00 Td (Check the forks and chains for cracks or bends.) Tj ET
 BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
-BT /F1 11 Tf 0 g 78.00 456.82 Td (Sit down and fasten the seat belt. Check the horn, lights and reversing beeper.) Tj ET
+BT /F1 11 Tf 0 g 78.00 456.82 Td (Sit down and fasten the seat belt. Check the horn, lights and backup alarm.) Tj ET
 BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
 BT /F1 11 Tf 0 g 78.00 438.64 Td (Raise, lower and tilt the forks with no load.) Tj ET
 BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
@@ -62,5 +62,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-2909
+2905
 %%EOF

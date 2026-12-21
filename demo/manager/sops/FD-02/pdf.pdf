@@ -16,7 +16,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2521 >>
+<< /Length 2536 >>
 stream
 BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
 BT /F1 9 Tf 0.4 g 54.00 713.16 Td (FD-02 / Front Desk) Tj ET
@@ -24,9 +24,9 @@ BT /F2 20 Tf 0 g 54.00 683.56 Td (Close the office) Tj ET
 BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.0 Updated Nov 15, 2026 Owner: Office Manager Next review: May 16, 2027 For: Front Desk) Tj ET
 0.75 G 0.5 w 54 661.14 m 558 661.14 l S
 BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
-BT /F1 11 Tf 0 g 54.00 616.40 Td (Leave the office locked, alarmed and tidy for the next morning.) Tj ET
+BT /F1 11 Tf 0 g 54.00 616.40 Td (Leave the office locked, tidy and with the alarm set for the next morning.) Tj ET
 BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
-BT /F1 11 Tf 0 g 54.00 575.66 Td (Every working day, by whoever is last at the front desk.) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Every business day, by whoever is last at the front desk.) Tj ET
 BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
 BT /F1 11 Tf 0 g 54.00 534.92 Td (Your door key and your own alarm code.) Tj ET
 BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
@@ -48,7 +48,7 @@ BT /F1 11 Tf 0 g 78.00 368.92 Td (set you have 30 seconds to leave.) Tj ET
 BT /F2 12 Tf 0 g 54.00 341.36 Td (How to check it was done right) Tj ET
 BT /F1 11 Tf 0 g 54.00 325.18 Td (The alarm panel shows it is set, and the front door does not open when pulled.) Tj ET
 BT /F2 12 Tf 0 g 54.00 300.62 Td (Notes and exceptions) Tj ET
-BT /F1 11 Tf 0 g 54.00 284.44 Td (If someone is still working, tell them you are leaving and agree who will lock up and set the alarm.) Tj ET
+BT /F1 11 Tf 0 g 54.00 284.44 Td (If someone is still working, tell them you are leaving and agree on who will lock up and set the alarm.) Tj ET
 BT /F1 8 Tf 0.4 g 54 36 Td (Page 1 of 1 FD-02. Printed from Cedar Ridge Supply Co. by Dana Reyes, Dec 15, 2026, 9:42 AM. The portal has the current version.) Tj ET
 endstream
 endobj
@@ -64,5 +64,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-3029
+3044
 %%EOF

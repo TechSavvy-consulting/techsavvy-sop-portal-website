@@ -1,3 +1,5 @@
 {
- "formAction": "https://formspree.io/f/mykojwal"
+ "formAction": "https://formspree.io/f/mykojwal",
+ "signup": false,
+ "termsVersion": "Draft of December 21, 2026"
 }

@@ -16,7 +16,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2898 >>
+<< /Length 2899 >>
 stream
 BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
 BT /F1 9 Tf 0.4 g 54.00 713.16 Td (IT-01 / Technology) Tj ET
@@ -28,7 +28,7 @@ BT /F1 11 Tf 0 g 54.00 616.40 Td (A new employee can sign in and work on their f
 BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
 BT /F1 11 Tf 0 g 54.00 575.66 Td (Every new employee who gets a company computer.) Tj ET
 BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
-BT /F1 11 Tf 0 g 54.00 534.92 Td (The new-employee form from the Office Manager, at least three working days before the start date.) Tj ET
+BT /F1 11 Tf 0 g 54.00 534.92 Td (The new-employee form from the Office Manager, at least three business days before the start date.) Tj ET
 BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
 BT /F2 11 Tf 0 g 54.00 493.18 Td (1.) Tj ET
 BT /F1 11 Tf 0 g 78.00 493.18 Td (Check the form: name, start date, job role, and the manager who approved it.) Tj ET
@@ -68,5 +68,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-3406
+3407
 %%EOF

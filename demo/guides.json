@@ -18,7 +18,7 @@
    {
     "slug": "run-a-checklist",
     "title": "Run a checklist",
-    "lead": "Tick the steps as you do the job, and keep a record.",
+    "lead": "Check off the steps as you do the job, and keep a record.",
     "staff": true
    },
    {
@@ -30,7 +30,7 @@
    {
     "slug": "take-a-quiz",
     "title": "Take a training quiz",
-    "lead": "A few questions on an SOP, marked straight away.",
+    "lead": "A few questions on an SOP, marked right away.",
     "staff": true
    },
    {

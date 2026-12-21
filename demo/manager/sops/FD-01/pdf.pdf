@@ -16,7 +16,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2660 >>
+<< /Length 2662 >>
 stream
 BT /F2 9 Tf 0.4 g 54.00 725.58 Td (Cedar Ridge Supply Co.) Tj ET
 BT /F1 9 Tf 0.4 g 54.00 713.16 Td (FD-01 / Front Desk) Tj ET
@@ -26,7 +26,7 @@ BT /F1 9 Tf 0.3 g 54.00 667.14 Td (Version 1.1 Updated Oct 25, 2026 Owner: Offic
 BT /F2 12 Tf 0 g 54.00 632.58 Td (Purpose) Tj ET
 BT /F1 11 Tf 0 g 54.00 616.40 Td (Have the office safe, lit and ready for the first visitor.) Tj ET
 BT /F2 12 Tf 0 g 54.00 591.84 Td (Scope) Tj ET
-BT /F1 11 Tf 0 g 54.00 575.66 Td (Every working day, by whoever is first at the front desk.) Tj ET
+BT /F1 11 Tf 0 g 54.00 575.66 Td (Every business day, by whoever is first at the front desk.) Tj ET
 BT /F2 12 Tf 0 g 54.00 551.10 Td (Before you start) Tj ET
 BT /F1 11 Tf 0 g 54.00 534.92 Td (Your door key and your own alarm code.) Tj ET
 BT /F2 12 Tf 0 g 54.00 510.36 Td (Steps) Tj ET
@@ -37,7 +37,7 @@ BT /F1 11 Tf 0 g 78.00 475.00 Td (Turn on the lobby lights and the front desk co
 BT /F2 11 Tf 0 g 54.00 456.82 Td (3.) Tj ET
 BT /F1 11 Tf 0 g 78.00 456.82 Td (Check the voicemail and write down any messages for the team.) Tj ET
 BT /F2 11 Tf 0 g 54.00 438.64 Td (4.) Tj ET
-BT /F1 11 Tf 0 g 78.00 438.64 Td (Check the thermostat is set to the working-hours setting.) Tj ET
+BT /F1 11 Tf 0 g 78.00 438.64 Td (Check the thermostat is set to the business-hours setting.) Tj ET
 BT /F2 11 Tf 0 g 54.00 420.46 Td (5.) Tj ET
 BT /F1 11 Tf 0 g 78.00 420.46 Td (Walk through the lobby and meeting room. Clear anything left out overnight.) Tj ET
 BT /F2 11 Tf 0 g 54.00 402.28 Td (6.) Tj ET
@@ -66,5 +66,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-3168
+3170
 %%EOF
