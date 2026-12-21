@@ -1975,3 +1975,25 @@ a.brand-name {
 a.brand-name:hover {
   color: var(--blue-dark);
 }
+
+/* ---- a section heading and its sentence that each stay on one line ----
+   They use the full page width, and the sentence shrinks a little on a tablet.
+   On a phone they cannot fit on one line, so the lines are made even instead. */
+.section-head.one-line {
+  max-width: none;
+}
+
+.section-head.one-line h2,
+.section-head.one-line .lead {
+  text-wrap: balance;
+}
+
+.keep-together {
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .section-head.one-line .lead {
+    font-size: min(1.14rem, 2.05vw);
+  }
+}

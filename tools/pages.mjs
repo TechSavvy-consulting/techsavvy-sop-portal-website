@@ -94,7 +94,7 @@ ${shot('import', 'The SOP import page: describe what you have, copy the instruct
 </div></section>
 
 <section class="section" id="pricing"><div class="container">
-<div class="section-head center"><span class="eyebrow">Pricing</span><h2>Simple monthly pricing. Every feature in every plan.</h2><p class="lead">Pick the plan that fits how many people will sign in. Every plan comes with support and hands-on help.</p></div>
+<div class="section-head center one-line"><span class="eyebrow">Pricing</span><h2>Simple monthly pricing. Every feature in every plan.</h2><p class="lead">Pick the plan that fits how many people will sign in. Every plan comes with support and <span class="keep-together">hands-on help.</span></p></div>
 <div class="pricing-panel">
 <div class="plans-3">
 ${PLANS.map((p, i) => `<div class="plan plan-${i + 1}">
@@ -118,7 +118,7 @@ ${PLANS.map((p, i) => `<div class="plan plan-${i + 1}">
 <li><span class="icon">${icon('clock')}</span><span><b>Hands-on help</b> is us working with you. Unused minutes do not carry over; extra time is $185 an hour.</span></li>
 </ul></div>
 </div>
-<div class="managed-note"><span class="icon">${icon('award')}</span><p><b>Already a TechSavvy managed IT client?</b> SOP Portal may be included in your plan. That is generally the case for clients with ten or more computers on a full Gold or Platinum managed IT plan, though there are exceptions.</p><a class="button ghost" href="#request-a-call">Ask us</a></div>
+<div class="managed-note"><span class="icon">${icon('award')}</span><p><b>Already a TechSavvy managed IT client?</b> SOP Portal may be included in your plan. That may be the case if you are a managed client with ten or more computers on a full Gold or Platinum managed IT plan, though there are exceptions.</p><a class="button ghost" href="#request-a-call">Ask us</a></div>
 </div>
 <p class="faq-line">Have a question about plans or how it works? <a class="text-link" href="${r}faq/">Read the FAQ</a></p>
 </div></section>
