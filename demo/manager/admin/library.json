@@ -581,7 +581,7 @@
       "scope": "The first trained driver of each shift. Only trained drivers use the forklift.",
       "prerequisites": "The forklift key and the check sheet on the clipboard.",
       "steps": [
-        "Walk round the forklift. Look for leaks, loose parts and flat or cut tyres.",
+        "Walk around the forklift. Look for leaks, loose parts and flat or cut tires.",
         "Check the forks and chains for cracks or bends.",
         "Sit down and fasten the seat belt. Check the horn, lights and reversing beeper.",
         "Raise, lower and tilt the forks with no load.",
@@ -667,7 +667,7 @@
         "Wrap anything breakable on its own. Heavy items go at the bottom.",
         "Put the packing slip inside, on top.",
         "Tape the box in an H shape: along the seam and across both ends.",
-        "Print the label and check the name and postcode against the order before you stick it on.",
+        "Print the label and check the name and ZIP code against the order before you stick it on.",
         "Put the box on the shelf for its carrier and mark the order as shipped."
       ],
       "validation": "The box does not rattle when shaken, and the label matches the order.",
@@ -691,7 +691,7 @@
         {
           "question": "What do you check before sticking on the label?",
           "choices": [
-            "The name and postcode against the order",
+            "The name and ZIP code against the order",
             "The weight of the tape",
             "Nothing, the printer is always right"
           ],

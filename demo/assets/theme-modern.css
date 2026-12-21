@@ -1010,7 +1010,7 @@ html[data-theme='modern'] .rules {
   border-left: 4px solid var(--hi-mark);
 }
 
-/* ---------- the guided pieces: Modern's colours ---------- */
+/* ---------- the guided pieces: Modern's colors ---------- */
 
 html[data-theme='modern'] {
   --info-bg: #eff4fc;
@@ -1068,7 +1068,7 @@ html[data-theme='modern'] .tip,
 html[data-theme='modern'] .empty,
 html[data-theme='modern'] .doit,
 html[data-theme='modern'] .pick,
-html[data-theme='modern'] .table.cards.labelled tr {
+html[data-theme='modern'] .table.cards.labeled tr {
   border-radius: 12px;
 }
 

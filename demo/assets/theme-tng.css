@@ -2,17 +2,17 @@
   SOP Portal - the TNG template. Internal use.
 
   Black screens, peach and orange writing, tall capitals, a left rail of
-  coloured blocks and pill-shaped buttons. It sits on top of app.css (the
+  colored blocks and pill-shaped buttons. It sits on top of app.css (the
   structure, with the menu down the left side) and changes only the look.
   Every rule starts with html[data-theme='tng'], and the file is loaded for
   screens only: a printout keeps the plain look.
 
-  It keeps its own colours. A portal's brand colours do not change it, because
+  It keeps its own colors. A portal's brand colors do not change it, because
   every pair here was chosen to stay readable on black (4.5 to 1 or better).
 
   The same status code as the other templates, always with an icon and a word:
   blue = being written, gold = waiting, green = done, red = overdue or sent
-  back, grey = archived.
+  back, gray = archived.
 */
 
 @font-face {
@@ -159,7 +159,7 @@ html[data-theme='tng'] :where(a, button, input, select, textarea, summary):focus
   box-shadow: none;
 }
 
-/* ---------- the rail: coloured blocks down the left ---------- */
+/* ---------- the rail: colored blocks down the left ---------- */
 
 html[data-theme='tng'] .app {
   grid-template-columns: 236px minmax(0, 1fr);
@@ -405,7 +405,7 @@ html[data-theme='tng'] .lead b {
   color: var(--t-gold);
 }
 
-/* ---------- buttons: pills, black writing on colour ---------- */
+/* ---------- buttons: pills, black writing on color ---------- */
 
 html[data-theme='tng'] .btn {
   border-radius: 99px;
@@ -625,7 +625,7 @@ html[data-theme='tng'] .rules {
   border-left-color: var(--t-gold);
 }
 
-/* The admin pages: a row of coloured pills. */
+/* The admin pages: a row of colored pills. */
 html[data-theme='tng'] .subnav {
   background: transparent;
   border: 0;
@@ -830,7 +830,7 @@ html[data-theme='tng'] .login-card {
     border-radius: 16px 4px 4px 16px;
   }
 
-  /* The bar at the bottom takes the rail's colours. */
+  /* The bar at the bottom takes the rail's colors. */
   html[data-theme='tng'] .tabbar {
     background: #000;
     border-top: 0;
@@ -874,12 +874,12 @@ html[data-theme='tng'] .login-card {
     box-shadow: none;
   }
 
-  html[data-theme='tng'] .table.cards.labelled tr {
+  html[data-theme='tng'] .table.cards.labeled tr {
     background: var(--surface-soft);
     border-color: var(--line);
   }
 
-  html[data-theme='tng'] .table.cards.labelled td[data-label]::before {
+  html[data-theme='tng'] .table.cards.labeled td[data-label]::before {
     color: var(--t-lav);
   }
 }

@@ -1565,7 +1565,7 @@ a.support-footer {
   color: var(--text);
 }
 
-/* Brand: the logo and the colour pickers. */
+/* Brand: the logo and the color pickers. */
 .logo-preview {
   width: 96px;
   height: 96px;
@@ -1659,14 +1659,14 @@ a.support-footer {
 }
 
 /* ==========================================================================
-   The guided pieces: status colours with icons, the dashboard cards, the
+   The guided pieces: status colors with icons, the dashboard cards, the
    track that shows where an SOP is, the step cards of a checklist, and the
    bars at the bottom of a phone screen.
 
-   One colour code runs through all of them, always with a word and an icon:
+   One color code runs through all of them, always with a word and an icon:
    draft (being written), wait (waiting for someone), live (done or
    published), late (overdue or sent back), off (archived or not started).
-   Each template gives these names its own colours.
+   Each template gives these names its own colors.
    ========================================================================== */
 
 :root {
@@ -3211,21 +3211,21 @@ a.h2-more {
     column's name. The script writes the names in; without it the table stays
     a table that scrolls sideways.
   */
-  .table.cards.labelled,
-  .table.cards.labelled tbody,
-  .table.cards.labelled tr,
-  .table.cards.labelled td {
+  .table.cards.labeled,
+  .table.cards.labeled tbody,
+  .table.cards.labeled tr,
+  .table.cards.labeled td {
     display: block;
     width: auto;
   }
 
-  .table.cards.labelled {
+  .table.cards.labeled {
     min-width: 0;
     border: 0;
     background: none;
   }
 
-  .table.cards.labelled thead {
+  .table.cards.labeled thead {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -3233,7 +3233,7 @@ a.h2-more {
     clip-path: inset(50%);
   }
 
-  .table.cards.labelled tr {
+  .table.cards.labeled tr {
     border: 1px solid var(--line);
     border-radius: var(--radius-ctl);
     background: var(--surface);
@@ -3241,14 +3241,14 @@ a.h2-more {
     margin: 0 0 10px;
   }
 
-  .table.cards.labelled td {
+  .table.cards.labeled td {
     border: 0;
     padding: 4px 0;
     white-space: normal;
     overflow-wrap: anywhere;
   }
 
-  .table.cards.labelled td[data-label]::before {
+  .table.cards.labeled td[data-label]::before {
     content: attr(data-label);
     display: block;
     font-size: 11px;
@@ -3258,7 +3258,7 @@ a.h2-more {
     color: var(--muted);
   }
 
-  .table.cards.labelled td:empty {
+  .table.cards.labeled td:empty {
     display: none;
   }
 
@@ -3688,7 +3688,7 @@ details.more[open] > summary {
 
 /* ==========================================================================
    Contact support: TechSavvy's logo and the button that opens the support
-   form. The logo always sits on a white plate, so it reads on any colour.
+   form. The logo always sits on a white plate, so it reads on any color.
    ========================================================================== */
 
 .support-logo {

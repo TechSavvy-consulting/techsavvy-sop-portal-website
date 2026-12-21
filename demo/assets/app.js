@@ -141,7 +141,7 @@
         if (heads[i]) cell.setAttribute('data-label', heads[i]);
       });
     }
-    table.classList.add('labelled');
+    table.classList.add('labeled');
   }
 
   // A form marked data-auto (Sort by) is sent as soon as a choice is made. Its button is hidden by the stylesheet.

@@ -125,6 +125,7 @@ function layout(page, body, r) {
 <a class="brand" href="${r}"><img src="${r}assets/brand/logo-final.png" width="132" height="44" alt="TechSavvy Consulting"><span class="brand-name">Standard Operating Procedure Portal</span></a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site_nav">Menu</button>
 <nav class="site-nav" id="site_nav" aria-label="Main">
+<a href="${page.path === '' && !page.file ? '#top' : r}">Home</a>
 ${nav.map(([href, label]) => `<a href="${r}${href}"${page.path === href ? ' aria-current="page"' : ''}>${label}</a>`).join('\n')}
 <a class="button" href="${r}#book-a-call">Book a call</a>
 </nav>
@@ -160,6 +161,11 @@ for (const page of pages) {
   writeFileSync(file, layout(page, page.body(helpers(r)), r));
   written++;
 }
+
+// Pictures no page shows are taken away, so nothing unused is left on the public site.
+const shown = new Set();
+for (const page of pages) for (const m of readFileSync(join(ROOT, page.path, page.file ?? 'index.html'), 'utf8').matchAll(/assets\/shots\/([a-z0-9-]+\.webp)/g)) shown.add(m[1]);
+for (const name of readdirSync(join(ROOT, 'assets', 'shots'))) if (name.endsWith('.webp') && !shown.has(name)) rmSync(join(ROOT, 'assets', 'shots', name));
 
 const listed = pages.filter((p) => !p.hidden);
 writeFileSync(join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${listed.map((p) => `<url><loc>${SITE}/${p.path}</loc></url>`).join('\n')}\n</urlset>\n`);

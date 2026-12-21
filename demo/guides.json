@@ -12,7 +12,7 @@
    {
     "slug": "keep-sops-close",
     "title": "Keep the SOPs you use close",
-    "lead": "Pin your favourites, and see the ones for your job.",
+    "lead": "Pin your favorites, and see the ones for your job.",
     "staff": true
    },
    {
@@ -89,7 +89,7 @@
    },
    {
     "slug": "sections",
-    "title": "Organise the sections",
+    "title": "Organize the sections",
     "lead": "Add, rename and reorder the groups SOPs sit in.",
     "staff": false
    },
@@ -144,7 +144,7 @@
    {
     "slug": "make-it-yours",
     "title": "Make the portal look like yours",
-    "lead": "Your name, logo, colours and style.",
+    "lead": "Your name, logo, colors and style.",
     "staff": false
    },
    {
