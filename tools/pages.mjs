@@ -185,14 +185,15 @@ const faqGroups = ({ r, signupOn }) => [
     ['What does it cost?', `$179 a month for up to 10 people, $249 for up to 25, and $319 for up to 50. Every plan has every feature, with hosting, updates, backups and support included. For more than 50 people, <a class="text-link" href="${r}#request-a-call">ask us for a quote</a>.`],
     ['Who counts toward the number of people?', 'Everyone who can sign in, managers and Admins included. When someone leaves, switch them off and their place is free for the next person.'],
     ['What if we grow past our plan?', 'The portal tells the Admin when it is nearly full. When it is full, it stops before adding another person and gives one button to ask us for a bigger plan. Nobody already signed up is locked out.'],
-    ['Is there a contract?', `There is a six-month minimum. After that it is month to month, and you can cancel with 30 days’ notice by email or through Contact support in your portal. Billing starts on a date we give you once your portal is created.${signupOn ? ` The details are in the <a class="text-link" href="${r}terms/">terms of service</a>.` : ''}`],
+    ['Is there a contract?', `There is a six-month minimum. After that it is month to month, and you can cancel with 30 days’ notice through Contact support in your portal. You can give notice during month six and leave when the six months are up. Billing starts on a date we give you once your portal is created.${signupOn ? ` The details are in the <a class="text-link" href="${r}terms/">terms of service</a>.` : ''}`],
     ['Is there a setup fee?', 'Not to get your portal running. There is a setup fee only if you want our help customizing it or adding your SOPs, and we quote it before we start.'],
     ['What is hands-on help?', 'It is us doing work with you, such as adding SOPs, customizing your portal or training your managers. Every plan includes some each month: 30, 60 or 120 minutes. Unused minutes do not carry over. Extra help is $185 an hour, billed in 15-minute increments, and only with your approval.'],
-    ['What if we stop using it?', 'Your SOPs are yours. While you subscribe, an Admin can download a PDF manual of your published SOPs and export any single SOP as a PDF. After a subscription ends, your portal stays available to your Admin for 30 days so you can download them.'],
+    ['What if we stop using it?', 'Your SOPs are yours. While you subscribe, an Admin can download a PDF manual of your published SOPs and export any single SOP as a PDF. You can also download a spreadsheet of training and checklist records. After a subscription ends, your portal stays available to your Admin for 30 days for those downloads.'],
   ] },
   { id: 'your-information', icon: 'shield', title: 'Your information', items: [
-    ['Is our portal backed up?', 'Yes. Backups are included in every plan. Once backups are turned on, the portal makes a locked backup of itself every night, and an Admin can download one. A backup is a recovery file for restoring the portal, and it needs its backup key to open. For a copy you can read, download the SOP manual.'],
-    ['Who can see our SOPs?', 'Only the people you give a sign-in to. Every customer has their own private portal with its own web address. TechSavvy keeps a support sign-in so we can maintain your portal and help you.'],
+    ['Is our portal backed up?', 'Yes. Backups are part of every plan, and TechSavvy runs them and checks that they succeed. Your portal makes a locked backup of itself every night, and we also back up the server it runs on.'],
+    ['What if we need something restored?', 'Contact us and we will restore your portal from a backup. It is free if the cause was our mistake or our hosting. Otherwise it uses your included hands-on minutes first, and we ask before any extra time is billed.'],
+    ['Who can see our SOPs?', 'Only the people you give a sign-in to. Every customer has their own private portal, on its own virtual server, with its own web address. TechSavvy keeps a support sign-in so we can maintain your portal and help you.'],
     ['Can we keep patient information in it?', 'No. SOP Portal is for procedures and training records. Patient information, card numbers and Social Security numbers do not belong in it.'],
   ] },
 ];
@@ -233,6 +234,22 @@ ${panel(groups[3])}
 `;
 };
 
+// For customers who cannot reach Contact support in their own portal. Linked at the foot of the page only.
+const support = ({ supportForm }) => `
+<section class="page-hero"><div class="container">
+<span class="eyebrow">For SOP Portal customers</span>
+<h1>Customer support</h1>
+<p class="lead">If you can sign in, use <b>Contact support</b> in your portal, next to Help. Use this page when you cannot reach your portal, when it is suspended, or after your subscription has ended.</p>
+</div></section>
+
+<section class="section"><div class="container contact-grid">
+<div><h2>What happens next</h2>
+<ul class="ticks gap-top"><li>A person at TechSavvy reads your request during normal business hours</li><li>For a cancellation or a request for your files, we first check that it is authorized</li><li>We confirm by email</li><li>If you have not heard from us within two business days, call <a class="text-link" href="tel:+19184002424">(918) 400-2424</a></li></ul>
+<p class="legal-meta">Please do not send passwords, patient information, or card or Social Security numbers.</p></div>
+${supportForm()}
+</div></section>
+`;
+
 const notFound = () => `
 <section class="page-hero"><div class="container">
 <span class="eyebrow">Page not found</span>
@@ -247,6 +264,7 @@ export const pages = [
   // (Features and Pricing are parts of the home page.)
   { path: 'demo/', title: 'Live demo | SOP Portal', description: 'Try SOP Portal now with a sample company. Explore as staff, as a manager, or on a phone. No sign-up, and nothing is saved.', body: demo },
   { path: 'faq/', title: 'FAQ | SOP Portal', description: 'Answers to common questions about SOP Portal: getting started, plans and billing, how the portal works, and how your information is kept.', body: faq },
+  { path: 'support/', title: 'Customer support | SOP Portal', description: 'For SOP Portal customers who cannot reach their portal: cancel, ask about billing, or request your files.', body: support },
   { path: 'demo/phone/', title: 'Phone demo | SOP Portal', description: 'SOP Portal in a phone frame: the staff view at the size of a phone.', body: phonePage, hidden: true },
   { path: 'signup/', title: 'Sign up | SOP Portal', description: 'Sign up for SOP Portal: choose a plan, tell us about your business, and agree to the terms. We set up, host and support your private portal.', body: signup, legal: true },
   { path: 'terms/', title: 'Terms of Service | SOP Portal', description: 'The terms for the SOP Portal hosted service from TechSavvy Consulting, LLC.', body: terms, legal: true },

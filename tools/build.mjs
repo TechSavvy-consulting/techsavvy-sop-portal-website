@@ -94,6 +94,26 @@ function helpers(r) {
 <p class="form-status" data-form-status aria-live="polite" hidden></p>
 <p class="form-note">This goes to TechSavvy Consulting through Formspree, the service that delivers our website forms. We use it only to reply to you.</p>
 </form>`;
+  // For customers who cannot reach Contact support in their own portal (the terms name this page).
+  const supportForm = () => `<form class="contact-form" action="${esc(formAction)}" method="post" data-send-form data-thanks="Thank you. Your request is on its way, and we will confirm by email. If you have not heard from us within two business days, call (918) 400-2424.">
+<input type="hidden" name="_subject" value="SOP Portal customer support">
+<input type="hidden" name="source" value="sopportal.app/support">
+<label class="hp" aria-hidden="true">Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+<label>What do you need?<select name="topic" required><option value="">Choose one</option><option>Cancel our subscription</option><option>We cannot reach our portal</option><option>Our portal is suspended</option><option>Billing question</option><option>Get our files after leaving</option><option>Another notice or question</option></select></label>
+<div class="two">
+<label>Business name<input type="text" name="company" autocomplete="organization" required></label>
+<label><span>Portal web address <span class="optional">(if you know it)</span></span><input type="text" name="portal" autocomplete="off"></label>
+</div>
+<div class="two">
+<label>Your name<input type="text" name="name" autocomplete="name" required></label>
+<label>Work email<input type="email" name="email" autocomplete="email" required></label>
+</div>
+<label><span>Phone <span class="optional">(optional)</span></span><input type="tel" name="phone" autocomplete="tel"></label>
+<label>Details<textarea name="message" rows="5" required placeholder="For a cancellation, include the date you want the service to end"></textarea></label>
+<button class="button" type="submit">Send request</button>
+<p class="form-status" data-form-status aria-live="polite" hidden></p>
+<p class="form-note">This goes to TechSavvy Consulting through Formspree, the service that delivers our website forms.</p>
+</form>`;
   // The sign-up form. It records which version of the terms the person agreed to.
   const signupForm = () => `<form class="contact-form signup-form" action="${esc(formAction)}" method="post" data-send-form data-thanks="Thank you. Your sign-up is on its way. We will email you to confirm your order, and again with your billing start date once your portal is created.">
 <input type="hidden" name="_subject" value="SOP Portal sign-up">
@@ -120,7 +140,7 @@ function helpers(r) {
 <p class="form-status" data-form-status aria-live="polite" hidden></p>
 <p class="form-note">No card is taken on this page. This goes to TechSavvy Consulting through Formspree, the service that delivers our website forms. We will email you a copy of your order.</p>
 </form>`;
-  return { r, esc, icon, shot, phone, callForm, signupForm, signupOn, termsVersion, guides };
+  return { r, esc, icon, shot, phone, callForm, supportForm, signupForm, signupOn, termsVersion, guides };
 }
 
 function layout(page, body, r) {
@@ -171,7 +191,7 @@ ${body}
 <div class="footer-brand"><a href="https://techsavvy.consulting/" target="_blank" rel="noopener"><img src="${r}assets/brand/logo-final.png" width="170" height="57" alt="TechSavvy Consulting: go to techsavvy.consulting"></a><p>SOP Portal keeps how your business does things in one place your staff will use. Made, hosted and supported by TechSavvy Consulting.</p></div>
 <div><h2>SOP Portal</h2><ul><li><a href="${r}#features">Features</a></li><li><a href="${r}#pricing">Pricing</a></li><li><a href="${r}faq/">FAQ</a></li>${signupOn ? `<li><a href="${r}signup/">Sign up</a></li>` : ''}</ul></div>
 <div><h2>Try it</h2><ul><li><a href="${r}demo/">Live demo</a></li><li><a href="${r}demo/staff/">Explore as staff</a></li><li><a href="${r}demo/manager/">Explore as a manager</a></li><li><a href="${r}demo/phone/">Explore mobile</a></li></ul></div>
-<div><h2>Talk to us</h2><ul><li><a href="${r}#request-a-call">Request a call</a></li><li><a href="tel:+19184002424">(918) 400-2424</a></li><li><a href="https://techsavvy.consulting/" target="_blank" rel="noopener">techsavvy.consulting</a></li></ul></div>
+<div><h2>Talk to us</h2><ul><li><a href="${r}#request-a-call">Request a call</a></li><li><a href="${r}support/">Customer support</a></li><li><a href="tel:+19184002424">(918) 400-2424</a></li><li><a href="https://techsavvy.consulting/" target="_blank" rel="noopener">techsavvy.consulting</a></li></ul></div>
 </div>
 <div class="footer-base">© 2026 TechSavvy Consulting, LLC. The demo uses a sample company and fictional people.${signupOn ? ` &nbsp;·&nbsp; <a href="${r}terms/">Terms of Service</a> &nbsp;·&nbsp; <a href="${r}privacy/">Privacy Notice</a>` : ''}</div>
 </div></footer>
