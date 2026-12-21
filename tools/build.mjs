@@ -115,7 +115,7 @@ function helpers(r) {
 </div>
 <label>Do you want our help adding your SOPs?<select name="setupHelp" required><option value="">Choose one</option><option>No, we will add them ourselves</option><option>Yes, send us a quote for setup help</option><option>Not sure yet</option></select></label>
 <label><span>Anything we should know? <span class="optional">(optional)</span></span><textarea name="message" rows="4"></textarea></label>
-<label class="agree"><input type="checkbox" name="agreed" value="I agree to the SOP Portal Terms of Service (${esc(termsVersion)})" required><span>I have read and agree to the <a class="text-link" href="${r}terms/" target="_blank" rel="noopener">SOP Portal Terms of Service</a> and the <a class="text-link" href="${r}privacy/" target="_blank" rel="noopener">Privacy Notice</a>, and I am authorized to sign up for this business.</span></label>
+<label class="agree"><input type="checkbox" name="agreed" value="I agree to the SOP Portal Terms of Service, effective ${esc(termsVersion)}" required><span>I have read and agree to the <a class="text-link" href="${r}terms/" target="_blank" rel="noopener">SOP Portal Terms of Service</a> and the <a class="text-link" href="${r}privacy/" target="_blank" rel="noopener">Privacy Notice</a>, and I am authorized to sign up for this business.</span></label>
 <button class="button" type="submit">Sign up</button>
 <p class="form-status" data-form-status aria-live="polite" hidden></p>
 <p class="form-note">No card is taken on this page. This goes to TechSavvy Consulting through Formspree, the service that delivers our website forms. We will email you a copy of your order.</p>
