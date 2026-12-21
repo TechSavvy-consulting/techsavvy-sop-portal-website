@@ -7,13 +7,19 @@
 
 import { privacy, signup, terms } from './legal.mjs';
 
+// The plans. The sign-up form (tools/build.mjs), the terms (tools/legal.mjs) and the FAQ below say the same.
+const PLANS = [
+  { people: 10, price: 179, minutes: 30 },
+  { people: 25, price: 249, minutes: 60 },
+  { people: 50, price: 319, minutes: 120 },
+];
+
 const home = ({ r, icon, shot, phone, callForm, signupOn }) => `
 <section class="hero"><div class="container hero-grid">
 <div>
 <span class="eyebrow">Standard operating procedure (SOP) software for small businesses</span>
 <h1>Stop answering the same questions over and over.</h1>
 <p class="lead">Give your team one place to find instructions, follow checklists, and learn how your business works. See who has read each procedure and completed each checklist.</p>
-<p class="hero-def"><b>SOP</b> stands for <b>standard operating procedure</b>: the written steps for doing a job the right way, every time.</p>
 <div class="button-group"><a class="button" href="${r}demo/">Try the live demo</a><a class="button ghost" href="#request-a-call">Request a call</a></div>
 <p class="hero-note">No sign-up. Nothing to install. Explore a sample business right now.</p>
 </div>
@@ -53,12 +59,12 @@ ${shot('sop', 'An SOP open in the portal, with its checklist, quiz and print but
 <div class="feature-row flip">
 <div><span class="eyebrow">Checklists where the work happens</span><h3>Follow the steps on a phone, right at the job.</h3><p>The steps of the procedure are the checklist, so there is nothing extra to build. And there is nothing to install: employees open the portal in their phone’s browser, or scan the QR code you print and post where the job is done. The portal keeps the record: who, when, how many steps, and any note they added.</p>
 <ul class="ticks"><li>Scan the code at the dock, the counter or the machine</li><li>Notes for “the back door was already locked”</li><li>Every run saved under the person’s name</li></ul>
-<a class="text-link only-desk" href="${r}demo/phone/">See it in a phone frame</a></div>
+<a class="text-link only-desk" href="${r}demo/phone/?open=staff/sops/WH-03/checklist/">See it in a phone frame</a></div>
 <div class="pair">${phone('checklist-phone', 'A checklist on a phone.')}${phone('sop-phone', 'An SOP on a phone.')}</div>
 </div>
 
 <div class="feature-row">
-<div><span class="eyebrow">Training records</span><h3>Training that stays next to the procedure.</h3><p>Add a few multiple-choice questions to an SOP and it has a quiz. Employees confirm they read the current version, take the quiz and see their score right away. When the SOP changes, they are asked again.</p>
+<div><span class="eyebrow">Training records</span><h3>Training that stays next to the procedure.</h3><p>Create a quiz by adding multiple-choice questions to an SOP. Choose which job roles the SOP is for, then review everyone’s scores and read confirmations in one report. Employees see their score right away and are asked again when the SOP changes.</p>
 <ul class="ticks"><li>Who has read what, and who has not</li><li>Quiz scores and checklist runs in one report</li><li>Download the report as a spreadsheet</li></ul></div>
 ${shot('training', 'The training report: who has read each SOP, quiz scores and checklist runs.')}
 </div>
@@ -88,43 +94,33 @@ ${shot('import', 'The SOP import page: describe what you have, copy the instruct
 </div></section>
 
 <section class="section" id="pricing"><div class="container">
-<div class="section-head center"><span class="eyebrow">Pricing</span><h2>Simple monthly pricing. Every feature in every plan.</h2><p class="lead">Pick the plan that fits how many people will sign in. Both come with support and hands-on help.</p></div>
-<div class="plans-2">
-<div class="card plan"><span class="tag">Monthly</span><h3>Up to 10 people</h3><p class="price"><span class="amount">$179</span> a month</p>
-<ul class="ticks"><li>10 people can sign in</li><li>Support for questions and technical issues</li><li>30 minutes of hands-on help each month</li></ul>
-<a class="button" href="${signupOn ? `${r}signup/?plan=10` : '#request-a-call'}">${signupOn ? 'Sign up' : 'Request a call'}</a></div>
-<div class="card plan"><span class="tag">Monthly</span><h3>Up to 25 people</h3><p class="price"><span class="amount">$249</span> a month</p>
-<ul class="ticks"><li>25 people can sign in</li><li>Support for questions and technical issues</li><li>60 minutes of hands-on help each month</li></ul>
-<a class="button" href="${signupOn ? `${r}signup/?plan=25` : '#request-a-call'}">${signupOn ? 'Sign up' : 'Request a call'}</a></div>
+<div class="section-head center"><span class="eyebrow">Pricing</span><h2>Simple monthly pricing. Every feature in every plan.</h2><p class="lead">Pick the plan that fits how many people will sign in. Every plan comes with support and hands-on help.</p></div>
+<div class="pricing-panel">
+<div class="plans-3">
+${PLANS.map((p, i) => `<div class="plan plan-${i + 1}">
+<div class="plan-head"><span class="plan-icon">${icon('users')}</span><div><span class="plan-kind">Monthly plan</span><h3>Up to ${p.people} people</h3></div></div>
+<div class="plan-body">
+<p class="price"><span class="amount">$${p.price}</span> <span class="per">a month</span></p>
+<p class="plan-help">${icon('clock')}<span><b>${p.minutes} minutes</b> of hands-on help each month</span></p>
+<ul class="ticks"><li>${p.people} people can sign in</li><li>Support for questions and technical issues</li><li>Every feature included</li></ul>
+<a class="button" href="${signupOn ? `${r}signup/?plan=${p.people}` : '#request-a-call'}">${signupOn ? 'Sign up' : 'Request a call'}</a>
+</div></div>`).join('\n')}
 </div>
-<div class="card includes"><h3>Every plan includes</h3>
-<ul class="ticks"><li>Every feature</li><li>Your own private portal and web address</li><li>Your company’s name, logo and colors</li><li>Hosting, updates and backups</li></ul></div>
-<p class="quote-line"><b>More than 25 people?</b> <a class="text-link" href="#request-a-call">Request a quote</a></p>
-<div class="facts">
-<div><h3>Six-month minimum</h3><p>After the first six months it is month to month, and you can cancel with 30 days’ notice.</p></div>
-<div><h3>Setup</h3><p>Your portal comes ready to use. If you want our help customizing it or adding your SOPs, there is a setup fee, quoted before we start.</p></div>
-<div><h3>Hands-on help</h3><p>That is us doing work with you, such as adding SOPs or training your managers. Unused minutes do not carry over. Extra help is $185 an hour, billed in 15-minute increments.</p></div>
-<div><h3>Your SOPs stay yours</h3><p>Download all of your SOPs as one PDF, or a full backup of your portal, whenever you like.</p></div>
+<div class="quote-bar"><span class="quote-icon">${icon('building')}</span><div class="quote-text"><b>More than 50 people?</b><span>We will put together a plan that fits your team.</span></div><a class="button gold" href="#request-a-call">Request a quote <span aria-hidden="true">→</span></a></div>
+<div class="pricing-lower">
+<div class="price-card"><h3>Every plan includes</h3>
+<ul class="tiles"><li><span class="icon">${icon('star')}</span>Every feature</li><li><span class="icon">${icon('shield')}</span>Your own private portal and web address</li><li><span class="icon">${icon('palette')}</span>Your company’s name, logo and colors</li><li><span class="icon">${icon('cloud')}</span>Hosting, updates and backups</li></ul></div>
+<div class="price-card"><h3>Good to know</h3>
+<ul class="know">
+<li><span class="icon">${icon('calendar')}</span><span><b>Six-month minimum,</b> then month to month.</span></li>
+<li><span class="icon">${icon('bolt')}</span><span><b>No setup fee to get started.</b> Help adding your SOPs is quoted first.</span></li>
+<li><span class="icon">${icon('download')}</span><span><b>Your SOPs stay yours.</b> Download them, or a full backup, at any time.</span></li>
+<li><span class="icon">${icon('clock')}</span><span><b>Hands-on help</b> is us working with you. Unused minutes do not carry over; extra time is $185 an hour.</span></li>
+</ul></div>
 </div>
-<p class="managed-note"><b>Already a TechSavvy managed IT client?</b> SOP Portal may be included in your plan. That is generally the case for clients with ten or more computers on a full Gold or Platinum managed IT plan, though there are exceptions. <a class="text-link" href="#request-a-call">Ask us</a></p>
-</div></section>
-
-<section class="section section-cream" id="questions"><div class="container">
-<div class="section-head center"><span class="eyebrow">Questions people ask</span><h2>Frequently asked questions</h2></div>
-<div class="qa-grid">
-<div class="card qa"><h3>Can we use the SOPs we already have?</h3><p>Yes. SOP import takes documents of any type, including pictures, PDFs, text documents and scanned handwritten notes, and turns them into drafts with the AI tool you already use. You can also paste or type them in, or have us do it for you.</p></div>
-<div class="card qa"><h3>Do employees need to install an app?</h3><p>No. The portal runs in the web browser on a computer, tablet or phone. On a phone it changes shape to fit, with large buttons and a menu at the bottom.</p></div>
-<div class="card qa"><h3>Do we have to use AI?</h3><p>No. AI is only an optional helper for drafting and importing SOPs, and you choose the tool. The portal itself sends nothing to any AI service, and a person approves every SOP before it is published.</p></div>
-<div class="card qa"><h3>Who counts toward the number of people?</h3><p>Everyone who can sign in, managers and Admins included. When someone leaves, switch them off and their place is free for the next person.</p></div>
-<div class="card qa"><h3>What if we grow past our plan?</h3><p>The portal tells the Admin when it is nearly full. When it is full, it stops before adding another person and gives one button to ask us for a bigger plan. Nobody already signed up is locked out.</p></div>
-<div class="card qa"><h3>Is there a contract?</h3><p>There is a six-month minimum. After that it is month to month, and you can cancel with 30 days’ notice by email or through Contact support in your portal. Billing starts on a date we give you once your portal is created.${signupOn ? ` The details are in the <a class="text-link" href="${r}terms/">terms of service</a>.` : ''}</p></div>
-<div class="card qa"><h3>Is there a setup fee?</h3><p>Not to get your portal running. There is a setup fee only if you want our help customizing it or adding your SOPs, and we quote it before we start.</p></div>
-<div class="card qa"><h3>What if we stop using it?</h3><p>Your SOPs are yours. An Admin can download all of them as one PDF, and a full backup of the portal, at any time.</p></div>
-<div class="card qa"><h3>Who can see and change what?</h3><p>There are five levels. Viewers read. Staff also run checklists, take quizzes and suggest changes. Editors write drafts. Managers approve and publish. Admins manage people, settings and backups.</p></div>
-<div class="card qa"><h3>Can it look like our company?</h3><p>Yes. The portal carries your company’s name and logo, in your colors. An Admin changes them on one page.</p></div>
-<div class="card qa"><h3>Can employees share a computer?</h3><p>Yes. Each person signs in with their own name, on a shared computer or on their own phone, so every checklist and quiz is recorded under the right person.</p></div>
-<div class="card qa"><h3>Can employees tell us when a procedure is wrong?</h3><p>Yes. Every SOP has a “Suggest a change” button. The request goes to the people who manage SOPs, and the person who sent it can follow the answer.</p></div>
+<div class="managed-note"><span class="icon">${icon('award')}</span><p><b>Already a TechSavvy managed IT client?</b> SOP Portal may be included in your plan. That is generally the case for clients with ten or more computers on a full Gold or Platinum managed IT plan, though there are exceptions.</p><a class="button ghost" href="#request-a-call">Ask us</a></div>
 </div>
+<p class="faq-line">Have a question about plans or how it works? <a class="text-link" href="${r}faq/">Read the FAQ</a></p>
 </div></section>
 
 <section class="section" id="request-a-call"><span id="book-a-call"></span><div class="container contact-grid">
@@ -159,7 +155,7 @@ const demo = ({ r, icon }) => `
 
 const phonePage = ({ r }) => `
 <div class="container frame-wrap">
-<div class="frame"><iframe name="phone" src="../staff/" title="SOP Portal demo in a phone frame"></iframe></div>
+<div class="frame"><iframe name="phone" src="../staff/" data-phone-frame title="SOP Portal demo in a phone frame"></iframe></div>
 <div class="frame-side">
 <span class="demo-label">Sample company · Nothing you do is saved</span>
 <h1>SOP Portal on a phone.</h1>
@@ -170,6 +166,72 @@ const phonePage = ({ r }) => `
 </div>
 </div>
 `;
+
+// The questions page. Each group is a panel; each question opens and closes.
+const faqGroups = ({ r, signupOn }) => [
+  { id: 'getting-started', icon: 'book', title: 'Getting started', items: [
+    ['What does SOP stand for?', 'Standard operating procedure: the written steps for doing a job the right way, every time. SOP Portal keeps them in one place your team can search, follow as checklists and be trained on.'],
+    ['Can we use the SOPs we already have?', 'Yes. SOP import takes documents of any type, including pictures, PDFs, text documents and scanned handwritten notes, and turns them into drafts with the AI tool you already use. You can also paste or type them in, or have us do it for you.'],
+    ['Do employees need to install an app?', 'No. The portal runs in the web browser on a computer, tablet or phone. On a phone it changes shape to fit, with large buttons and a menu at the bottom.'],
+    ['Do we have to use AI?', 'No. AI is only an optional helper for drafting and importing SOPs, and you choose the tool. The portal itself sends nothing to any AI service, and a person approves every SOP before it is published.'],
+  ] },
+  { id: 'using-the-portal', icon: 'users', title: 'Using the portal', items: [
+    ['Who can see and change what?', 'There are five levels. Viewers read. Staff also run checklists, take quizzes and suggest changes. Editors write drafts. Managers approve and publish. Admins manage people, settings and backups.'],
+    ['Can it look like our company?', 'Yes. The portal carries your company’s name and logo, in your colors. An Admin changes them on one page.'],
+    ['Can employees share a computer?', 'Yes. Each person signs in with their own name, on a shared computer or on their own phone, so every checklist and quiz is recorded under the right person.'],
+    ['Can employees tell us when a procedure is wrong?', 'Yes. Every SOP has a “Suggest a change” button. The request goes to the people who manage SOPs, and the person who sent it can follow the answer.'],
+  ] },
+  { id: 'plans-and-billing', icon: 'calendar', title: 'Plans and billing', items: [
+    ['What does it cost?', `$179 a month for up to 10 people, $249 for up to 25, and $319 for up to 50. Every plan has every feature, with hosting, updates, backups and support included. For more than 50 people, <a class="text-link" href="${r}#request-a-call">ask us for a quote</a>.`],
+    ['Who counts toward the number of people?', 'Everyone who can sign in, managers and Admins included. When someone leaves, switch them off and their place is free for the next person.'],
+    ['What if we grow past our plan?', 'The portal tells the Admin when it is nearly full. When it is full, it stops before adding another person and gives one button to ask us for a bigger plan. Nobody already signed up is locked out.'],
+    ['Is there a contract?', `There is a six-month minimum. After that it is month to month, and you can cancel with 30 days’ notice by email or through Contact support in your portal. Billing starts on a date we give you once your portal is created.${signupOn ? ` The details are in the <a class="text-link" href="${r}terms/">terms of service</a>.` : ''}`],
+    ['Is there a setup fee?', 'Not to get your portal running. There is a setup fee only if you want our help customizing it or adding your SOPs, and we quote it before we start.'],
+    ['What is hands-on help?', 'It is us doing work with you, such as adding SOPs, customizing your portal or training your managers. Every plan includes some each month: 30, 60 or 120 minutes. Unused minutes do not carry over. Extra help is $185 an hour, billed in 15-minute increments, and only with your approval.'],
+    ['What if we stop using it?', 'Your SOPs are yours. An Admin can download all of them as one PDF, and a full backup of the portal, at any time. After a subscription ends, the portal stays available for 30 days so you can download them.'],
+  ] },
+  { id: 'your-information', icon: 'shield', title: 'Your information', items: [
+    ['Is our portal backed up?', 'Yes. Backups are included in every plan and are made automatically. An Admin can also download a backup at any time.'],
+    ['Who can see our SOPs?', 'Only the people you give a sign-in to. Every customer has their own private portal with its own web address. TechSavvy keeps a support sign-in so we can maintain your portal and help you.'],
+    ['Can we keep patient information in it?', 'No. SOP Portal is for procedures and training records. Patient information, card numbers and Social Security numbers do not belong in it.'],
+  ] },
+];
+
+const plainText = (s) => s.replace(/<[^>]+>/g, '');
+
+const faq = (h) => {
+  const { r, icon } = h;
+  const groups = faqGroups(h);
+  const panel = (g) => `<div class="fq-group" id="${g.id}">
+<div class="fq-head"><span class="icon">${icon(g.icon)}</span><h2>${g.title}</h2><span class="count">${g.items.length} questions</span></div>
+${g.items.map(([q, a], i) => `<details class="fq-item"${i === 0 ? ' open' : ''}><summary>${q}</summary><p>${a}</p></details>`).join('\n')}
+</div>`;
+  const data = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: groups.flatMap((g) => g.items).map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: plainText(a) } })) };
+  return `
+<section class="page-hero"><div class="container">
+<span class="eyebrow">FAQ</span>
+<h1>Frequently asked questions</h1>
+<p class="lead">Short answers about getting started, plans, and how the portal works. Not here? <a class="text-link" href="${r}#request-a-call">Ask us</a>, or call <a class="text-link" href="tel:+19184002424">(918) 400-2424</a>.</p>
+<nav class="fq-jump" aria-label="Question groups">
+${groups.map((g) => `<a href="#${g.id}"><span class="icon">${icon(g.icon)}</span>${g.title}</a>`).join('\n')}
+</nav>
+</div></section>
+
+<section class="section"><div class="container fq-wrap">
+<div class="fq-col">
+${panel(groups[0])}
+${panel(groups[1])}
+</div>
+<div class="fq-col">
+${panel(groups[2])}
+${panel(groups[3])}
+</div>
+</div></section>
+
+<section class="cta"><div class="container"><h2>Still have a question?</h2><p>Request a short call and a person at TechSavvy Consulting in Tulsa will answer it.</p><div class="button-group"><a class="button light" href="${r}#request-a-call">Request a call</a><a class="button ghost-light" href="${r}demo/">Try the live demo</a></div></div></section>
+<script type="application/ld+json">${JSON.stringify(data).replace(/</g, '\\u003c')}</script>
+`;
+};
 
 const notFound = () => `
 <section class="page-hero"><div class="container">
@@ -184,6 +246,7 @@ export const pages = [
   { path: '', title: 'SOP Software for Small Businesses | SOP Portal', description: 'Organize your company’s standard operating procedures (SOPs), turn them into step-by-step checklists, and track employee training. Hosted and supported by TechSavvy Consulting. Try the live demo.', body: home },
   // (Features and Pricing are parts of the home page.)
   { path: 'demo/', title: 'Live demo | SOP Portal', description: 'Try SOP Portal now with a sample company. Explore as staff, as a manager, or on a phone. No sign-up, and nothing is saved.', body: demo },
+  { path: 'faq/', title: 'FAQ | SOP Portal', description: 'Answers to common questions about SOP Portal: getting started, plans and billing, how the portal works, and how your information is kept.', body: faq },
   { path: 'demo/phone/', title: 'Phone demo | SOP Portal', description: 'SOP Portal in a phone frame: the staff view at the size of a phone.', body: phonePage, hidden: true },
   { path: 'signup/', title: 'Sign up | SOP Portal', description: 'Sign up for SOP Portal: choose a plan, tell us about your business, and agree to the terms. We set up, host and support your private portal.', body: signup, legal: true },
   { path: 'terms/', title: 'Terms of Service | SOP Portal', description: 'The terms for the SOP Portal hosted service from TechSavvy Consulting, LLC.', body: terms, legal: true },

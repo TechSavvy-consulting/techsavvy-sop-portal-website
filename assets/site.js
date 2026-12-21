@@ -23,6 +23,16 @@
     try { want = new URLSearchParams(window.location.search).get('plan') || ''; } catch (e) { /* old browser */ }
     if (want === '10') plan.selectedIndex = 1;
     if (want === '25') plan.selectedIndex = 2;
+    if (want === '50') plan.selectedIndex = 3;
+  }
+
+  // The phone frame can open on one page of the demo: demo/phone/?open=staff/sops/WH-03/checklist/
+  // Only a page inside the demo's own staff or manager folder is accepted.
+  var frame = document.querySelector('iframe[data-phone-frame]');
+  if (frame) {
+    var open = '';
+    try { open = new URLSearchParams(window.location.search).get('open') || ''; } catch (e) { /* old browser */ }
+    if (/^(staff|manager)\/[A-Za-z0-9\/-]*$/.test(open) && open.indexOf('//') < 0) frame.src = '../' + open;
   }
 
   // A form is sent without leaving the page. If that cannot be done,

@@ -30,10 +30,10 @@ ${draftFlag(termsVersion)}
 </ol>
 <div class="deal"><h2>The deal, in plain words</h2>
 <ul class="ticks">
-<li>$179 a month for up to 10 people, or $249 a month for up to 25</li>
+<li>$179 a month for up to 10 people, $249 for up to 25, or $319 for up to 50</li>
 <li>Six-month minimum, then month to month</li>
 <li>After the minimum, cancel with 30 days’ notice, by email or through Contact support in your portal</li>
-<li>Support is included. Hands-on help is 30 minutes a month on the 10-person plan and 60 minutes on the 25-person plan; unused minutes do not carry over</li>
+<li>Support is included. Hands-on help is 30, 60 or 120 minutes a month, by plan; unused minutes do not carry over</li>
 <li>Help customizing your portal or adding your SOPs is quoted separately, before we start</li>
 <li>Hosting, updates and backups are included</li>
 <li>Your SOPs stay yours, and you can download them at any time</li>
@@ -74,7 +74,7 @@ ${draftFlag(termsVersion)}
 
 <h2>6. Support and hands-on help</h2>
 <p>Every plan includes support: answering questions about using the portal and fixing anything in the Service that is not working. Support is provided by email and phone during TechSavvy’s normal business hours.</p>
-<p>Every plan also includes hands-on help each month: 30 minutes on the plan for up to 10 people and 60 minutes on the plan for up to 25 people. Hands-on help is TechSavvy doing work with you or for you, such as adding or converting SOPs, customizing your portal, or training your managers. Unused minutes do not carry over to the next month and have no cash value.</p>
+<p>Every plan also includes hands-on help each month: 30 minutes on the plan for up to 10 people, 60 minutes on the plan for up to 25 people, and 120 minutes on the plan for up to 50 people. Hands-on help is TechSavvy doing work with you or for you, such as adding or converting SOPs, customizing your portal, or training your managers. Unused minutes do not carry over to the next month and have no cash value.</p>
 <p>Hands-on help beyond the included minutes is billed at $185 per hour in 15-minute increments. We will tell you before work goes beyond your included minutes, and we will not do billable work without your approval.</p>
 
 <h2>7. Setup</h2>

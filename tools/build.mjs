@@ -59,6 +59,12 @@ const ICONS = {
   book: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/>',
   star: '<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2L5.8 21 7 14.2 2 9.3l6.9-1Z"/>',
   help: '<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  calendar: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/>',
+  download: '<path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M5 21h14"/>',
+  bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7Z"/>',
+  cloud: '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',
+  building: '<rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M10 21v-3h4v3"/>',
   qr: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v.01M20 20v.01M17 20v.01M20 17v.01"/>',
 };
 const icon = (name) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${ICONS[name] ?? ICONS.check}</svg>`;
@@ -94,7 +100,7 @@ function helpers(r) {
 <input type="hidden" name="source" value="sopportal.app/signup">
 <input type="hidden" name="termsVersion" value="${esc(termsVersion)}">
 <label class="hp" aria-hidden="true">Leave this empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
-<label>Plan<select name="plan" required data-plan><option value="">Choose one</option><option value="Up to 10 people, $179 a month">Up to 10 people, $179 a month</option><option value="Up to 25 people, $249 a month">Up to 25 people, $249 a month</option></select></label>
+<label>Plan<select name="plan" required data-plan><option value="">Choose one</option><option value="Up to 10 people, $179 a month">Up to 10 people, $179 a month</option><option value="Up to 25 people, $249 a month">Up to 25 people, $249 a month</option><option value="Up to 50 people, $319 a month">Up to 50 people, $319 a month</option></select></label>
 <div class="two">
 <label>Business legal name<input type="text" name="company" autocomplete="organization" required></label>
 <label>Business phone<input type="tel" name="phone" autocomplete="tel" required></label>
@@ -119,11 +125,12 @@ function helpers(r) {
 
 function layout(page, body, r) {
   const url = `${SITE}/${page.path}`;
-  // Features and Pricing are places on the home page. The demo has a page of its own.
+  // Features and Pricing are places on the home page. The demo and the FAQ have pages of their own.
   const nav = [
     ['#features', 'Features'],
     ['demo/', 'Live demo'],
     ['#pricing', 'Pricing'],
+    ['faq/', 'FAQ'],
   ];
   return `<!doctype html>
 <html lang="en">
@@ -146,7 +153,7 @@ function layout(page, body, r) {
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
-<div class="utility-bar"><div class="container utility-inner"><span class="utility-note">SOP Portal is made and supported by TechSavvy Consulting, Tulsa.</span><span><a href="tel:+19184002424">(918) 400-2424</a> &nbsp;·&nbsp; <a href="https://techsavvy.consulting/" target="_blank" rel="noopener">techsavvy.consulting</a></span></div></div>
+<div class="utility-bar"><div class="container utility-inner"><span class="utility-note">SOP Portal is made and supported by TechSavvy Consulting in Tulsa.</span><span><a href="tel:+19184002424">(918) 400-2424</a> &nbsp;·&nbsp; <a href="https://techsavvy.consulting/" target="_blank" rel="noopener">techsavvy.consulting</a></span></div></div>
 <header class="site-header"><div class="container header-inner">
 <a class="brand" href="${r}"><img src="${r}assets/brand/logo-final.png" width="132" height="44" alt="TechSavvy Consulting"><span class="brand-name">SOP Portal</span></a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site_nav">Menu</button>
@@ -162,8 +169,8 @@ ${body}
 <footer class="site-footer"><div class="container">
 <div class="footer-grid">
 <div class="footer-brand"><img src="${r}assets/brand/logo-final.png" width="170" height="57" alt="TechSavvy Consulting"><p>SOP Portal keeps how your business does things in one place your staff will use. Made, hosted and supported by TechSavvy Consulting.</p></div>
-<div><h2>SOP Portal</h2><ul><li><a href="${r}#features">Features</a></li><li><a href="${r}#pricing">Pricing</a></li><li><a href="${r}#questions">Questions</a></li>${signupOn ? `<li><a href="${r}signup/">Sign up</a></li>` : ''}</ul></div>
-<div><h2>Try it</h2><ul><li><a href="${r}demo/">Live demo</a></li><li><a href="${r}demo/staff/">Explore as staff</a></li><li><a href="${r}demo/manager/">Explore as a manager</a></li></ul></div>
+<div><h2>SOP Portal</h2><ul><li><a href="${r}#features">Features</a></li><li><a href="${r}#pricing">Pricing</a></li><li><a href="${r}faq/">FAQ</a></li>${signupOn ? `<li><a href="${r}signup/">Sign up</a></li>` : ''}</ul></div>
+<div><h2>Try it</h2><ul><li><a href="${r}demo/">Live demo</a></li><li><a href="${r}demo/staff/">Explore as staff</a></li><li><a href="${r}demo/manager/">Explore as a manager</a></li><li><a href="${r}demo/phone/">Explore mobile</a></li></ul></div>
 <div><h2>Talk to us</h2><ul><li><a href="${r}#request-a-call">Request a call</a></li><li><a href="tel:+19184002424">(918) 400-2424</a></li><li><a href="https://techsavvy.consulting/" target="_blank" rel="noopener">techsavvy.consulting</a></li></ul></div>
 </div>
 <div class="footer-base">© 2026 TechSavvy Consulting, LLC. The demo uses a sample company and fictional people.${signupOn ? ` &nbsp;·&nbsp; <a href="${r}terms/">Terms of Service</a> &nbsp;·&nbsp; <a href="${r}privacy/">Privacy Notice</a>` : ''}</div>
