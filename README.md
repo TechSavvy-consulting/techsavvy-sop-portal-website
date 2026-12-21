@@ -8,7 +8,7 @@ It is plain files served by GitHub Pages from the `main` branch. Nothing is load
 
 | Folder or file | What it is |
 |---|---|
-| `index.html`, `features/`, `pricing/`, `guide/`, `404.html` | The pages. **Written by `tools/build.mjs`; do not edit them by hand.** |
+| `index.html`, `404.html` | The one main page (features, pricing and the call form are parts of it) and the not-found page. **Written by `tools/build.mjs`; do not edit them by hand.** |
 | `tools/pages.mjs` | The words on every page. Change the words here. |
 | `tools/build.mjs` | Writes the pages with the shared header and footer. |
 | `assets/site.css`, `assets/site.js` | The look (it follows techsavvy.consulting) and the small script (menu button, call form). |

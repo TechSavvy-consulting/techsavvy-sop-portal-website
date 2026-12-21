@@ -93,11 +93,11 @@ function helpers(r) {
 
 function layout(page, body, r) {
   const url = `${SITE}/${page.path}`;
+  // Features and Pricing are places on the home page. The demo has a page of its own.
   const nav = [
-    ['features/', 'Features'],
+    ['#features', 'Features'],
     ['demo/', 'Live demo'],
-    ['pricing/', 'Pricing'],
-    ['guide/', 'Guide'],
+    ['#pricing', 'Pricing'],
   ];
   return `<!doctype html>
 <html lang="en">
@@ -122,7 +122,7 @@ function layout(page, body, r) {
 <a class="skip" href="#main">Skip to the page</a>
 <div class="utility-bar"><div class="container utility-inner"><span class="utility-note">SOP Portal is made and supported by TechSavvy Consulting, Tulsa.</span><span><a href="tel:+19184002424">(918) 400-2424</a> &nbsp;·&nbsp; <a href="https://techsavvy.consulting/" target="_blank" rel="noopener">techsavvy.consulting</a></span></div></div>
 <header class="site-header"><div class="container header-inner">
-<a class="brand" href="${r}"><img src="${r}assets/brand/logo-final.png" width="132" height="44" alt="TechSavvy Consulting"><span class="brand-name">SOP Portal</span></a>
+<a class="brand" href="${r}"><img src="${r}assets/brand/logo-final.png" width="132" height="44" alt="TechSavvy Consulting"><span class="brand-name">Standard Operating Procedure Portal</span></a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site_nav">Menu</button>
 <nav class="site-nav" id="site_nav" aria-label="Main">
 ${nav.map(([href, label]) => `<a href="${r}${href}"${page.path === href ? ' aria-current="page"' : ''}>${label}</a>`).join('\n')}
@@ -135,7 +135,7 @@ ${body}
 <footer class="site-footer"><div class="container">
 <div class="footer-grid">
 <div class="footer-brand"><img src="${r}assets/brand/logo-final.png" width="170" height="57" alt="TechSavvy Consulting"><p>SOP Portal keeps how your business does things in one place your staff will use. Made, hosted and supported by TechSavvy Consulting.</p></div>
-<div><h2>SOP Portal</h2><ul><li><a href="${r}features/">Features</a></li><li><a href="${r}pricing/">Pricing</a></li><li><a href="${r}guide/">Guide</a></li></ul></div>
+<div><h2>SOP Portal</h2><ul><li><a href="${r}#features">Features</a></li><li><a href="${r}#pricing">Pricing</a></li><li><a href="${r}#book-a-call">Book a call</a></li></ul></div>
 <div><h2>Try it</h2><ul><li><a href="${r}demo/">Live demo</a></li><li><a href="${r}demo/staff/">See it as staff</a></li><li><a href="${r}demo/manager/">See it as a manager</a></li></ul></div>
 <div><h2>Talk to us</h2><ul><li><a href="${r}#book-a-call">Book a call</a></li><li><a href="tel:+19184002424">(918) 400-2424</a></li><li><a href="https://techsavvy.consulting/" target="_blank" rel="noopener">techsavvy.consulting</a></li></ul></div>
 </div>
@@ -146,6 +146,9 @@ ${body}
 </html>
 `;
 }
+
+// Pages the site used to have. Their folders are taken away so no old copy stays live.
+for (const old of ['features', 'pricing', 'guide']) rmSync(join(ROOT, old), { recursive: true, force: true });
 
 let written = 0;
 for (const page of pages) {
