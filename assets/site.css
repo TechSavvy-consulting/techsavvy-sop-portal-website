@@ -1961,3 +1961,17 @@ section[id] {
   flex: 1;
   grid-auto-rows: 1fr;
 }
+
+/* The TechSavvy logo goes to techsavvy.consulting; the name beside it goes to the top of this site. */
+.brand-logo,
+.footer-brand > a {
+  display: inline-flex;
+}
+
+a.brand-name {
+  text-decoration: none;
+}
+
+a.brand-name:hover {
+  color: var(--blue-dark);
+}
