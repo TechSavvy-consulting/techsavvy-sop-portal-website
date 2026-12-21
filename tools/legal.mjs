@@ -36,7 +36,7 @@ ${draftFlag(termsVersion)}
 <li>Support is included. Hands-on help is 30, 60 or 120 minutes a month, by plan; unused minutes do not carry over</li>
 <li>Help customizing your portal or adding your SOPs is quoted separately, before we start</li>
 <li>Hosting, updates and backups are included</li>
-<li>Your SOPs stay yours, and you can download them at any time</li>
+<li>Your SOPs stay yours. While you subscribe, download a PDF manual of your published SOPs whenever you like</li>
 <li>The portal is for procedures and training records. Patient information does not belong in it</li>
 </ul></div>
 <p class="legal-meta">Questions first? <a class="text-link" href="${r}#request-a-call">Request a call</a> or call <a class="text-link" href="tel:+19184002424">(918) 400-2424</a>.</p>
@@ -94,9 +94,10 @@ ${draftFlag(termsVersion)}
 <h2>11. Acceptable use</h2>
 <p>You will use the Service only for your own business and only for lawful purposes. You will not resell it, try to break or get around its security, interfere with other customers, or copy or reverse-engineer the software. You are responsible for what your people do in your portal and for keeping sign-ins private.</p>
 
-<h2>12. Backups and leaving</h2>
-<p>Backups are included in every plan. We back up your portal automatically on a regular schedule and can restore it from a backup if something goes wrong. No backup system is perfect, so we also recommend that an Admin downloads a copy from time to time. During your subscription, an Admin can download all of your SOPs as one PDF and download a full backup of the portal.</p>
-<p>When your subscription ends, we will keep your portal available to your Admin for 30 days so that you can download your SOPs and a backup. After that we may delete your portal and its backups.</p>
+<h2>12. Your SOP manual, backups and leaving</h2>
+<p><b>Your SOP manual.</b> During your subscription, your Admin can download a PDF manual of your current published SOPs and export any single SOP as a PDF. The manual holds the published version of each approved SOP. Drafts, archived SOPs and earlier versions are not in it. A PDF lists an SOP’s pictures and attached files by name; the files themselves stay in the portal.</p>
+<p><b>Backups.</b> Backups are included in every plan. Once backups are turned on for your portal, it makes a locked backup every night, and your Admin can download any backup on the list. A backup is a recovery file for restoring an SOP Portal, not a document to read. It holds your portal’s people, SOPs, records and settings, and the pictures and files that were added. A backup key is required to open it. The key is shown once, when backups are turned on or a new key is made; keep it securely and separately from the backups. If you keep your own downloaded copy of a backup, store it in a separate, secure place. TechSavvy also backs up the server your portal runs on, and if something goes wrong we will use the backups available to restore your portal. No backup system is perfect, so we cannot promise that every piece of information can be recovered.</p>
+<p><b>Leaving.</b> When your subscription ends, we will keep your portal available to your Admin for 30 days so that you can download your SOP manual, your SOPs and a backup. If you want help getting your copy during those 30 days, ask us through support. After the 30 days we may delete your portal and its backups.</p>
 
 <h2>13. Availability and changes</h2>
 <p>We will use commercially reasonable efforts to keep the Service available and will try to schedule maintenance outside normal business hours. We do not promise that the Service will be uninterrupted or error-free. We may update and improve the Service from time to time; we will not remove a main feature without notice.</p>
@@ -174,7 +175,7 @@ ${draftFlag(termsVersion)}
 <p>We use the information above to answer you, provide and support the service, send invoices, and keep the service secure. We share it only with service providers that help us do those things (such as form delivery, hosting and network delivery), under confidentiality obligations, or where the law requires it. We do not sell personal information and do not use it for advertising.</p>
 
 <h2>How long we keep it</h2>
-<p>We keep requests and sign-ups for as long as we need them to work with you and to keep business records. A customer’s portal is kept for the life of the subscription and for 30 days afterward so it can be downloaded, as the Terms of Service describe.</p>
+<p>We keep requests and sign-ups for as long as we need them to work with you and to keep business records. A customer’s portal is kept for the life of the subscription and for 30 days afterward so its Admin can download the SOP manual and a backup, as the Terms of Service describe. After that the portal and its backups may be deleted.</p>
 
 <h2>Security</h2>
 <p>We use encrypted connections, access controls and other reasonable safeguards. No system is perfectly secure. If we learn of unauthorized access to a customer’s information, we will tell that customer without undue delay.</p>

@@ -114,7 +114,7 @@ ${PLANS.map((p, i) => `<div class="plan plan-${i + 1}">
 <ul class="know">
 <li><span class="icon">${icon('calendar')}</span><span><b>Six-month minimum,</b> then month to month.</span></li>
 <li><span class="icon">${icon('bolt')}</span><span><b>No setup fee to get started.</b> Help adding your SOPs is quoted first.</span></li>
-<li><span class="icon">${icon('download')}</span><span><b>Your SOPs stay yours.</b> Download them, or a full backup, at any time.</span></li>
+<li><span class="icon">${icon('download')}</span><span><b>Your SOPs stay yours.</b> Download a PDF manual of your published SOPs whenever you like.</span></li>
 <li><span class="icon">${icon('clock')}</span><span><b>Hands-on help</b> is us working with you. Unused minutes do not carry over; extra time is $185 an hour.</span></li>
 </ul></div>
 </div>
@@ -188,10 +188,10 @@ const faqGroups = ({ r, signupOn }) => [
     ['Is there a contract?', `There is a six-month minimum. After that it is month to month, and you can cancel with 30 days’ notice by email or through Contact support in your portal. Billing starts on a date we give you once your portal is created.${signupOn ? ` The details are in the <a class="text-link" href="${r}terms/">terms of service</a>.` : ''}`],
     ['Is there a setup fee?', 'Not to get your portal running. There is a setup fee only if you want our help customizing it or adding your SOPs, and we quote it before we start.'],
     ['What is hands-on help?', 'It is us doing work with you, such as adding SOPs, customizing your portal or training your managers. Every plan includes some each month: 30, 60 or 120 minutes. Unused minutes do not carry over. Extra help is $185 an hour, billed in 15-minute increments, and only with your approval.'],
-    ['What if we stop using it?', 'Your SOPs are yours. An Admin can download all of them as one PDF, and a full backup of the portal, at any time. After a subscription ends, the portal stays available for 30 days so you can download them.'],
+    ['What if we stop using it?', 'Your SOPs are yours. While you subscribe, an Admin can download a PDF manual of your published SOPs and export any single SOP as a PDF. After a subscription ends, your portal stays available to your Admin for 30 days so you can download them.'],
   ] },
   { id: 'your-information', icon: 'shield', title: 'Your information', items: [
-    ['Is our portal backed up?', 'Yes. Backups are included in every plan and are made automatically. An Admin can also download a backup at any time.'],
+    ['Is our portal backed up?', 'Yes. Backups are included in every plan. Once backups are turned on, the portal makes a locked backup of itself every night, and an Admin can download one. A backup is a recovery file for restoring the portal, and it needs its backup key to open. For a copy you can read, download the SOP manual.'],
     ['Who can see our SOPs?', 'Only the people you give a sign-in to. Every customer has their own private portal with its own web address. TechSavvy keeps a support sign-in so we can maintain your portal and help you.'],
     ['Can we keep patient information in it?', 'No. SOP Portal is for procedures and training records. Patient information, card numbers and Social Security numbers do not belong in it.'],
   ] },
